@@ -1,0 +1,553 @@
+{
+ "simulated": true,
+ "frames_per_scenario": 120,
+ "onset_frame": 40,
+ "results": {
+  "cam_static": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 6.05,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.03,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 110,
+     "periodic_keyframe": 9
+    },
+    "suspect_frames": 0
+   },
+   "preproc_no_ignore": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.08,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 110,
+     "periodic_keyframe": 9
+    },
+    "suspect_frames": 0
+   }
+  },
+  "cam_noise_high": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 8.03,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 3.99,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "no_motion": 73,
+     "duplicate": 37,
+     "periodic_keyframe": 9
+    },
+    "suspect_frames": 0
+   }
+  },
+  "cam_person_walk": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 6.13,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0,
+    "detect_frame": 48,
+    "detect_latency_s": 40.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 6
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 28,
+    "analysed_pct": 23.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.09,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 92,
+     "periodic_keyframe": 7,
+     "motion": 20
+    },
+    "suspect_frames": 0,
+    "detect_frame": 41,
+    "detect_latency_s": 5.0,
+    "detect_reason": "motion",
+    "post_onset_analysed": 24
+   }
+  },
+  "cam_light_gradual": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 5.91,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.11,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 90,
+     "periodic_keyframe": 9,
+     "no_motion": 8,
+     "lighting_only": 12
+    },
+    "suspect_frames": 0
+   }
+  },
+  "cam_light_sudden": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 11,
+    "analysed_pct": 9.2,
+    "interval_s": 5.0,
+    "mean_proc_ms": 6.07,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.8,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 109,
+     "periodic_refresh": 9,
+     "motion": 1
+    },
+    "suspect_frames": 0
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.09,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 102,
+     "periodic_keyframe": 9,
+     "lighting_only": 8
+    },
+    "suspect_frames": 0
+   }
+  },
+  "cam_small_object": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 5.71,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0,
+    "detect_frame": 48,
+    "detect_latency_s": 40.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 6
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 11,
+    "analysed_pct": 9.2,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.09,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 109,
+     "periodic_keyframe": 9,
+     "persistent_change": 1
+    },
+    "suspect_frames": 1,
+    "detect_frame": 42,
+    "detect_latency_s": 10.0,
+    "detect_reason": "persistent_change",
+    "post_onset_analysed": 7
+   }
+  },
+  "cam_tiny_object": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 5.87,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0,
+    "detect_frame": 48,
+    "detect_latency_s": 40.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 6
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 11,
+    "analysed_pct": 9.2,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.08,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 109,
+     "periodic_keyframe": 9,
+     "persistent_change": 1
+    },
+    "suspect_frames": 1,
+    "detect_frame": 42,
+    "detect_latency_s": 10.0,
+    "detect_reason": "persistent_change",
+    "post_onset_analysed": 7
+   }
+  },
+  "cam_fade_in": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 10,
+    "analysed_pct": 8.3,
+    "interval_s": 5.0,
+    "mean_proc_ms": 5.92,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 110,
+     "periodic_refresh": 9
+    },
+    "suspect_frames": 0,
+    "detect_frame": 48,
+    "detect_latency_s": 40.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 6
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 12,
+    "analysed_pct": 10.0,
+    "interval_s": 5.0,
+    "mean_proc_ms": 2.02,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 108,
+     "periodic_keyframe": 8,
+     "persistent_change": 3
+    },
+    "suspect_frames": 3,
+    "detect_frame": 44,
+    "detect_latency_s": 20.0,
+    "detect_reason": "persistent_change",
+    "post_onset_analysed": 8
+   }
+  },
+  "prn_normal_motion": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 30,
+    "analysed_pct": 25.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 6.29,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 90,
+     "periodic_refresh": 29
+    },
+    "suspect_frames": 0
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 114,
+    "analysed_pct": 95.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.09,
+    "max_gap_between_analysed_s": 30.0,
+    "false_analyse_pct": 94.2,
+    "reasons": {
+     "first_frame": 1,
+     "motion": 113,
+     "duplicate": 4,
+     "no_motion": 2
+    },
+    "suspect_frames": 0
+   },
+   "preproc_roi": {
+    "frames": 120,
+    "analysed": 30,
+    "analysed_pct": 25.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.04,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 15.8,
+    "reasons": {
+     "first_frame": 1,
+     "no_motion": 78,
+     "persistent_change": 15,
+     "periodic_keyframe": 10,
+     "duplicate": 12,
+     "motion": 4
+    },
+    "suspect_frames": 15
+   }
+  },
+  "prn_spaghetti": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 30,
+    "analysed_pct": 25.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 6.36,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 90,
+     "periodic_refresh": 29
+    },
+    "suspect_frames": 0,
+    "detect_frame": 44,
+    "detect_latency_s": 45.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 19
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.24,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "motion": 1
+    },
+    "suspect_frames": 0,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "motion",
+    "post_onset_analysed": 20
+   },
+   "preproc_roi": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.23,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "scene_change": 1
+    },
+    "suspect_frames": 1,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "scene_change",
+    "post_onset_analysed": 20
+   }
+  },
+  "prn_detached": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 30,
+    "analysed_pct": 25.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 5.96,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 90,
+     "periodic_refresh": 29
+    },
+    "suspect_frames": 0,
+    "detect_frame": 44,
+    "detect_latency_s": 45.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 19
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.07,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "motion": 1
+    },
+    "suspect_frames": 0,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "motion",
+    "post_onset_analysed": 20
+   },
+   "preproc_roi": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.12,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "scene_change": 1
+    },
+    "suspect_frames": 1,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "scene_change",
+    "post_onset_analysed": 20
+   }
+  },
+  "prn_warp": {
+   "phase_n_gate": {
+    "frames": 120,
+    "analysed": 30,
+    "analysed_pct": 25.0,
+    "interval_s": 15.0,
+    "mean_proc_ms": 6.28,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame_or_forced": 1,
+     "no_motion": 90,
+     "periodic_refresh": 29
+    },
+    "suspect_frames": 0,
+    "detect_frame": 44,
+    "detect_latency_s": 45.0,
+    "detect_reason": "periodic_refresh",
+    "post_onset_analysed": 19
+   },
+   "preproc": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.12,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "motion": 1
+    },
+    "suspect_frames": 0,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "motion",
+    "post_onset_analysed": 20
+   },
+   "preproc_roi": {
+    "frames": 120,
+    "analysed": 31,
+    "analysed_pct": 25.8,
+    "interval_s": 15.0,
+    "mean_proc_ms": 2.12,
+    "max_gap_between_analysed_s": 60.0,
+    "false_analyse_pct": 0.0,
+    "reasons": {
+     "first_frame": 1,
+     "duplicate": 89,
+     "periodic_keyframe": 29,
+     "motion": 1
+    },
+    "suspect_frames": 0,
+    "detect_frame": 41,
+    "detect_latency_s": 0.0,
+    "detect_reason": "motion",
+    "post_onset_analysed": 20
+   }
+  }
+ }
+}

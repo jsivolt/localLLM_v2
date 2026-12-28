@@ -1,0 +1,72 @@
+{
+  "_comment": "Phase L (Qwen4 native vision) profiles for AI-06. NOT a production switch: configs/optimal_config.json and configs/optimal_config.phase_j.json are untouched; production (8090) was down at the start of Phase L and was not started or changed. Vision test instances run on 8091 via scripts/start_vision_server.sh. Every value below was measured in Phase L unless marked otherwise; nothing here is an estimate.",
+  "host": "AI-06 (i9-9820X, 62 GiB DDR4 quad-channel, 3x RTX 3060 12 GB, GPU2 on PCIe x8)",
+  "llama_cpp_commit": "22089e2be17c78565b3a63f3d3a2285ff008f83e",
+  "model": "Qwen4-35B-A3B UD-Q4_K_M (2 shards)",
+  "mmproj": {
+    "file": "models/mmproj/mmproj-F16.gguf",
+    "bytes": 899283200,
+    "sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
+    "source": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  "port": 8091,
+  "encoder_policy": {
+    "best": "GPU encoder, default device (CUDA0); encoder time is ~0.93 s per 1080p image on any of the three GPUs and does not scale with GPU count",
+    "cpu_encoder": "52x slower (48 s per 1080p image) with no generation-speed benefit on 3 GPUs; do not use",
+    "extra_vram_mib_on_encoder_gpu": 1108
+  },
+  "image_cost": {
+    "640x360": {"tokens": 220, "encode_ms": 59},
+    "1280x720": {"tokens": 880, "encode_ms": 280},
+    "1920x1080": {"tokens": 2040, "encode_ms": 931, "ttft_s": 2.10, "e2e_128tok_s": 4.03},
+    "3840x2160": {"tokens": 2074, "encode_ms": 927, "note": "capped at ~2116 tokens by the server"}
+  },
+  "profiles": {
+    "agent_vision": {
+      "purpose": "Vision + coding agent, long context, MTP-2",
+      "status": "VALIDATED in L6/L7/L8: 128K f16 + MTP-2 + vision + -ub 512 ran (peak 10287/8492/10291 MiB, ~2 GiB free per GPU, TG 82-97 tok/s); L8 API suite 25/30 (5 explained, see report); 128K long-text fill with MTP NOT TESTED",
+      "env": {"GPUS": "CUDA0,CUDA1,CUDA2", "CTX": "131072", "KV": "f16", "FITT": "64", "UB": "512", "MTP_N": "2", "HOST": "127.0.0.1"},
+      "capacity_1080p_images": {"8K": 3, "32K": 14, "64K": 28, "128K": 57}
+    },
+    "vision_snapshot": {
+      "purpose": "Short one-shot image/camera/printer snapshots with short JSON answers",
+      "status": "VALIDATED L3/L5/L9/L10: 32K f16, MTP off, -ub 2048; 1080p TTFT 2.10 s, 1280x720 request about 1.6-3.0 s",
+      "env": {"GPUS": "CUDA0,CUDA1,CUDA2", "CTX": "32768", "KV": "f16", "FITT": "64", "UB": "2048", "MTP_N": "0"},
+      "note": "L7: short answers are 5-13% slower end to end with MTP; MTP pays off for answers of roughly 30+ tokens or a warm prompt cache"
+    },
+    "vision_long_context_no_mtp": {
+      "purpose": "Many images / long documents without MTP",
+      "status": "VALIDATED L6 (128K f16, all 12 ctx x KV combos OK, needle 48/48); peak CUDA0 11221 MiB at 128K f16 (1067 MiB free)",
+      "env": {"GPUS": "CUDA0,CUDA1,CUDA2", "CTX": "131072", "KV": "f16", "FITT": "64", "UB": "2048", "MTP_N": "0"},
+      "kv_note": "f16 was as fast or faster than q8_0/q4_0 and the memory saving at 128K is small (q8_0 164 MiB, q4_0 404 MiB on CUDA0); q4_0 only as a memory fallback"
+    },
+    "vision_2gpu_fallback": {
+      "purpose": "Fallback when only two GPUs are available",
+      "status": "MEASURED L5 at 32K f16 MTP off (TG 54.3 tok/s, TTFT 2.60 s, 1080p); 64K/128K on 2 GPUs NOT TESTED with vision",
+      "env": {"GPUS": "CUDA0,CUDA1", "CTX": "32768", "KV": "f16", "FITT": "1024", "UB": "2048", "MTP_N": "0"}
+    },
+    "vision_1gpu_fallback": {
+      "purpose": "Single-GPU fallback (experts streamed from host RAM)",
+      "status": "MEASURED L5 at 32K f16 MTP off (TG 36.6 tok/s, TTFT 3.92 s, 1080p). FITT 64 OOMs with a 1080p image; FITT 1024 required. -t 16 -b/-ub 4096 gave +27% text prefill",
+      "env": {"GPUS": "CUDA0", "CTX": "32768", "KV": "f16", "FITT": "1024", "UB": "2048", "MTP_N": "0"}
+    }
+  },
+  "scaling_measured_32k_1080p": {
+    "tg_tok_s": {"1gpu": 36.6, "2gpu": 54.3, "3gpu": 66.2},
+    "ttft_s": {"1gpu": 3.92, "2gpu": 2.60, "3gpu": 2.10},
+    "text_prefill_tok_s": {"1gpu": 814, "2gpu": 1483, "3gpu": 2527},
+    "3gpu_vs_2gpu": {"tg": "+22%", "text_pp": "+70%", "ttft": "-19%"}
+  },
+  "mtp_with_vision": {
+    "compatible": true,
+    "acceptance": {"N1": 0.86, "N2": 0.76, "N3": 0.64, "N4": 0.58},
+    "recommended_n": 2,
+    "cost": "+566 MiB weights, about +1.7 GiB on CUDA2 in total",
+    "not_tested": ["MTP with native video", "128K long-text fill with MTP"]
+  },
+  "safety": {
+    "default_bind": "127.0.0.1 (set HOST=0.0.0.0 only for LAN; API key from configs/api_key is always required)",
+    "public_exposure": false,
+    "api_key_in_this_file": false
+  }
+}

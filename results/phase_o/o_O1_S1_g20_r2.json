@@ -1,0 +1,219 @@
+{
+ "label": "O1_S1_g20_r2",
+ "args": {
+  "label": "O1_S1",
+  "duration": 300.0,
+  "coding": 1,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 0,
+  "grace": 20.0,
+  "mode": null,
+  "think_gap": 3.0,
+  "scene": "alternate",
+  "tag": "g20_r2",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O1"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  }
+ },
+ "wall_s": 304.3,
+ "window_s": 300.0,
+ "coding": {
+  "agent1": {
+   "n": 41,
+   "ok": 41,
+   "ttft_mean": 2.59,
+   "ttft_p95": 6.488,
+   "e2e_mean": 4.447,
+   "e2e_p50": 3.907,
+   "e2e_p95": 8.882,
+   "e2e_p99": 9.036,
+   "tg_mean": 81.419,
+   "pp_mean": 1929.815,
+   "queue_mean": 0.0,
+   "queue_p95": 0.0,
+   "cache_hit_turns": 34,
+   "turn1_ttft_mean": 6.036,
+   "later_ttft_mean": 1.88,
+   "draft_acc": 0.697
+  }
+ },
+ "coding_all": {
+  "n": 41,
+  "ok": 41,
+  "ttft_mean": 2.59,
+  "ttft_p95": 6.488,
+  "e2e_mean": 4.447,
+  "e2e_p50": 3.907,
+  "e2e_p95": 8.882,
+  "e2e_p99": 9.036,
+  "tg_mean": 81.419,
+  "pp_mean": 1929.815,
+  "queue_mean": 0.0,
+  "queue_p95": 0.0,
+  "cache_hit_turns": 34,
+  "turn1_ttft_mean": 6.036,
+  "later_ttft_mean": 1.88,
+  "draft_acc": 0.697
+ },
+ "coding_failures": [],
+ "frames": {},
+ "interactive_vision": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 59,
+  "vram_peak_mib": [
+   10289,
+   8676,
+   10291
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   17.1,
+   20.5,
+   23.8
+  ],
+  "temp_max_c": [
+   61,
+   62,
+   64
+  ],
+  "power_max_w": [
+   114.9,
+   106.6,
+   108.2
+  ],
+  "power_avg_total_w": 195.4,
+  "queue_len_max": 0,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 2,
+  "gw_rss_last_mean": 2,
+  "be_rss_first_mean": 17362,
+  "be_rss_last_mean": 17025,
+  "mem_avail_first_mean": 49304,
+  "mem_avail_last_mean": 49640,
+  "vram_first_mean_mib": [
+   10289,
+   8676,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10289,
+   8676,
+   10291
+  ],
+  "cpu_load1_avg": 1.09,
+  "cpu_pct_avg": 4.3,
+  "cpu_pct_max": 8.6,
+  "backend_cpu_pct_avg": 78.661,
+  "gateway_cpu_pct_avg": 0.0,
+  "mem_avail_min_mib": 48888,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "status_end": {
+  "preproc": null,
+  "sources": null,
+  "counters": {
+   "submitted": 2834,
+   "completed": 1478,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 16,
+   "rejected": 0,
+   "superseded": 1340,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  },
+  "mode": null
+ },
+ "vram_before_mib": [
+  10289,
+  8676,
+  10291
+ ],
+ "vram_after_mib": [
+  10289,
+  8676,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 424,
+   "requests": 74,
+   "requests_per_min": 10.47,
+   "text_requests": 56,
+   "vision_requests": 18,
+   "avg_latency_s": 4.561,
+   "p50_latency_s": 4.023461955501261,
+   "p95_latency_s": 7.289810022755045,
+   "avg_tg_tps": 78.63,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 1246,
+   "p50": 1.89,
+   "p95": 2.7875,
+   "p99": 2.9055,
+   "max": 3.59
+  },
+  "counters_delta": {
+   "submitted": 41,
+   "completed": 41,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  }
+ }
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "test": "text",
+  "ok": true,
+  "note": "Paris",
+  "e2e": 0.31,
+  "ttft": null,
+  "prompt_tokens": 35,
+  "completion_tokens": 2,
+  "status": 200
+ },
+ {
+  "test": "coding_agent (code executed)",
+  "ok": true,
+  "note": "ok\n",
+  "e2e": 1.39,
+  "ttft": null,
+  "prompt_tokens": 65,
+  "completion_tokens": 109,
+  "status": 200
+ },
+ {
+  "test": "single_image",
+  "ok": true,
+  "note": "2",
+  "e2e": 1.04,
+  "ttft": null,
+  "prompt_tokens": 920,
+  "completion_tokens": 2,
+  "status": 200
+ },
+ {
+  "test": "multi_image",
+  "ok": true,
+  "note": "1",
+  "e2e": 1.76,
+  "ttft": null,
+  "prompt_tokens": 1819,
+  "completion_tokens": 2,
+  "status": 200
+ },
+ {
+  "test": "native_video",
+  "ok": true,
+  "note": "left to right",
+  "e2e": 1.97,
+  "ttft": null,
+  "prompt_tokens": 1196,
+  "completion_tokens": 4,
+  "status": 200
+ },
+ {
+  "test": "json_schema+image",
+  "ok": true,
+  "note": "{'blue_squares': 2, 'red_circles': 3}",
+  "e2e": 1.68,
+  "ttft": null,
+  "prompt_tokens": 913,
+  "completion_tokens": 28,
+  "status": 200
+ },
+ {
+  "test": "streaming",
+  "ok": true,
+  "note": "1 2 3 4 5",
+  "e2e": 0.36,
+  "ttft": 0.26,
+  "prompt_tokens": 38,
+  "completion_tokens": 10,
+  "status": 200
+ },
+ {
+  "test": "tool_calling",
+  "ok": true,
+  "note": "[{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"arguments\": \"{\\\"city\\\":\\\"Paris\\\"}\"}, \"id\": \"0uWD6hZcSX9kCy4C0",
+  "e2e": 0.65,
+  "ttft": null,
+  "prompt_tokens": 180,
+  "completion_tokens": 26,
+  "status": 200
+ },
+ {
+  "test": "tool_calling_stream",
+  "ok": true,
+  "note": "[{\"id\": \"UiHDAolYO8hhIry7XGtxWOV1jUCxsQ4Q\", \"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"arguments\": \"{\\\"cit",
+  "e2e": 0.45,
+  "ttft": 0.26,
+  "prompt_tokens": 180,
+  "completion_tokens": 27,
+  "status": 200
+ },
+ {
+  "test": "image+tool_calling",
+  "ok": true,
+  "note": "[{\"type\": \"function\", \"function\": {\"name\": \"record_count\", \"arguments\": \"{\\\"color\\\":\\\"blue\\\",\\\"count\\\":2}\"}, \"id\": \"zpm9",
+  "e2e": 1.48,
+  "ttft": null,
+  "prompt_tokens": 1084,
+  "completion_tokens": 37,
+  "status": 200
+ },
+ {
+  "test": "agent_tool_loop",
+  "ok": true,
+  "note": "The file `main.py` defines one function:\n\n**`fibonacci_checksum(n)`** \u2014 It takes",
+  "e2e": 1.56,
+  "ttft": null,
+  "prompt_tokens": 248,
+  "completion_tokens": 126,
+  "status": 200
+ }
+]

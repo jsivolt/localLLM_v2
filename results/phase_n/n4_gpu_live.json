@@ -1,0 +1,148 @@
+{
+ "request": {
+  "ok": true,
+  "ttft_s": 12.437131925000358,
+  "e2e_s": 16.03089686400017,
+  "prompt_n": 27926,
+  "tg_tps": 69.319014456216
+ },
+ "per_gpu": {
+  "GPU0": {
+   "idle": {
+    "n": 4,
+    "util_avg": 0.0,
+    "util_max": 0,
+    "power_avg_w": 13.1,
+    "power_max_w": 13.1,
+    "temp_max_c": 46,
+    "sm_clock_max": 210,
+    "pcie_rx_max_MBs": 0.4,
+    "pcie_tx_max_MBs": 0.5,
+    "vram_used_max_mib": 10628,
+    "vram_free_min_mib": 1659
+   },
+   "prefill": {
+    "n": 25,
+    "util_avg": 52.4,
+    "util_max": 89,
+    "power_avg_w": 88.5,
+    "power_max_w": 112.2,
+    "temp_max_c": 62,
+    "sm_clock_max": 1957,
+    "pcie_rx_max_MBs": 46.7,
+    "pcie_tx_max_MBs": 638.0,
+    "vram_used_max_mib": 10628,
+    "vram_free_min_mib": 1659
+   },
+   "decode": {
+    "n": 7,
+    "util_avg": 49.3,
+    "util_max": 79,
+    "power_avg_w": 82.0,
+    "power_max_w": 105.2,
+    "temp_max_c": 61,
+    "sm_clock_max": 1935,
+    "pcie_rx_max_MBs": 45.5,
+    "pcie_tx_max_MBs": 11.3,
+    "vram_used_max_mib": 10628,
+    "vram_free_min_mib": 1659
+   },
+   "pcie_link_under_load": "gen3 x16"
+  },
+  "GPU1": {
+   "idle": {
+    "n": 4,
+    "util_avg": 0.0,
+    "util_max": 0,
+    "power_avg_w": 9.5,
+    "power_max_w": 9.5,
+    "temp_max_c": 46,
+    "sm_clock_max": 210,
+    "pcie_rx_max_MBs": 0.8,
+    "pcie_tx_max_MBs": 0.9,
+    "vram_used_max_mib": 8941,
+    "vram_free_min_mib": 3346
+   },
+   "prefill": {
+    "n": 25,
+    "util_avg": 47.1,
+    "util_max": 93,
+    "power_avg_w": 70.8,
+    "power_max_w": 92.6,
+    "temp_max_c": 59,
+    "sm_clock_max": 1882,
+    "pcie_rx_max_MBs": 889.3,
+    "pcie_tx_max_MBs": 79.5,
+    "vram_used_max_mib": 8941,
+    "vram_free_min_mib": 3346
+   },
+   "decode": {
+    "n": 7,
+    "util_avg": 13.0,
+    "util_max": 22,
+    "power_avg_w": 70.2,
+    "power_max_w": 85.5,
+    "temp_max_c": 54,
+    "sm_clock_max": 1882,
+    "pcie_rx_max_MBs": 31.3,
+    "pcie_tx_max_MBs": 5.4,
+    "vram_used_max_mib": 8941,
+    "vram_free_min_mib": 3346
+   },
+   "pcie_link_under_load": "gen3 x16"
+  },
+  "GPU2": {
+   "idle": {
+    "n": 4,
+    "util_avg": 0.0,
+    "util_max": 0,
+    "power_avg_w": 22.1,
+    "power_max_w": 22.2,
+    "temp_max_c": 41,
+    "sm_clock_max": 210,
+    "pcie_rx_max_MBs": 0.4,
+    "pcie_tx_max_MBs": 0.5,
+    "vram_used_max_mib": 10674,
+    "vram_free_min_mib": 1613
+   },
+   "prefill": {
+    "n": 25,
+    "util_avg": 48.4,
+    "util_max": 73,
+    "power_avg_w": 87.6,
+    "power_max_w": 113.8,
+    "temp_max_c": 53,
+    "sm_clock_max": 1920,
+    "pcie_rx_max_MBs": 372.9,
+    "pcie_tx_max_MBs": 49.3,
+    "vram_used_max_mib": 10674,
+    "vram_free_min_mib": 1613
+   },
+   "decode": {
+    "n": 7,
+    "util_avg": 23.4,
+    "util_max": 41,
+    "power_avg_w": 99.4,
+    "power_max_w": 106.3,
+    "temp_max_c": 53,
+    "sm_clock_max": 1920,
+    "pcie_rx_max_MBs": 372.9,
+    "pcie_tx_max_MBs": 7.6,
+    "vram_used_max_mib": 10674,
+    "vram_free_min_mib": 1613
+   },
+   "pcie_link_under_load": "gen3 x8"
+  }
+ },
+ "conditions_seen": [],
+ "nvidia_smi_during_load": [
+  "0, 23 %, 10253 MiB, 60.03 W, 55",
+  "1, 20 %, 8558 MiB, 57.10 W, 55",
+  "2, 42 %, 10299 MiB, 94.29 W, 53"
+ ],
+ "sampler_errors": 0,
+ "xid": {
+  "count": 0,
+  "last": []
+ }
+}

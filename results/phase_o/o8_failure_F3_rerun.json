@@ -1,0 +1,135 @@
+{
+ "F3_client_disconnect": {
+  "passed": true,
+  "evidence": {
+   "nonstream_during_prefill": [
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.01,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "stream_during_prefill": [
+    {
+     "backend_idle_after_s": 1.01,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "stream_during_decode": [
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "gateway_cancel_log_last9": [
+    {
+     "task_id": "t-1798454327-52-7b3b23",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 797,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798454330.317869
+    },
+    {
+     "task_id": "t-1798454331-53-80c19f",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 853,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798454334.9031107
+    },
+    {
+     "task_id": "t-1798454336-54-cdf043",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 852,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798454339.4260755
+    },
+    {
+     "task_id": "t-1798454340-55-1f9a2a",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 846,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.502,
+     "ts": 1798454343.9435427
+    },
+    {
+     "task_id": "t-1798454345-56-b0dcb7",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 877,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798454348.499281
+    },
+    {
+     "task_id": "t-1798454349-57-8cb929",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 901,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.501,
+     "ts": 1798454353.0484672
+    },
+    {
+     "task_id": "t-1798454354-58-4e5585",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 57,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.733,
+     "ts": 1798454356.9597285
+    },
+    {
+     "task_id": "t-1798454358-59-020f0a",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 57,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.379,
+     "ts": 1798454360.604004
+    },
+    {
+     "task_id": "t-1798454361-60-0ed1f9",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 56,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.359,
+     "ts": 1798454364.225423
+    }
+   ],
+   "all_confirmed_idle": true,
+   "canary_after": true
+  },
+  "ts": "2026-12-28T02:39:26"
+ }
+}

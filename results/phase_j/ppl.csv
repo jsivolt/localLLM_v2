@@ -1,0 +1,7 @@
+phase,config,ppl,stderr
+J7,kv_f16_ctx2048_chunks16,6.5445,0.13178
+J7,kv_q8_0_ctx2048_chunks16,6.5588,0.13228
+J7,kv_q4_0_ctx2048_chunks16,6.5722,0.13264
+J7,kv_f16_ctx8192_chunks6,6.0292,0.09607
+J7,kv_q8_0_ctx8192_chunks6,6.0351,0.0961
+J7,kv_q4_0_ctx8192_chunks6,6.0339,0.09593

@@ -1,0 +1,51 @@
+# Optimal Gateway + unified server configuration (Phase N, from N6/N7/N9 measurements). No keys or key hashes in this file.
+# This is a reference/profile file; the effective runtime file is configs/gateway.yaml. Applying it to production requires user approval.
+profile: single_slot_priority_queue          # recommended; alternatives measured in N6: dual_slot_cb, four_slot_cb (not recommended for the Coding Agent)
+
+unified_server:                              # scripts/start_unified_server.sh environment
+  PORT: 8091                                 # test backend; the legacy 8090 text service is not modified
+  HOST: 127.0.0.1
+  NP: 1                                      # parallel slots
+  CTX: 131072                                # total KV tokens (Coding Agent 128K preserved)
+  KV: f16
+  UB: 512                                    # needed with MTP
+  BATCH: 2048
+  MTP_N: 2                                   # MTP-2; per-request MTP toggle is not supported by this llama.cpp build
+  FITT: 64
+  CACHE_RAM: 8192
+  THREADS: 6
+  GPUS: CUDA0,CUDA1,CUDA2                    # layer split, -ngl auto, --load-mode none, -fa on
+  mmproj: models/mmproj/mmproj-F16.gguf      # vision + native video, loaded in the same single process
+
+gateway:
+  host: 127.0.0.1                            # LAN/ZeroTier only by explicit decision
+  port: 8088
+  backends:
+    - {id: ai06-unified, url: "http://127.0.0.1:8091", capabilities: [text, vision, video, tools], kv_pool_tokens: 131072}
+    # - {id: ai08-vision, url: "http://<ai08>:8091", capabilities: [vision, video]}   # future, NOT deployed
+
+scheduler:
+  max_queue: 64                              # +16 reserved for P0
+  interactive_grace_s: 20                    # N9 C vs C2: grace 2 s lets camera frames in but costs the Coding Agent ~ -27 % requests and +62 % e2e
+  starvation_s: 300
+  aging_s: {p2: 90, p3: 180}
+  default_max_exec_s: {p0: 1800, p1: 120, p2: 60, p3: 180}
+  cancel_confirm_s: 10
+  preemption: false
+
+classes:                                     # context budget / default output / output cap / rpm / max queued
+  coding_agent:       {priority: P0, ctx: 131072, out: 4096, out_cap: 16384, rpm: 600, max_queued: 8}
+  interactive_vision: {priority: P0, ctx: 32768,  out: 512,  out_cap: 2048,  rpm: 120, max_queued: 8}
+  camera:             {priority: "P1 event / P2 patrol", ctx: 8192, out: 256, out_cap: 512, rpm: 30, max_queued: 4, ttl_s: 10, latest_frame_wins: true, motion_gate: {threshold: 0.02, forced_refresh_s: 60}, anomaly_confirm: 2}
+  printer:            {priority: "P1 event / P2 patrol", ctx: 8192, out: 256, out_cap: 512, rpm: 12, max_queued: 4, ttl_s: 45, latest_frame_wins: true, motion_gate: false, anomaly_confirm: 3}
+  batch:              {priority: P3, ctx: 65536, out: 1024, out_cap: 2048, rpm: 12, max_queued: 4, ttl_s: 900, max_exec_s: 180}
+
+frames:                                      # vision task policy (N7); thinking disabled for structured frame requests
+  camera_snapshot: {resolution: 1280x720, interval_s: 5}
+  printer_snapshot: {resolution: 1280x720, interval_s: 15}
+  enable_thinking: false
+
+resources:
+  low_vram_warn_mib: 1200
+  thermal_warn_c: 80
+  thermal_pause_background_c: 88

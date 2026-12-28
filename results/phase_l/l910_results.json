@@ -1,0 +1,636 @@
+{
+ "L9": [
+  {
+   "x": 120,
+   "rep": 1,
+   "score": 1.0,
+   "x_err": 0.0037500000000000033,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.7956520740044652,
+   "ttft": 1.0389215380055248,
+   "ok": true
+  },
+  {
+   "x": 120,
+   "rep": 2,
+   "score": 1.0,
+   "x_err": 0.0037500000000000033,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.7586859079965507,
+   "ttft": 1.0188209359985194,
+   "ok": true
+  },
+  {
+   "x": 120,
+   "rep": 3,
+   "score": 1.0,
+   "x_err": 0.0037500000000000033,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.7428023679967737,
+   "ttft": 1.0052705479974975,
+   "ok": true
+  },
+  {
+   "x": 320,
+   "rep": 1,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.8702843119972385,
+   "ttft": 1.0106808560012723,
+   "ok": true
+  },
+  {
+   "x": 320,
+   "rep": 2,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.8713063650066033,
+   "ttft": 1.0154574059997685,
+   "ok": true
+  },
+  {
+   "x": 320,
+   "rep": 3,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 2.86725676900096,
+   "ttft": 1.0073325249977643,
+   "ok": true
+  },
+  {
+   "x": 520,
+   "rep": 1,
+   "score": 0.75,
+   "x_err": 0.0037499999999999756,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 3.0116358579980442,
+   "ttft": 1.0019918520047213,
+   "ok": true
+  },
+  {
+   "x": 520,
+   "rep": 2,
+   "score": 0.75,
+   "x_err": 0.0037499999999999756,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 3.015703964003478,
+   "ttft": 0.9939216880011372,
+   "ok": true
+  },
+  {
+   "x": 520,
+   "rep": 3,
+   "score": 0.75,
+   "x_err": 0.0037499999999999756,
+   "pos": "left",
+   "pan": "pan_left",
+   "e2e": 3.010616111001582,
+   "ttft": 1.0041426930038142,
+   "ok": true
+  },
+  {
+   "x": 640,
+   "rep": 1,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.770558008996886,
+   "ttft": 1.0077270039982977,
+   "ok": true
+  },
+  {
+   "x": 640,
+   "rep": 2,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.7612629319992266,
+   "ttft": 0.9993914950027829,
+   "ok": true
+  },
+  {
+   "x": 640,
+   "rep": 3,
+   "score": 1.0,
+   "x_err": 0.0,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.7688431139977183,
+   "ttft": 1.0001323820033576,
+   "ok": true
+  },
+  {
+   "x": 760,
+   "rep": 1,
+   "score": 0.75,
+   "x_err": 0.003750000000000031,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.7426609809990623,
+   "ttft": 1.0060874760019942,
+   "ok": true
+  },
+  {
+   "x": 760,
+   "rep": 2,
+   "score": 0.75,
+   "x_err": 0.003750000000000031,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.7521588189993054,
+   "ttft": 1.0131710479981848,
+   "ok": true
+  },
+  {
+   "x": 760,
+   "rep": 3,
+   "score": 0.75,
+   "x_err": 0.003750000000000031,
+   "pos": "center",
+   "pan": "hold",
+   "e2e": 2.7341187330021057,
+   "ttft": 0.9992906990009942,
+   "ok": true
+  },
+  {
+   "x": 960,
+   "rep": 1,
+   "score": 0.75,
+   "x_err": 0.0,
+   "pos": "right",
+   "pan": "hold",
+   "e2e": 2.854939026001375,
+   "ttft": 0.9946481270017102,
+   "ok": true
+  },
+  {
+   "x": 960,
+   "rep": 2,
+   "score": 0.75,
+   "x_err": 0.0,
+   "pos": "right",
+   "pan": "hold",
+   "e2e": 2.8429902179996134,
+   "ttft": 0.9931018389979727,
+   "ok": true
+  },
+  {
+   "x": 960,
+   "rep": 3,
+   "score": 0.75,
+   "x_err": 0.0,
+   "pos": "right",
+   "pan": "hold",
+   "e2e": 2.84787304099882,
+   "ttft": 0.9965838040006929,
+   "ok": true
+  },
+  {
+   "x": 1160,
+   "rep": 1,
+   "score": 1.0,
+   "x_err": 0.003750000000000031,
+   "pos": "right",
+   "pan": "pan_right",
+   "e2e": 2.6000062149978476,
+   "ttft": 1.0024850530026015,
+   "ok": true
+  },
+  {
+   "x": 1160,
+   "rep": 2,
+   "score": 1.0,
+   "x_err": 0.003750000000000031,
+   "pos": "right",
+   "pan": "pan_right",
+   "e2e": 2.5820529490010813,
+   "ttft": 0.9845307880023029,
+   "ok": true
+  },
+  {
+   "x": 1160,
+   "rep": 3,
+   "score": 1.0,
+   "x_err": 0.003750000000000031,
+   "pos": "right",
+   "pan": "pan_right",
+   "e2e": 2.583677948001423,
+   "ttft": 0.9873698009978398,
+   "ok": true
+  },
+  {
+   "neg": "landscape_1280",
+   "person_present": false,
+   "score": 1.0
+  },
+  {
+   "neg": "count_shapes_1280",
+   "person_present": false,
+   "score": 1.0
+  },
+  {
+   "sample": "camera_a",
+   "text": "{\"scene\": \"A person stands in a room with a table, a blue object on the table, a window, and a door.\", \"person_present\": true, \"person_x_norm\": 0.23, \"target_position\": \"left\", \"objects\": [\"person\", \"table\", \"blue object\", \"window\", \"door\"], \"suggested_ptz\": \"pan_left\", \"confidence\": 0.95}"
+  },
+  {
+   "sample": "camera_b",
+   "text": "{\"scene\": \"A person stands in a room next to a table with two blocks and a doorway.\", \"person_present\": true, \"person_x_norm\": 0.7, \"target_position\": \"right\", \"objects\": [\"table\", \"blue block\", \"red block\", \"doorway\", \"window\"], \"suggested_ptz\": \"hold\", \"confidence\": 0.9}"
+  },
+  {
+   "change_detection": 1.0,
+   "text": "Based on the two camera frames, here is a description of the changes:\n\n*   **Person Movement:** The person has moved from the left side of the room to the right side, standing next to the door.\n*   **Light:** The lighting in the room has changed drastically from bright (daytime) to dark (nighttime or lights off). The window has turned from light blue to dark blue, and the overall room is much dimm"
+  }
+ ],
+ "L10": [
+  {
+   "case": "good",
+   "W": 1280,
+   "rep": 1,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.647880295997311
+  },
+  {
+   "case": "good",
+   "W": 1280,
+   "rep": 2,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.6436345069960225
+  },
+  {
+   "case": "good",
+   "W": 1280,
+   "rep": 3,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.6322288699957426
+  },
+  {
+   "case": "good",
+   "W": 1920,
+   "rep": 1,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None detected. The orange part is correctly positioned in the center of the build plate and appears to be a solid, single object with no signs of detachment or warping."
+   ],
+   "e2e": 3.587860847997945
+  },
+  {
+   "case": "good",
+   "W": 1920,
+   "rep": 2,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None detected. The orange part is correctly positioned in the center of the build plate and appears to be a solid, single object with no signs of detachment or warping."
+   ],
+   "e2e": 3.5648270359961316
+  },
+  {
+   "case": "good",
+   "W": 1920,
+   "rep": 3,
+   "status": "normal",
+   "ok": true,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None detected. The orange part is correctly positioned in the center of the build plate and appears to be a solid, single object with no signs of detachment or warping."
+   ],
+   "e2e": 3.57514166799956
+  },
+  {
+   "case": "spaghetti",
+   "W": 1280,
+   "rep": 1,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of tangled orange filament (spaghetti) is piled up in the center of the build plate, obscuring the printed part.",
+    "The print head is actively extruding filament directly into this tangled mass.",
+    "The actual printed part is barely visible underneath the pile of failed filament."
+   ],
+   "e2e": 2.740910148000694
+  },
+  {
+   "case": "spaghetti",
+   "W": 1280,
+   "rep": 2,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of tangled orange filament (spaghetti) is piled up in the center of the build plate, obscuring the printed part.",
+    "The print head is actively extruding filament directly into this tangled mass.",
+    "The actual printed part is barely visible underneath the pile of failed filament."
+   ],
+   "e2e": 2.756881417000841
+  },
+  {
+   "case": "spaghetti",
+   "W": 1280,
+   "rep": 3,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of tangled orange filament (spaghetti) is piled up in the center of the build plate, obscuring the printed part.",
+    "The print head is actively extruding filament directly into this tangled mass.",
+    "The actual printed part is barely visible underneath the pile of failed filament."
+   ],
+   "e2e": 2.74072554599843
+  },
+  {
+   "case": "spaghetti",
+   "W": 1920,
+   "rep": 1,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of loose, tangled orange filament is piled on the build plate, obscuring the printed part.",
+    "The extruder nozzle is actively depositing filament into the middle of this tangled mess, adding to the failure."
+   ],
+   "e2e": 3.5079239850019803
+  },
+  {
+   "case": "spaghetti",
+   "W": 1920,
+   "rep": 2,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of loose, tangled orange filament is piled on the build plate, obscuring the printed part.",
+    "The extruder nozzle is actively depositing filament into the middle of this tangled mess, adding to the failure."
+   ],
+   "e2e": 3.5127413980007987
+  },
+  {
+   "case": "spaghetti",
+   "W": 1920,
+   "rep": 3,
+   "status": "spaghetti",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "A large, chaotic mass of loose, tangled orange filament is piled on the build plate, obscuring the printed part.",
+    "The extruder nozzle is actively depositing filament into the middle of this tangled mess, adding to the failure."
+   ],
+   "e2e": 3.484466327005066
+  },
+  {
+   "case": "detached",
+   "W": 1280,
+   "rep": 1,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D print has detached from the build plate and is lying on its side in the bottom right corner.",
+    "The center of the build plate is empty, indicating the part is no longer where it should be."
+   ],
+   "e2e": 2.513389327999903
+  },
+  {
+   "case": "detached",
+   "W": 1280,
+   "rep": 2,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D print has detached from the build plate and is lying on its side in the bottom right corner.",
+    "The center of the build plate is empty, indicating the part is no longer where it should be."
+   ],
+   "e2e": 2.5296978409969597
+  },
+  {
+   "case": "detached",
+   "W": 1280,
+   "rep": 3,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D print has detached from the build plate and is lying on its side in the bottom right corner.",
+    "The center of the build plate is empty, indicating the part is no longer where it should be."
+   ],
+   "e2e": 2.5176923970066127
+  },
+  {
+   "case": "detached",
+   "W": 1920,
+   "rep": 1,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D printed part has detached from the build plate and is lying flat on the right side.",
+    "The center of the build plate is empty, indicating the print failed to stay in place."
+   ],
+   "e2e": 3.440603839000687
+  },
+  {
+   "case": "detached",
+   "W": 1920,
+   "rep": 2,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D printed part has detached from the build plate and is lying flat on the right side.",
+    "The center of the build plate is empty, indicating the print failed to stay in place."
+   ],
+   "e2e": 3.4391901429989957
+  },
+  {
+   "case": "detached",
+   "W": 1920,
+   "rep": 3,
+   "status": "detached",
+   "ok": true,
+   "sev": "high",
+   "act": "pause_recommended",
+   "anomalies": [
+    "The orange 3D printed part has detached from the build plate and is lying flat on the right side.",
+    "The center of the build plate is empty, indicating the print failed to stay in place."
+   ],
+   "e2e": 3.4541147529962473
+  },
+  {
+   "case": "warp",
+   "W": 1280,
+   "rep": 1,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "The orange part is firmly attached to the build plate with no visible lifting at the corners.",
+    "There is no evidence of tangled filament or a detached object."
+   ],
+   "e2e": 2.146020950000093
+  },
+  {
+   "case": "warp",
+   "W": 1280,
+   "rep": 2,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "The orange part is firmly attached to the build plate with no visible lifting at the corners.",
+    "There is no evidence of tangled filament or a detached object."
+   ],
+   "e2e": 2.119813597004395
+  },
+  {
+   "case": "warp",
+   "W": 1280,
+   "rep": 3,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "The orange part is firmly attached to the build plate with no visible lifting at the corners.",
+    "There is no evidence of tangled filament or a detached object."
+   ],
+   "e2e": 2.125998379000521
+  },
+  {
+   "case": "warp",
+   "W": 1920,
+   "rep": 1,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None observed. The orange part appears to be a solid, continuous object with flat sides and is fully attached to the black build plate."
+   ],
+   "e2e": 3.5227177269989625
+  },
+  {
+   "case": "warp",
+   "W": 1920,
+   "rep": 2,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None observed. The orange part appears to be a solid, continuous object with flat sides and is fully attached to the black build plate."
+   ],
+   "e2e": 3.514965435999329
+  },
+  {
+   "case": "warp",
+   "W": 1920,
+   "rep": 3,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [
+    "None observed. The orange part appears to be a solid, continuous object with flat sides and is fully attached to the black build plate."
+   ],
+   "e2e": 3.520819544995902
+  },
+  {
+   "case": "warp_strong",
+   "W": 1280,
+   "rep": 1,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.6469472630051314
+  },
+  {
+   "case": "warp_strong",
+   "W": 1280,
+   "rep": 2,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.6502735410031164
+  },
+  {
+   "case": "warp_strong",
+   "W": 1280,
+   "rep": 3,
+   "status": "normal",
+   "ok": false,
+   "sev": "none",
+   "act": "continue",
+   "anomalies": [],
+   "e2e": 1.6438965019988245
+  },
+  {
+   "case": "warp:corner_prompt",
+   "status": "normal",
+   "ok": false
+  },
+  {
+   "case": "good:corner_prompt",
+   "status": "normal",
+   "ok": true
+  },
+  {
+   "case": "warp:thinking",
+   "status": "warping",
+   "ok": true
+  },
+  {
+   "case": "good:thinking",
+   "status": "normal",
+   "ok": true
+  }
+ ]
+}

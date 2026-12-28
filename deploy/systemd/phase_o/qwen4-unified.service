@@ -1,0 +1,24 @@
+[Unit]
+Description=Qwen4-35B-A3B unified llama-server (text+vision+video+tools, 127.0.0.1:8091, NP=1, MTP-2, 128K f16 KV)
+Documentation=file:///home/sihot/localLLM_v2/reports/phase_o_single_node_optimization/deployment_manual.md
+After=network.target
+StartLimitIntervalSec=900
+StartLimitBurst=3
+# Shares the 3 GPUs with the legacy text service (scripts/start_inference.sh, port 8090). NEVER run both: stop 8090 first (see rollback_plan.md).
+
+[Service]
+Type=forking
+WorkingDirectory=/home/sihot/localLLM_v2
+Environment=NP=1 MTP_N=2 CTX=131072 KV=f16 UB=512 FITT=64 CACHE_RAM=8192 PORT=8091 HOST=127.0.0.1 LV=0 TAG=unified
+ExecStart=/home/sihot/localLLM_v2/scripts/start_unified_server.sh
+ExecStop=/home/sihot/localLLM_v2/scripts/stop_unified_server.sh
+PIDFile=/home/sihot/localLLM_v2/run/unified.pid
+TimeoutStartSec=900
+TimeoutStopSec=90
+KillMode=control-group
+Restart=on-failure
+RestartSec=20
+LimitNOFILE=65536
+
+[Install]
+WantedBy=default.target

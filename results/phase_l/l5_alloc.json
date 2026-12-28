@@ -1,0 +1,918 @@
+{
+ "g1_mm_gpu": {
+  "name": "g1_mm_gpu",
+  "load_s": 14.935535669326782,
+  "alloc": {
+   "model": {
+    "CUDA0": 8168.72,
+    "CUDA_Host": 13822.5,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 800.0
+   },
+   "compute": {
+    "CUDA0": 539.13,
+    "CUDA_Host": 128.98
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {},
+   "gpu_model_mib": 8168.72,
+   "host_model_mib": 13822.5,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10865,
+   170,
+   153
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.8796296296296297,
+  "acc_fail": [
+   "describe",
+   "printer_spaghetti",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   11051,
+   170,
+   153
+  ]
+ },
+ "g1_mm_cpu": {
+  "name": "g1_mm_cpu",
+  "load_s": 15.245807886123657,
+  "alloc": {
+   "model": {
+    "CUDA0": 9268.59,
+    "CUDA_Host": 12722.63,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 800.0
+   },
+   "compute": {
+    "CUDA0": 509.13,
+    "CUDA_Host": 128.98
+   },
+   "mtmd": {
+    "CPU": 248.1
+   },
+   "offloaded": "42/42",
+   "fit_target": {},
+   "gpu_model_mib": 9268.59,
+   "host_model_mib": 12722.63,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10825,
+   168,
+   151
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "none",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10935,
+   168,
+   151
+  ]
+ },
+ "g1_tuned_mm_gpu": {
+  "name": "g1_tuned_mm_gpu",
+  "load_s": 15.275673627853394,
+  "alloc": {
+   "model": {
+    "CUDA0": 7557.65,
+    "CUDA_Host": 14433.57,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 800.0
+   },
+   "compute": {
+    "CUDA0": 1029.8,
+    "CUDA_Host": 257.49
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {},
+   "gpu_model_mib": 7557.65,
+   "host_model_mib": 14433.57,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10745,
+   172,
+   155
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "16",
+   "-b",
+   "4096",
+   "-ub",
+   "4096",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10977,
+   172,
+   155
+  ]
+ },
+ "g2_mm_cuda0": {
+  "name": "g2_mm_cuda0",
+  "load_s": 13.030245542526245,
+  "alloc": {
+   "model": {
+    "CUDA0": 8643.94,
+    "CUDA1": 9636.65,
+    "CUDA_Host": 3710.63,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 320.0,
+    "CUDA1": 480.0
+   },
+   "compute": {
+    "CUDA0": 500.95,
+    "CUDA1": 519.01,
+    "CUDA_Host": 128.98
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 2129,
+    "CUDA1": 1024
+   },
+   "gpu_model_mib": 18280.59,
+   "host_model_mib": 3710.63,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10759,
+   10846,
+   133
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10923,
+   10904,
+   133
+  ]
+ },
+ "g2_mm_cuda1": {
+  "name": "g2_mm_cuda1",
+  "load_s": 12.942190408706665,
+  "alloc": {
+   "model": {
+    "CUDA0": 9663.98,
+    "CUDA1": 8616.61,
+    "CUDA_Host": 3710.63,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 400.0,
+    "CUDA1": 400.0
+   },
+   "compute": {
+    "CUDA0": 501.98,
+    "CUDA1": 517.98,
+    "CUDA_Host": 128.98
+   },
+   "mtmd": {
+    "CUDA1": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1024,
+    "CUDA1": 2129
+   },
+   "gpu_model_mib": 18280.59,
+   "host_model_mib": 3710.63,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10753,
+   10850,
+   133
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "CUDA1",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10811,
+   11012,
+   133
+  ]
+ },
+ "g2_mm_cpu": {
+  "name": "g2_mm_cpu",
+  "load_s": 12.624717712402344,
+  "alloc": {
+   "model": {
+    "CUDA0": 9663.98,
+    "CUDA1": 9740.61,
+    "CUDA_Host": 2586.63,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 400.0,
+    "CUDA1": 400.0
+   },
+   "compute": {
+    "CUDA0": 501.98,
+    "CUDA1": 517.98,
+    "CUDA_Host": 128.98
+   },
+   "mtmd": {
+    "CPU": 248.1
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1024,
+    "CUDA1": 1024
+   },
+   "gpu_model_mib": 19404.59,
+   "host_model_mib": 2586.63,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   10751,
+   10862,
+   131
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "1024",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "none",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10809,
+   10920,
+   131
+  ]
+ },
+ "g3_mm_cuda0": {
+  "name": "g3_mm_cuda0",
+  "load_s": 6.057986259460449,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 7436.2,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 21657.780000000002,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   9847,
+   8018,
+   8715
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1,CUDA2",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "64",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   10009,
+   8072,
+   8771
+  ]
+ },
+ "g3_mm_cuda1": {
+  "name": "g3_mm_cuda1",
+  "load_s": 6.028111457824707,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 7436.2,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CUDA1": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 64,
+    "CUDA1": 1169,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 21657.780000000002,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   8739,
+   9126,
+   8715
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1,CUDA2",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "64",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "CUDA1",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   8795,
+   9288,
+   8771
+  ]
+ },
+ "g3_mm_cuda2": {
+  "name": "g3_mm_cuda2",
+  "load_s": 6.0296525955200195,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 7436.2,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CUDA2": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 64,
+    "CUDA1": 64,
+    "CUDA2": 1169
+   },
+   "gpu_model_mib": 21657.780000000002,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   8739,
+   8018,
+   9823
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1,CUDA2",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "64",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "CUDA2",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   8795,
+   8072,
+   9985
+  ]
+ },
+ "g3_mm_cpu": {
+  "name": "g3_mm_cpu",
+  "load_s": 6.030730485916138,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 7436.2,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CPU": 248.1
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 64,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 21657.780000000002,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   8739,
+   8018,
+   8715
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1,CUDA2",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "64",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-mmdev",
+   "none",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   8795,
+   8072,
+   8771
+  ]
+ },
+ "g3_ts_3_4_3": {
+  "name": "g3_ts_3_4_3",
+  "load_s": 6.02767539024353,
+  "alloc": {
+   "model": {
+    "CUDA0": 6556.85,
+    "CUDA1": 8688.9,
+    "CUDA2": 6412.04,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 21657.79,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "idle_vram": [
+   8819,
+   10074,
+   7687
+  ],
+  "args": [
+   "-m",
+   "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "--alias",
+   "qwen4-35b-a3b",
+   "--device",
+   "CUDA0,CUDA1,CUDA2",
+   "--split-mode",
+   "layer",
+   "-ngl",
+   "auto",
+   "-fitt",
+   "64",
+   "-c",
+   "32768",
+   "-t",
+   "6",
+   "-b",
+   "2048",
+   "-ub",
+   "2048",
+   "--load-mode",
+   "none",
+   "-fa",
+   "on",
+   "-np",
+   "1",
+   "--cache-ram",
+   "0",
+   "-ts",
+   "3,4,3",
+   "--mmproj",
+   "/home/sihot/localLLM_v2/models/mmproj/mmproj-F16.gguf",
+   "-lv",
+   "4"
+  ],
+  "acc_mean": 0.9351851851851853,
+  "acc_fail": [
+   "describe",
+   "printer_warp"
+  ],
+  "idle_vram_after": [
+   8981,
+   10128,
+   7743
+  ]
+ }
+}

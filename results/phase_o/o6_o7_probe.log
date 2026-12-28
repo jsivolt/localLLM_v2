@@ -1,0 +1,28 @@
+== probe 2026-12-27T19:16:37-08:00 host=AI-06 ==
+eno1             UP             192.168.1.185/24 
+ztk4jlvcpe       UNKNOWN        172.30.100.6/16 
+-- 192.168.1.136:8766 route: 192.168.1.136 dev eno1 src 192.168.1.185 uid 1000 
+   try 1: FAILED (No route to host)
+   try 2: FAILED (No route to host)
+   try 3: FAILED (No route to host)
+   icmp: 2 packets transmitted, 0 received, 100% packet loss, time 1061ms  
+-- 192.168.8.112:8790 route: 192.168.8.112 via 192.168.1.1 dev eno1 src 192.168.1.185 uid 1000 
+   try 1: FAILED ()
+   try 2: FAILED ()
+   try 3: FAILED ()
+   icmp: 2 packets transmitted, 0 received, 100% packet loss, time 1015ms  
+-- local RTSP/printer credentials present on AI-06: 0 files (0 = none)
+== probe 2026-12-27T20:51:02-08:00 host=AI-06 ==
+eno1             UP             192.168.1.185/24 
+ztk4jlvcpe       UNKNOWN        172.30.100.6/16 
+-- 192.168.1.136:8766 route: 192.168.1.136 dev eno1 src 192.168.1.185 uid 1000 
+   try 1: FAILED (No route to host)
+   try 2: FAILED (No route to host)
+   try 3: FAILED (No route to host)
+   icmp: 2 packets transmitted, 0 received, 100% packet loss, time 1059ms  
+-- 192.168.8.112:8790 route: 192.168.8.112 via 192.168.1.1 dev eno1 src 192.168.1.185 uid 1000 
+   try 1: FAILED ()
+   try 2: FAILED ()
+   try 3: FAILED ()
+   icmp: 2 packets transmitted, 0 received, 100% packet loss, time 1014ms  
+-- local RTSP/printer credentials present on AI-06: 0 files (0 = none)

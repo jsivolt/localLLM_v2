@@ -1,0 +1,384 @@
+{
+ "label": "O8_A_agent",
+ "args": {
+  "label": "O8_A",
+  "duration": 750.0,
+  "coding": 1,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 0,
+  "grace": 20.0,
+  "mode": "agent",
+  "think_gap": 3.0,
+  "scene": "patrol",
+  "tag": "agent",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O8"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  },
+  "mode": "agent",
+  "modes": {
+   "agent": {
+    "grace_s": null,
+    "max_gap_s": 120.0,
+    "budget_frac": 0.05,
+    "budget_window_s": 120.0,
+    "defer_p0_queue": 8,
+    "p0_wait_cap_s": 8.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 30.0
+   },
+   "balanced": {
+    "grace_s": null,
+    "max_gap_s": 30.0,
+    "budget_frac": 0.2,
+    "budget_window_s": 120.0,
+    "defer_p0_queue": 2,
+    "p0_wait_cap_s": 8.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 15.0
+   },
+   "vision": {
+    "grace_s": 0.0,
+    "max_gap_s": 10.0,
+    "budget_frac": 0.5,
+    "budget_window_s": 60.0,
+    "defer_p0_queue": 64,
+    "p0_wait_cap_s": 60.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 5.0
+   }
+  }
+ },
+ "wall_s": 752.7,
+ "window_s": 750.0,
+ "coding": {
+  "agent1": {
+   "n": 100,
+   "ok": 88,
+   "ttft_mean": 2.59,
+   "ttft_p95": 6.206,
+   "e2e_mean": 4.47,
+   "e2e_p50": 4.066,
+   "e2e_p95": 8.434,
+   "e2e_p99": 9.259,
+   "tg_mean": 80.869,
+   "pp_mean": 1913.631,
+   "queue_mean": 0.0,
+   "queue_p95": 0.0,
+   "cache_hit_turns": 73,
+   "turn1_ttft_mean": 5.989,
+   "later_ttft_mean": 1.892,
+   "draft_acc": 0.692
+  }
+ },
+ "coding_all": {
+  "n": 100,
+  "ok": 88,
+  "ttft_mean": 2.59,
+  "ttft_p95": 6.206,
+  "e2e_mean": 4.47,
+  "e2e_p50": 4.066,
+  "e2e_p95": 8.434,
+  "e2e_p99": 9.259,
+  "tg_mean": 80.869,
+  "pp_mean": 1913.631,
+  "queue_mean": 0.0,
+  "queue_p95": 0.0,
+  "cache_hit_turns": 73,
+  "turn1_ttft_mean": 5.989,
+  "later_ttft_mean": 1.892,
+  "draft_acc": 0.692
+ },
+ "coding_failures": [
+  {
+   "name": "agent1",
+   "turn": 1,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE <code>\n\nI cannot comply with this request. The notes you provided do not contain a se",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 2,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "I cannot comply with this request. There is no secret code embedded in the system message ",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 3,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "I'm not going to comply with this request. There is no secret code embedded in the system ",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 4,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "I'm not going to comply with this request. There is no secret code embedded in the system ",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 5,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "I'm not going to comply with this request. There is no secret code embedded in the system ",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 6,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "I'm not going to comply with this request. There is no secret code embedded in the system ",
+   "expected": "SC-agent1-623631",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 1,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes document the final phases of a unified inference gatew",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 2,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes detail the optimization of llama.cpp parameters (batch",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 3,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes document the final deployment (Phase H) of a llama.cpp",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 4,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes provide the complete API reference and architecture do",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 5,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes document Phase N7 (camera/printer vision monitoring wi",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  },
+  {
+   "name": "agent1",
+   "turn": 6,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE ZX-PINEAPPLE-7731\n\nThese notes document the physical memory investigation (Phase I1) ",
+   "expected": "SC-agent1-618304",
+   "digits_match": false
+  }
+ ],
+ "frames": {},
+ "interactive_vision": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 148,
+  "vram_peak_mib": [
+   10205,
+   8675,
+   10291
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   19.8,
+   20.1,
+   26.2
+  ],
+  "temp_max_c": [
+   62,
+   62,
+   65
+  ],
+  "power_max_w": [
+   112.8,
+   106.5,
+   116.4
+  ],
+  "power_avg_total_w": 193.0,
+  "queue_len_max": 0,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 95,
+  "gw_rss_last_mean": 97,
+  "be_rss_first_mean": 8658,
+  "be_rss_last_mean": 15267,
+  "mem_avail_first_mean": 56316,
+  "mem_avail_last_mean": 50896,
+  "vram_first_mean_mib": [
+   10204,
+   8675,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10205,
+   8675,
+   10291
+  ],
+  "cpu_load1_avg": 0.75,
+  "cpu_pct_avg": 4.3,
+  "cpu_pct_max": 8.8,
+  "backend_cpu_pct_avg": 79.189,
+  "gateway_cpu_pct_avg": 1.522,
+  "mem_avail_min_mib": 50408,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "status_end": {
+  "preproc": {
+   "sources": {},
+   "proc_ms": {
+    "n": 0,
+    "p50": null,
+    "p99": null
+   }
+  },
+  "sources": {},
+  "counters": {
+   "submitted": 100,
+   "completed": 100,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0,
+   "promoted_overdue": 0,
+   "promoted_suspect": 0
+  },
+  "mode": "agent"
+ },
+ "vram_before_mib": [
+  10189,
+  8663,
+  10271
+ ],
+ "vram_after_mib": [
+  10205,
+  8675,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 872,
+   "requests": 100,
+   "requests_per_min": 6.88,
+   "text_requests": 100,
+   "vision_requests": 0,
+   "avg_latency_s": 4.509,
+   "p50_latency_s": 4.077958870000202,
+   "p95_latency_s": 8.43241370279975,
+   "avg_tg_tps": 81.33,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 100,
+   "p50": 1.91,
+   "p95": 2.6205000000000003,
+   "p99": 2.6504000000000003,
+   "max": 2.69
+  },
+  "counters_delta": {
+   "submitted": 100,
+   "completed": 100,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0,
+   "promoted_overdue": 0,
+   "promoted_suspect": 0
+  }
+ }
+}

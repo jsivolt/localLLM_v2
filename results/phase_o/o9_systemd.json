@@ -1,0 +1,107 @@
+{
+ "finished": "2026-12-28 03:17:00",
+ "wall_s": 81,
+ "results": [
+  {
+   "test": "unit_verify",
+   "result": "PASS",
+   "detail": "clean"
+  },
+  {
+   "test": "start_gateway_pulls_backend",
+   "result": "PASS",
+   "start_rc": 0,
+   "backend_ready_s": 10.3,
+   "backend_active": "active",
+   "gateway_active": "active",
+   "backend_entered_before_gateway": true
+  },
+  {
+   "test": "single_model_instance",
+   "result": "PASS",
+   "llama_server_pids": 1,
+   "vram_mib": [
+    10189,
+    8663,
+    10271
+   ]
+  },
+  {
+   "test": "health_check_script",
+   "result": "PASS",
+   "rc": 0,
+   "out": "gateway http://127.0.0.1:8088/health -> 200\nbackend http://127.0.0.1:8091/health -> 200\nqueue=0 running=0 background_paused=None resources_healthy=True conditions=[]"
+  },
+  {
+   "test": "duplicate_load_refused",
+   "result": "PASS",
+   "rc": 1,
+   "msg": "y running (would load the model twice):\n20349 /home/sihot/localLLM_v2/llama.cpp/build/bin/llama-server -m /home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M"
+  },
+  {
+   "test": "chat_through_gateway",
+   "result": "PASS"
+  },
+  {
+   "test": "backend_crash_recovery",
+   "result": "PASS",
+   "recovery_s": 28.1,
+   "gateway_pid_unchanged": true,
+   "gateway_reports_healthy_after_s": 2.1,
+   "restart_count": "1",
+   "vram_mib": [
+    10189,
+    8663,
+    10271
+   ]
+  },
+  {
+   "test": "gateway_crash_recovery",
+   "result": "PASS",
+   "recovery_s": 7.1,
+   "backend_untouched": true
+  },
+  {
+   "test": "gateway_restart",
+   "result": "PASS",
+   "seconds": 1.6,
+   "backend_unchanged": true
+  },
+  {
+   "test": "backend_restart",
+   "result": "PASS",
+   "seconds": 8.3,
+   "single_instance": true,
+   "gateway_healthy_after_s": 0.1
+  },
+  {
+   "test": "stop_and_gpu_release",
+   "result": "PASS",
+   "gateway_stop_s": 0.5,
+   "backend_stop_s": 1.0,
+   "vram_mib_after": [
+    15,
+    215,
+    15
+   ],
+   "listening": [],
+   "llama_pids": 0,
+   "unit_states": [
+    "inactive",
+    "inactive"
+   ]
+  },
+  {
+   "test": "not_enabled_for_autostart",
+   "result": "PASS",
+   "is_enabled": "disabled,disabled"
+  },
+  {
+   "test": "cold_start_after_stop",
+   "result": "PASS",
+   "seconds": 0.0
+  }
+ ],
+ "leftover_llama": 0,
+ "listening": []
+}

@@ -1,0 +1,5 @@
+cache_ram_mib,return_after_other_request_s,reprocessed_tokens_pct,backend_rss_max_gb,needle_correct_per_variant,leak_probes,session_tokens,source
+0,56.2,100,8.5,6/6,clean,121731,results/phase_o/o5_cr0.json
+2048,56.3,100,9.6,6/6,clean,121731,results/phase_o/o5_cr2048.json
+8192,1.35,0.03,13.5,6/6,clean,121731,results/phase_o/o5_cr8192.json
+16384,1.35,0.03,14.0,6/6,clean,121731,results/phase_o/o5_cr16384.json

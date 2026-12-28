@@ -1,0 +1,8 @@
+timestamp,profile,cycle,start_rc,startup_s,health,canary_rc,vram_mib_after_start,vram_mib_after_stop,stop_rc
+2026-12-26 12:47:41,agent_3gpu,1,0,10,health=200;noauth=401;auth=200,0,9069/8492/10291,15/32/15,0
+2026-12-26 12:47:58,agent_3gpu,2,0,10,health=200;noauth=401;auth=200,0,9069/8492/10291,15/32/15,0
+2026-12-26 12:48:15,agent_3gpu,3,0,10,health=200;noauth=401;auth=200,0,9069/8492/10291,15/32/15,0
+2026-12-26 13:23:22,speed_3gpu,1,0,10,health=200;noauth=401;auth=200,0,8077/7218/8869,15/32/15,0
+2026-12-26 13:23:39,speed_3gpu,2,0,10,health=200;noauth=401;auth=200,0,8077/7218/8869,15/32/15,0
+2026-12-26 13:30:24,long_context_3gpu,1,0,10,health=200;noauth=401;auth=200,0,9983/9502/9959,15/32/15,0
+2026-12-26 13:30:41,long_context_3gpu,2,0,9,health=200;noauth=401;auth=200,0,9983/9502/9959,15/32/15,0

@@ -1,0 +1,23 @@
+# Phase N9 TEST gateway (port 8089): same backend/clients as configs/gateway.yaml but with a tiny P0 execution limit so request-timeout handling can be exercised.
+# Test-only; never used for production.
+server:
+  host: 127.0.0.1
+  port: 8089
+  max_body_mb: 256
+  dashboard: false
+
+backends:
+  - id: ai06-unified
+    url: http://127.0.0.1:8091
+    key_file: configs/api_key
+    capabilities: [text, vision, video, tools]
+    model: qwen4-35b-a3b
+    kv_pool_tokens: 131072
+
+clients_file: configs/gateway_clients.yaml
+
+scheduler:
+  default_max_exec_s: {"0": 6, "1": 120, "2": 60, "3": 180}
+
+history:
+  sqlite_path: results/phase_n/n9_test_gateway_history.sqlite

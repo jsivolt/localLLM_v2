@@ -1,0 +1,88 @@
+{
+  "_comment": "Single source of truth for scripts/start_inference.sh. 'server_args' are passed to llama-server verbatim (host/port/api-key/--jinja/--no-webui are added by the script). All 'measured' numbers are correctness-gated rows in results/benchmark_results.csv.",
+  "host": "AI-06 (i9-9820X, 62 GiB, 2x RTX 3060 12 GB)",
+  "llama_cpp_commit": "22089e2be17c78565b3a63f3d3a2285ff008f83e",
+  "model": "Qwen4-35B-A3B UD-Q4_K_M (2 shards)",
+  "port": 8090,
+  "default_profile": "agent",
+  "profiles": {
+    "agent": {
+      "purpose": "OpenCode coding agent: 128K window, growing re-sent prefix is served from the prompt cache, MTP-3 for fast decode",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1", "--split-mode", "layer", "-ngl", "auto", "-fitt", "64",
+        "-c", "131072", "-t", "6", "-b", "2048", "-ub", "512",
+        "--load-mode", "none", "-fa", "on", "-ctk", "q4_0", "-ctv", "q4_0",
+        "-np", "1", "--cache-ram", "8192",
+        "--spec-type", "draft-mtp", "--spec-draft-n-max", "3"
+      ],
+      "measured": {
+        "cold_128K_prompt": {"pp_tps": 878, "ttft_s": 134.6},
+        "decode_after_118K_prompt_tps": 78.3,
+        "short_prompt_decode_tps": 96.1,
+        "cached_prefix_ttft_s": 0.3,
+        "session_new_10K_tokens_ttft_s": "10-14",
+        "mtp_draft_acceptance": "97-100% (code ~80-94% at N=4/N=1 in Phase F)",
+        "needle_10_50_90": "9/9 correct",
+        "vram_mib": [11833, 11488]
+      }
+    },
+    "speed": {
+      "purpose": "Highest decode speed for short/medium contexts (<=16K)",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1", "--split-mode", "layer", "-ngl", "auto", "-fitt", "64",
+        "-c", "16384", "-t", "6", "-b", "2048", "-ub", "1024",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "4096",
+        "--spec-type", "draft-mtp", "--spec-draft-n-max", "3"
+      ],
+      "measured": {
+        "long_prompt_pp_tps": 1483,
+        "decode_tps": "93-101",
+        "tool_call_e2e_s": 3.3,
+        "no_mtp_reference": {"pp_tps": 2551, "tg_tps": 64.5, "short_tg_tps": 67.5}
+      }
+    },
+    "long_context": {
+      "purpose": "Best cold 128K prefill (bulk document / repo ingestion); MTP off because MTP halves prefill speed",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1", "--split-mode", "layer", "-ngl", "auto", "-fitt", "64",
+        "-c", "131072", "-t", "6", "-b", "2048", "-ub", "1024",
+        "--load-mode", "none", "-fa", "on", "-ctk", "q4_0", "-ctv", "q4_0",
+        "-np", "1", "--cache-ram", "8192"
+      ],
+      "measured": {
+        "pp_tps": 1547, "tg_tps": 52.6, "ttft_s": 76.4, "short_prompt_tg_tps": 62.4,
+        "needle_10_50_90": "12/12 correct", "vram_mib": [11783, 11784]
+      }
+    },
+    "single_gpu": {
+      "purpose": "Fallback using only GPU0 (e.g. if GPU1 is unavailable); GPU1 stays free",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0", "--split-mode", "none", "-ngl", "auto", "-fitt", "64",
+        "-c", "32768", "-t", "6", "-b", "4096", "-ub", "4096",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "4096"
+      ],
+      "measured": {
+        "pp_tps": 1149, "tg_tps": 32.2, "ttft_s": 25.0, "short_prompt_tg_tps": 34.4,
+        "needle_50": "3/3 correct", "vram_mib": [11869, 88],
+        "note": "-ub 4096 beats 2048 (PP 850) / 1024 (553) / 512 (340) on a single card because most experts run from host RAM; RSS ~19.7 GiB"
+      }
+    }
+  },
+  "opencode": {
+    "context_limit": 131072,
+    "output_limit": 16384,
+    "compaction_buffer": "15%",
+    "thinking": true,
+    "reasoning_effort_medium": "NOT USED (server chat template rejects it)"
+  }
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Hourly Qwen4 log rotation
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+
+[Install]
+WantedBy=timers.target

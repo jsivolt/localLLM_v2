@@ -1,0 +1,555 @@
+{
+ "F1_invalid_input": {
+  "passed": true,
+  "evidence": {
+   "malformed_json": {
+    "status": 400,
+    "code": "invalid_json",
+    "message": "request body is not valid JSON",
+    "expected": [
+     400,
+     422
+    ],
+    "ok": true
+   },
+   "missing_messages": {
+    "status": 400,
+    "code": "invalid_request_error",
+    "message": "'messages' must be a non-empty array",
+    "expected": [
+     400,
+     422
+    ],
+    "ok": true
+   },
+   "empty_messages": {
+    "status": 400,
+    "code": "invalid_request_error",
+    "message": "'messages' must be a non-empty array",
+    "expected": [
+     400,
+     422
+    ],
+    "ok": true
+   },
+   "bad_role": {
+    "status": 400,
+    "code": "invalid_request_error",
+    "message": "messages[0].role must be one of ['assistant', 'developer', 'system', 'tool', 'user']",
+    "expected": [
+     400,
+     422,
+     500,
+     502
+    ],
+    "ok": true
+   },
+   "bad_base64_image": {
+    "status": 400,
+    "code": "upstream_error",
+    "message": "the inference backend rejected or failed the request",
+    "expected": [
+     400,
+     422,
+     500,
+     502
+    ],
+    "ok": true
+   },
+   "context_overflow": {
+    "status": 400,
+    "code": "context_length_exceeded",
+    "message": "request needs ~233341 input + 64 output tokens which exceeds the 131072-token budget of client class",
+    "expected": [
+     400,
+     413
+    ],
+    "ok": true
+   },
+   "no_key": {
+    "status": 401,
+    "code": "invalid_api_key",
+    "message": "missing or invalid API key",
+    "expected": [
+     401
+    ],
+    "ok": true
+   },
+   "wrong_key": {
+    "status": 401,
+    "code": "invalid_api_key",
+    "message": "missing or invalid API key",
+    "expected": [
+     401
+    ],
+    "ok": true
+   },
+   "frame_bad_base64": {
+    "status": 400,
+    "code": "invalid_image",
+    "message": "image is not a decodable JPEG/PNG",
+    "expected": [
+     400,
+     422
+    ],
+    "ok": true
+   },
+   "frame_from_coding_client": {
+    "status": 403,
+    "code": "class_not_permitted",
+    "message": "frame submission requires a camera or printer client",
+    "expected": [
+     403
+    ],
+    "ok": true
+   },
+   "admin_endpoint_as_coding": {
+    "status": 403,
+    "code": null,
+    "message": "",
+    "expected": [
+     403
+    ],
+    "ok": true
+   },
+   "unknown_task": {
+    "status": 404,
+    "code": null,
+    "message": "",
+    "expected": [
+     404
+    ],
+    "ok": true
+   },
+   "backend_idle_after_s": 0.0,
+   "canary_after_invalid_input": true,
+   "health": 200
+  },
+  "ts": "2026-12-27T16:42:20"
+ },
+ "F2_queue_full": {
+  "passed": true,
+  "evidence": {
+   "a_default_rate_limit": {
+    "responses": [
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      429,
+      "rate_limit_exceeded",
+      "2"
+     ],
+     [
+      429,
+      "rate_limit_exceeded",
+      "2"
+     ],
+     [
+      429,
+      "rate_limit_exceeded",
+      "2"
+     ],
+     [
+      429,
+      "rate_limit_exceeded",
+      "2"
+     ],
+     [
+      429,
+      "rate_limit_exceeded",
+      "2"
+     ]
+    ],
+    "accepted": 3,
+    "limited": 5,
+    "retry_after_on_all_429": true
+   },
+   "b_per_client_queue_limit": {
+    "responses": [
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      202,
+      "queued",
+      null
+     ],
+     [
+      429,
+      "client_queue_limit",
+      "3"
+     ],
+     [
+      429,
+      "client_queue_limit",
+      "3"
+     ],
+     [
+      429,
+      "client_queue_limit",
+      "3"
+     ],
+     [
+      429,
+      "client_queue_limit",
+      "3"
+     ]
+    ],
+    "accepted": 4,
+    "rejected": [
+     "client_queue_limit",
+     "client_queue_limit",
+     "client_queue_limit",
+     "client_queue_limit"
+    ],
+    "retry_after_on_all_429": true
+   },
+   "c_global_queue_full": {
+    "max_queue_set_to": 4,
+    "responses": [
+     [
+      429,
+      "queue_full",
+      "5"
+     ],
+     [
+      429,
+      "queue_full",
+      "5"
+     ]
+    ],
+    "retry_after_on_all_429": true
+   },
+   "c_p0_still_admitted_when_queue_full": {
+    "status": 200
+   },
+   "coding_request_status": 200,
+   "gateway_clear_after_s": 31.85,
+   "queue_after": {
+    "queued": 0,
+    "running": 0
+   },
+   "params_restored": {
+    "max_queue": 64,
+    "client_rpm": {
+     "camera_front": 30,
+     "camera_garage": 30
+    }
+   }
+  },
+  "ts": "2026-12-27T16:47:06"
+ },
+ "F3_client_disconnect": {
+  "passed": true,
+  "evidence": {
+   "nonstream_during_prefill": [
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.01,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "stream_during_prefill": [
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.01,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 1.02,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "stream_during_decode": [
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    },
+    {
+     "backend_idle_after_s": 0.26,
+     "gateway_clear_after_s": 0.0
+    }
+   ],
+   "gateway_cancel_log_last9": [
+    {
+     "task_id": "t-1798418829-22-684071",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 852,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798418832.617049
+    },
+    {
+     "task_id": "t-1798418833-23-21fbef",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 906,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798418837.199906
+    },
+    {
+     "task_id": "t-1798418838-24-1929c2",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 908,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798418841.7251763
+    },
+    {
+     "task_id": "t-1798418842-25-57fbcc",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 902,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.503,
+     "ts": 1798418846.2409027
+    },
+    {
+     "task_id": "t-1798418847-26-b242f7",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 909,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.502,
+     "ts": 1798418850.7705162
+    },
+    {
+     "task_id": "t-1798418851-27-275942",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 964,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.501,
+     "ts": 1798418855.344931
+    },
+    {
+     "task_id": "t-1798418856-28-4501c3",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 58,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 3.024,
+     "ts": 1798418859.4874487
+    },
+    {
+     "task_id": "t-1798418860-29-a9da47",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 108,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.131,
+     "ts": 1798418862.9331198
+    },
+    {
+     "task_id": "t-1798418864-30-580778",
+     "reason": "client_disconnect",
+     "backend_confirmed_idle": true,
+     "confirm_ms": 57,
+     "busy_slots_after": 0,
+     "exec_s_before_cancel": 2.116,
+     "ts": 1798418866.2620835
+    }
+   ],
+   "all_confirmed_idle": true,
+   "canary_after": true
+  },
+  "ts": "2026-12-27T16:47:48"
+ },
+ "F4_request_timeout": {
+  "passed": true,
+  "evidence": {
+   "nonstream": {
+    "status": 504,
+    "after_s": 6.07,
+    "error": "max_exec_exceeded",
+    "backend_idle_after_s": 0.0
+   },
+   "stream_http_status": 200,
+   "stream": {
+    "after_s": 6.06,
+    "sse_events": 454,
+    "last_event": "data: [DONE]",
+    "backend_idle_after_s": 0.0
+   },
+   "canary_after_on_test_gateway": true
+  },
+  "ts": "2026-12-27T16:48:01"
+ },
+ "F5_gateway_restart": {
+  "passed": true,
+  "evidence": {
+   "client_view": {
+    "status": 200,
+    "end": "stream ended normally",
+    "events": 312,
+    "after_s": 8.03
+   },
+   "gateway_down_after_s": 3.54,
+   "backend_idle_after_gateway_stop_s": 0.0,
+   "backend_health_while_gateway_down": 200,
+   "gateway_restart_s": 0.56,
+   "start_output": "gateway up on 127.0.0.1:8088 (pid 71491)",
+   "status_after": {
+    "backend_healthy": true,
+    "slots": 1,
+    "queue": 0,
+    "running": 0
+   },
+   "canary_after": true
+  },
+  "ts": "2026-12-27T16:48:18"
+ },
+ "F6_llama_server_restart": {
+  "passed": true,
+  "evidence": {
+   "held_frame_before_fault": "queued",
+   "in_flight_client_view": {
+    "status": 200,
+    "last_event": "data: {\"error\":{\"code\":503,\"message\":\"server is shutting down\",\"type\":\"unavailable_error\"}}",
+    "error_event": "data: {\"error\":{\"code\":503,\"message\":\"server is shutting down\",\"type\":\"unavailable_error\"}}",
+    "end": "stream closed",
+    "events": 1,
+    "after_s": 4.08
+   },
+   "fault_to_client_error_s": 2.02,
+   "new_request_while_down": {
+    "status": 502,
+    "after_s": 0.01,
+    "code": "backend_unavailable"
+   },
+   "gateway_health_503_detected_after_s": 8.6,
+   "new_frame_while_down": 503,
+   "queue_state_while_down_10s": {
+    "queued": 1,
+    "running": 0
+   },
+   "held_frame_final_state": "queued",
+   "server_start_s": 9.2,
+   "server_start_rc": 0,
+   "server_canary_line": [
+    "vision canary: PASS (answer='2', prompt_tokens=260)",
+    "READY  http://127.0.0.1:8091/v1  (tag unified, pid 71847)"
+   ],
+   "gateway_recovered": true,
+   "gateway_recovery_after_backend_ready_s": 0.0,
+   "slots_after": 1,
+   "queue_after": {
+    "queued": 0,
+    "running": 1
+   },
+   "text_canary_after": true,
+   "vision_canary_after": true,
+   "vision_canary_detail": {
+    "ok": true,
+    "status": 200,
+    "text": "{\n    \"person\": \"left\",\n    \"light\": \"on\",\n    \"door\": \"closed\"\n}",
+    "error": "None"
+   },
+   "unique_server_processes": 1
+  },
+  "ts": "2026-12-27T16:53:09"
+ },
+ "F7_llama_server_crash_kill9": {
+  "passed": true,
+  "evidence": {
+   "held_frame_before_fault": "queued",
+   "in_flight_client_view": {
+    "status": 200,
+    "last_event": "data: [DONE]",
+    "error_event": "data: {\"error\": {\"message\": \"upstream connection failed: RemoteProtocolError\", \"type\": \"server_error\", \"code\": \"backend_unavailable\"}}",
+    "end": "stream closed",
+    "events": 2,
+    "after_s": 4.28
+   },
+   "fault_to_client_error_s": 0.25,
+   "new_request_while_down": {
+    "status": 502,
+    "after_s": 0.01,
+    "code": "backend_unavailable"
+   },
+   "gateway_health_503_detected_after_s": 7.8,
+   "new_frame_while_down": 503,
+   "queue_state_while_down_10s": {
+    "queued": 1,
+    "running": 0
+   },
+   "held_frame_final_state": "queued",
+   "server_start_s": 9.2,
+   "server_start_rc": 0,
+   "server_canary_line": [
+    "vision canary: PASS (answer='2', prompt_tokens=260)",
+    "READY  http://127.0.0.1:8091/v1  (tag unified, pid 71946)"
+   ],
+   "gateway_recovered": true,
+   "gateway_recovery_after_backend_ready_s": 0.0,
+   "slots_after": 1,
+   "queue_after": {
+    "queued": 0,
+    "running": 1
+   },
+   "text_canary_after": true,
+   "vision_canary_after": true,
+   "vision_canary_detail": {
+    "ok": true,
+    "status": 200,
+    "text": "{\n    \"person\": \"left\",\n    \"light\": \"on\",\n    \"door\": \"closed\"\n}",
+    "error": "None"
+   },
+   "unique_server_processes": 1
+  },
+  "ts": "2026-12-27T16:53:45"
+ },
+ "F8_fake_backend_oom_and_disconnect": {
+  "passed": true,
+  "evidence": {
+   "pytest_tail": [
+    "....                                                                     [100%]",
+    "4 passed, 18 deselected in 6.95s"
+   ],
+   "note": "OOM text injected by a fake backend; a real GPU OOM was NOT induced (it would risk the shared GPUs)"
+  },
+  "ts": "2026-12-27T16:49:43"
+ }
+}

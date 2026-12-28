@@ -1,0 +1,297 @@
+{
+ "camera_front": {
+  "frames": 18,
+  "skipped": 11,
+  "queued": 7,
+  "done": 7,
+  "expired": 0,
+  "cancelled": 0,
+  "failed": 0,
+  "http_err": 0,
+  "latency_s": {
+   "n": 7,
+   "mean": 3.45,
+   "max": 6.09,
+   "min": 2.78
+  },
+  "valid_json": 7,
+  "person_detected": 7
+ },
+ "camera_garage": {
+  "frames": 18,
+  "skipped": 11,
+  "queued": 7,
+  "done": 7,
+  "expired": 0,
+  "cancelled": 0,
+  "failed": 0,
+  "http_err": 0,
+  "latency_s": {
+   "n": 7,
+   "mean": 5.5,
+   "max": 6.47,
+   "min": 3.11
+  },
+  "valid_json": 7,
+  "person_detected": 7
+ },
+ "max_pending_per_source": 1,
+ "frames_detail": {
+  "camera_front": [
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "first_frame_or_forced",
+    "score": null,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_left",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_left",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_center",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02103,
+    "state": "done"
+   },
+   {
+    "name": "camera_center",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_right",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02082,
+    "state": "done"
+   },
+   {
+    "name": "camera_right",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02059,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   }
+  ],
+  "camera_garage": [
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "first_frame_or_forced",
+    "score": null,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_left",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_left",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_center",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02103,
+    "state": "done"
+   },
+   {
+    "name": "camera_center",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_right",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02082,
+    "state": "done"
+   },
+   {
+    "name": "camera_right",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_a",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.02059,
+    "state": "done"
+   },
+   {
+    "name": "camera_a",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   },
+   {
+    "name": "camera_b",
+    "status": "queued",
+    "reason": "motion",
+    "score": 0.45572,
+    "state": "done"
+   },
+   {
+    "name": "camera_b",
+    "status": "skipped",
+    "reason": "no_motion",
+    "score": 0.0,
+    "state": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"label": "np4_kvu_mtp2", "total_slots": 4, "n_ctx_per_slot": [131072, 131072, 131072, 131072], "modalities": {"vision": true, "video": true, "audio": false}}

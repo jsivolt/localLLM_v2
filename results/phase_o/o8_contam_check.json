@@ -1,0 +1,20 @@
+{
+ "hits_in_phase_o_reports": 6,
+ "conditions": {
+  "CLEAN": {
+   "n": 12,
+   "correct": 12,
+   "failed": 0
+  },
+  "QUOTED": {
+   "n": 12,
+   "correct": 10,
+   "failed": 2
+  },
+  "QUOTED_REDACTED": {
+   "n": 12,
+   "correct": 12,
+   "failed": 0
+  }
+ }
+}

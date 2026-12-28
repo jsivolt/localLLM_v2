@@ -1,0 +1,63 @@
+{
+ "priority_live": {
+  "observed_start_order": [
+   "blocker",
+   "coding2",
+   "event",
+   "patrol",
+   "batch"
+  ],
+  "rows": [
+   {
+    "name": "blocker",
+    "http": 200,
+    "priority": "P0",
+    "start_offset_s": 0.0,
+    "queue_wait_s": 0.0,
+    "exec_s": 6.795
+   },
+   {
+    "name": "coding2",
+    "http": 200,
+    "priority": "P0",
+    "start_offset_s": 6.79,
+    "queue_wait_s": 5.842,
+    "exec_s": 0.531
+   },
+   {
+    "name": "event",
+    "http": 200,
+    "priority": "P1",
+    "start_offset_s": 7.33,
+    "queue_wait_s": 6.225,
+    "exec_s": 0.817
+   },
+   {
+    "name": "patrol",
+    "http": 408,
+    "priority": "P2",
+    "start_offset_s": 11.14,
+    "queue_wait_s": 10.34,
+    "exec_s": 0.0
+   },
+   {
+    "name": "batch",
+    "http": 200,
+    "priority": "P3",
+    "start_offset_s": 27.9,
+    "queue_wait_s": 26.643,
+    "exec_s": 0.885
+   }
+  ]
+ },
+ "background_hold": {
+  "http": 408,
+  "patrol_total_s": 10.75,
+  "queue_wait_s": 10.744,
+  "exec_s": 0.0
+ },
+ "event_not_held": {
+  "http": 200,
+  "queue_wait_s": 0.0
+ }
+}

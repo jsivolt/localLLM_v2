@@ -1,0 +1,23 @@
+[Unit]
+Description=Phase N unified Qwen4-35B-A3B llama-server (text+vision+video, 127.0.0.1:8091)
+Documentation=file:///home/sihot/localLLM_v2/reports/phase_n_inference_gateway/deployment_manual.md
+After=network.target
+StartLimitIntervalSec=600
+StartLimitBurst=3
+# NOTE: shares the 3 GPUs with the legacy text service (scripts/start_inference.sh, port 8090). They must never run at the same time:
+# run scripts/stop_inference.sh before enabling this unit (see rollback_plan.md).
+
+[Service]
+Type=forking
+WorkingDirectory=/home/sihot/localLLM_v2
+Environment=NP=1 MTP_N=2 CTX=131072 KV=f16 UB=512 FITT=64 CACHE_RAM=8192 PORT=8091 HOST=127.0.0.1 LV=0
+ExecStart=/home/sihot/localLLM_v2/scripts/start_unified_server.sh
+ExecStop=/home/sihot/localLLM_v2/scripts/stop_unified_server.sh
+PIDFile=/home/sihot/localLLM_v2/run/unified.pid
+TimeoutStartSec=600
+TimeoutStopSec=60
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target

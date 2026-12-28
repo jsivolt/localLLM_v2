@@ -1,0 +1,28 @@
+# Optional single-node configuration — BALANCED. Same model server as optimal_agent_config.yaml; only the Gateway mode differs.
+# Effective runtime file: configs/gateway_o_balanced_ms.yaml, or switch at runtime: PATCH /api/admin/params {"mode":"balanced"} (not persisted) / dashboard.
+profile: balanced_np1
+status: prepared, optional, NOT the default
+
+unified_server: {same_as: optimal_agent_config.yaml}
+
+gateway:
+  host: 127.0.0.1
+  port: 8088
+  config_file: configs/gateway_o_balanced_ms.yaml
+
+scheduler:
+  mode: balanced
+  interactive_grace_s: 20
+  modes:
+    balanced: {max_gap_s: 30, budget_frac: 0.20, budget_window_s: 120, defer_p0_queue: 2, p0_wait_cap_s: 8, suspect_promote: true, suspect_cooldown_s: 15}
+  preemption: false
+
+vision:
+  preproc: {enabled: true, motion_suspect: true, max_skip_s: 60}
+
+measured_expectations:             # real runs, SIMULATED frames
+  coding_tg_tps: "80.2-81.7"
+  coding_e2e_penalty: "+7...+23 % depending on scenario (see O8/O10); NOT inside the <= 10 % target in every scenario"
+  camera_analysis_rate: "10.6-11.3 % overall (48-68 % of the frames passed by the CPU filter)"
+  camera_max_observation_gap_s: "66-93 (the configured 30 s limit is not reachable on one NP=1 slot)"
+  use_when: "temporary monitoring where seeing the cameras matters more than ~10-20 % agent latency"

@@ -1,0 +1,342 @@
+{
+ "label": "O8_B_agent",
+ "args": {
+  "label": "O8_B",
+  "duration": 750.0,
+  "coding": 2,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 0,
+  "grace": 20.0,
+  "mode": "agent",
+  "think_gap": 3.0,
+  "scene": "patrol",
+  "tag": "agent",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O8"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  },
+  "mode": "agent",
+  "modes": {
+   "agent": {
+    "grace_s": null,
+    "max_gap_s": 120.0,
+    "budget_frac": 0.05,
+    "budget_window_s": 120.0,
+    "defer_p0_queue": 8,
+    "p0_wait_cap_s": 8.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 30.0
+   },
+   "balanced": {
+    "grace_s": null,
+    "max_gap_s": 30.0,
+    "budget_frac": 0.2,
+    "budget_window_s": 120.0,
+    "defer_p0_queue": 2,
+    "p0_wait_cap_s": 8.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 15.0
+   },
+   "vision": {
+    "grace_s": 0.0,
+    "max_gap_s": 10.0,
+    "budget_frac": 0.5,
+    "budget_window_s": 60.0,
+    "defer_p0_queue": 64,
+    "p0_wait_cap_s": 60.0,
+    "suspect_promote": true,
+    "suspect_cooldown_s": 5.0
+   }
+  }
+ },
+ "wall_s": 756.4,
+ "window_s": 750.0,
+ "coding": {
+  "agent1": {
+   "n": 79,
+   "ok": 79,
+   "ttft_mean": 4.922,
+   "ttft_p95": 8.291,
+   "e2e_mean": 6.607,
+   "e2e_p50": 6.036,
+   "e2e_p95": 10.317,
+   "e2e_p99": 11.426,
+   "tg_mean": 80.365,
+   "pp_mean": 1926.58,
+   "queue_mean": 1.824,
+   "queue_p95": 5.5,
+   "cache_hit_turns": 65,
+   "turn1_ttft_mean": 7.479,
+   "later_ttft_mean": 4.371,
+   "draft_acc": 0.686
+  },
+  "agent2": {
+   "n": 78,
+   "ok": 72,
+   "ttft_mean": 4.826,
+   "ttft_p95": 11.27,
+   "e2e_mean": 6.624,
+   "e2e_p50": 5.678,
+   "e2e_p95": 13.672,
+   "e2e_p99": 15.356,
+   "tg_mean": 81.3,
+   "pp_mean": 1910.134,
+   "queue_mean": 1.799,
+   "queue_p95": 5.798,
+   "cache_hit_turns": 60,
+   "turn1_ttft_mean": 10.87,
+   "later_ttft_mean": 3.618,
+   "draft_acc": 0.7
+  }
+ },
+ "coding_all": {
+  "n": 157,
+  "ok": 151,
+  "ttft_mean": 4.876,
+  "ttft_p95": 10.257,
+  "e2e_mean": 6.615,
+  "e2e_p50": 5.833,
+  "e2e_p95": 12.506,
+  "e2e_p99": 13.848,
+  "tg_mean": 80.811,
+  "pp_mean": 1918.738,
+  "queue_mean": 1.812,
+  "queue_p95": 5.5,
+  "cache_hit_turns": 125,
+  "turn1_ttft_mean": 9.044,
+  "later_ttft_mean": 4.009,
+  "draft_acc": 0.693
+ },
+ "coding_failures": [
+  {
+   "name": "agent2",
+   "turn": 1,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThe notes describe Phase O5, a KV cache optimization test on a 3-GPU setup sh",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  },
+  {
+   "name": "agent2",
+   "turn": 2,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThese notes detail Phase G's context window optimization on a 2-GPU setup, de",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  },
+  {
+   "name": "agent2",
+   "turn": 3,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThese notes present the Phase L final summary for Qwen4-35B-A3B native vision",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  },
+  {
+   "name": "agent2",
+   "turn": 4,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThese notes present the Phase J summary for scaling from 2 to 3\u00d7RTX 3060 GPUs",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  },
+  {
+   "name": "agent2",
+   "turn": 5,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThese notes cover Phase J3 (full GPU weight residency confirmed: all 21.5 GiB",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  },
+  {
+   "name": "agent2",
+   "turn": 6,
+   "status": 200,
+   "error": "",
+   "ok_status": true,
+   "answer_head": "CODE 482917\n\nThese notes present Phase O1, a 31-cell grace-matrix benchmark testing how ba",
+   "expected": "SC-agent2-582737",
+   "digits_match": false
+  }
+ ],
+ "frames": {},
+ "interactive_vision": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 148,
+  "vram_peak_mib": [
+   10207,
+   8677,
+   10293
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   29.1,
+   33.2,
+   40.2
+  ],
+  "temp_max_c": [
+   64,
+   65,
+   63
+  ],
+  "power_max_w": [
+   114.7,
+   107.8,
+   115.1
+  ],
+  "power_avg_total_w": 245.8,
+  "queue_len_max": 1,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 98,
+  "gw_rss_last_mean": 100,
+  "be_rss_first_mean": 14860,
+  "be_rss_last_mean": 14848,
+  "mem_avail_first_mean": 51177,
+  "mem_avail_last_mean": 51345,
+  "vram_first_mean_mib": [
+   10205,
+   8675,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10205,
+   8675,
+   10291
+  ],
+  "cpu_load1_avg": 1.24,
+  "cpu_pct_avg": 6.8,
+  "cpu_pct_max": 8.6,
+  "backend_cpu_pct_avg": 128.833,
+  "gateway_cpu_pct_avg": 1.838,
+  "mem_avail_min_mib": 50071,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "status_end": {
+  "preproc": {
+   "sources": {},
+   "proc_ms": {
+    "n": 0,
+    "p50": null,
+    "p99": null
+   }
+  },
+  "sources": {},
+  "counters": {
+   "submitted": 360,
+   "completed": 360,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0,
+   "promoted_overdue": 0,
+   "promoted_suspect": 0
+  },
+  "mode": "agent"
+ },
+ "vram_before_mib": [
+  10205,
+  8675,
+  10291
+ ],
+ "vram_after_mib": [
+  10205,
+  8675,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 876,
+   "requests": 173,
+   "requests_per_min": 11.85,
+   "text_requests": 173,
+   "vision_requests": 0,
+   "avg_latency_s": 6.412,
+   "p50_latency_s": 5.724821801000871,
+   "p95_latency_s": 11.814187061000485,
+   "avg_tg_tps": 80.91,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 360,
+   "p50": 1.795,
+   "p95": 2.5905000000000005,
+   "p99": 2.7482000000000006,
+   "max": 3.55
+  },
+  "counters_delta": {
+   "submitted": 157,
+   "completed": 157,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0,
+   "promoted_overdue": 0,
+   "promoted_suspect": 0
+  }
+ }
+}

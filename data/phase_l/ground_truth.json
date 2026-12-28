@@ -1,0 +1,96 @@
+{
+ "count_shapes": {
+  "red circle": 3,
+  "blue square": 2,
+  "green triangle": 4,
+  "yellow circle": 1,
+  "total": 10
+ },
+ "landscape": {
+  "must_mention": [
+   "house",
+   "tree",
+   "sun",
+   "hill|grass|mountain"
+  ],
+  "house_color": "red",
+  "door_color": "blue",
+  "n_trees": 3
+ },
+ "street": {
+  "car_color": "red",
+  "traffic_light": "red",
+  "umbrella_color": "blue",
+  "has_pedestrian": true
+ },
+ "ocr_invoice": {
+  "strings": [
+   "INVOICE #2024-0731",
+   "Northwind Robotics GmbH",
+   "2026-03-14",
+   "2026-04-13",
+   "NEMA17",
+   "$129.90",
+   "$ 285.90",
+   "SN-8F3K-2291"
+  ]
+ },
+ "ui_screenshot": {
+  "strings": [
+   "Network",
+   "192.168.1.185",
+   "Connection refused (code 502)",
+   "Retry in 30 seconds"
+  ],
+  "wifi_toggle": "on",
+  "auto_reconnect": "off",
+  "enabled_button": "Save",
+  "disabled_button": "Cancel"
+ },
+ "tech_drawing": {
+  "strings": [
+   "120",
+   "80",
+   "BRK-0457",
+   "REV: C",
+   "AL 6061"
+  ],
+  "hole_diameter": 30
+ },
+ "camera": {
+  "a": {
+   "person": "left",
+   "light": "on",
+   "door": "closed"
+  },
+  "b": {
+   "person": "right",
+   "light": "off",
+   "door": "open"
+  },
+  "left": "left",
+  "center": "center",
+  "right": "right"
+ },
+ "printer": {
+  "good": "normal",
+  "spaghetti": "spaghetti",
+  "detached": "detached",
+  "warp": "warping"
+ },
+ "diff": {
+  "changes": [
+   "door colour blue->yellow",
+   "sun removed",
+   "new purple square bottom-left"
+  ]
+ },
+ "real_newspaper": {
+  "strings": [
+   "MEN WALK ON MOON",
+   "The New York Times",
+   "1969"
+  ],
+  "file": "llama.cpp/tools/mtmd/test-1.jpeg"
+ }
+}

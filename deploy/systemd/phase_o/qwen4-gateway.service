@@ -1,0 +1,26 @@
+[Unit]
+Description=Qwen4 Inference Gateway (FastAPI, 127.0.0.1:8088 -> unified llama-server 8091)
+Documentation=file:///home/sihot/localLLM_v2/reports/phase_o_single_node_optimization/deployment_manual.md
+# Wants (not Requires/BindsTo): the Gateway must survive a llama-server restart; it reports the backend as unhealthy and recovers on its own.
+After=network.target qwen4-unified.service
+Wants=qwen4-unified.service
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=forking
+WorkingDirectory=/home/sihot/localLLM_v2
+Environment=GW_HOST=127.0.0.1 GW_PORT=8088 GATEWAY_CONFIG=/home/sihot/localLLM_v2/configs/gateway_o_motion_suspect.yaml
+ExecStart=/home/sihot/localLLM_v2/scripts/start_gateway.sh
+ExecStop=/home/sihot/localLLM_v2/scripts/stop_gateway.sh
+PIDFile=/home/sihot/localLLM_v2/run/gateway.pid
+# exit 4 = started but the backend is not healthy yet (still loading); that is not a failure of the Gateway
+SuccessExitStatus=4
+TimeoutStartSec=60
+TimeoutStopSec=40
+KillMode=control-group
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

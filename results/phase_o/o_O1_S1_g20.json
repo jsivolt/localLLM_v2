@@ -1,0 +1,201 @@
+{
+ "label": "O1_S1_g20",
+ "args": {
+  "label": "O1_S1",
+  "duration": 300.0,
+  "coding": 1,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 0,
+  "grace": 20.0,
+  "mode": null,
+  "think_gap": 3.0,
+  "tag": "g20",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O1"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  }
+ },
+ "wall_s": 304.3,
+ "window_s": 300.0,
+ "coding": {
+  "agent1": {
+   "n": 41,
+   "ok": 41,
+   "ttft_mean": 2.617,
+   "ttft_p95": 6.566,
+   "e2e_mean": 4.415,
+   "e2e_p50": 3.763,
+   "e2e_p95": 8.63,
+   "e2e_p99": 8.726,
+   "tg_mean": 81.855,
+   "pp_mean": 1927.738,
+   "queue_mean": 0.0,
+   "queue_p95": 0.0,
+   "cache_hit_turns": 34,
+   "turn1_ttft_mean": 5.925,
+   "later_ttft_mean": 1.936,
+   "draft_acc": 0.707
+  }
+ },
+ "coding_all": {
+  "n": 41,
+  "ok": 41,
+  "ttft_mean": 2.617,
+  "ttft_p95": 6.566,
+  "e2e_mean": 4.415,
+  "e2e_p50": 3.763,
+  "e2e_p95": 8.63,
+  "e2e_p99": 8.726,
+  "tg_mean": 81.855,
+  "pp_mean": 1927.738,
+  "queue_mean": 0.0,
+  "queue_p95": 0.0,
+  "cache_hit_turns": 34,
+  "turn1_ttft_mean": 5.925,
+  "later_ttft_mean": 1.936,
+  "draft_acc": 0.707
+ },
+ "coding_failures": [],
+ "frames": {},
+ "interactive_vision": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 59,
+  "vram_peak_mib": [
+   10205,
+   8615,
+   10291
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   15.3,
+   19.8,
+   25.6
+  ],
+  "temp_max_c": [
+   63,
+   61,
+   63
+  ],
+  "power_max_w": [
+   108.3,
+   94.9,
+   110.2
+  ],
+  "power_avg_total_w": 192.0,
+  "queue_len_max": 0,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 2,
+  "gw_rss_last_mean": 2,
+  "be_rss_first_mean": 10520,
+  "be_rss_last_mean": 15114,
+  "mem_avail_first_mean": 55311,
+  "mem_avail_last_mean": 51077,
+  "vram_first_mean_mib": [
+   10205,
+   8577,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10205,
+   8584,
+   10291
+  ],
+  "cpu_load1_avg": 0.73,
+  "cpu_pct_avg": 4.3,
+  "cpu_pct_max": 8.3,
+  "backend_cpu_pct_avg": 78.832,
+  "gateway_cpu_pct_avg": 0.0,
+  "mem_avail_min_mib": 49944,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "vram_before_mib": [
+  10205,
+  8577,
+  10291
+ ],
+ "vram_after_mib": [
+  10205,
+  8615,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 424,
+   "requests": 62,
+   "requests_per_min": 8.77,
+   "text_requests": 49,
+   "vision_requests": 13,
+   "avg_latency_s": 4.477,
+   "p50_latency_s": 3.7578293410006154,
+   "p95_latency_s": 8.679442798398668,
+   "avg_tg_tps": 81.37,
+   "error_rate": 0.0,
+   "cancelled": 12,
+   "expired": 1
+  },
+  "overhead_ms": {
+   "n": 49,
+   "p50": 1.7000000000000002,
+   "p95": 2.576,
+   "p99": 2.6252000000000004,
+   "max": 2.6300000000000003
+  },
+  "counters_delta": {
+   "submitted": 41,
+   "completed": 41,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  }
+ }
+}

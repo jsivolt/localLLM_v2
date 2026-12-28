@@ -1,0 +1,633 @@
+timestamp,phase,config,test,rep,client,priority,ok,status,queue_wait_s,ttft_s,e2e_s,prompt_tokens,completion_tokens,pp_tps,tg_tps,draft_acc,vram0_mib,vram1_mib,vram2_mib,notes
+2026-12-27T12:40:44,N1_backend,functional,text,1,,,1,200,,,0.31,35,2,,,,,,,Paris
+2026-12-27T12:40:44,N1_backend,functional,coding_agent (code executed),1,,,1,200,,,1.39,65,109,,,,,,,"ok
+"
+2026-12-27T12:40:44,N1_backend,functional,single_image,1,,,1,200,,,1.04,920,2,,,,,,,2
+2026-12-27T12:40:44,N1_backend,functional,multi_image,1,,,1,200,,,1.76,1819,2,,,,,,,1
+2026-12-27T12:40:44,N1_backend,functional,native_video,1,,,1,200,,,1.97,1196,4,,,,,,,left to right
+2026-12-27T12:40:44,N1_backend,functional,json_schema+image,1,,,1,200,,,1.68,913,28,,,,,,,"{'blue_squares': 2, 'red_circles': 3}"
+2026-12-27T12:40:44,N1_backend,functional,streaming,1,,,1,200,,0.26,0.36,38,10,,,,,,,1 2 3 4 5
+2026-12-27T12:40:44,N1_backend,functional,tool_calling,1,,,1,200,,,0.65,180,26,,,,,,,"[{""type"": ""function"", ""function"": {""name"": ""get_weather"", ""arguments"": ""{\""city\"":\""Paris\""}""}, ""id"": ""0uWD6hZcSX9kCy4C0"
+2026-12-27T12:40:44,N1_backend,functional,tool_calling_stream,1,,,1,200,,0.26,0.45,180,27,,,,,,,"[{""id"": ""UiHDAolYO8hhIry7XGtxWOV1jUCxsQ4Q"", ""type"": ""function"", ""function"": {""name"": ""get_weather"", ""arguments"": ""{\""cit"
+2026-12-27T12:40:44,N1_backend,functional,image+tool_calling,1,,,1,200,,,1.48,1084,37,,,,,,,"[{""type"": ""function"", ""function"": {""name"": ""record_count"", ""arguments"": ""{\""color\"":\""blue\"",\""count\"":2}""}, ""id"": ""zpm9"
+2026-12-27T12:40:44,N1_backend,functional,agent_tool_loop,1,,,1,200,,,1.56,248,126,,,,,,,"The file `main.py` defines one function:
+
+**`fibonacci_checksum(n)`** — It takes"
+2026-12-27T12:49:03,N2-gateway,functional,text,1,,,1,200,,,0.35,35,2,,,,,,,Paris
+2026-12-27T12:49:03,N2-gateway,functional,coding_agent (code executed),1,,,1,200,,,1.38,65,109,,,,,,,"ok
+"
+2026-12-27T12:49:03,N2-gateway,functional,single_image,1,,,1,200,,,1.0,920,2,,,,,,,2
+2026-12-27T12:49:03,N2-gateway,functional,multi_image,1,,,1,200,,,0.29,1819,2,,,,,,,1
+2026-12-27T12:49:03,N2-gateway,functional,native_video,1,,,1,200,,,0.37,1196,4,,,,,,,left to right
+2026-12-27T12:49:03,N2-gateway,functional,json_schema+image,1,,,1,200,,,1.64,913,28,,,,,,,"{'blue_squares': 2, 'red_circles': 3}"
+2026-12-27T12:49:03,N2-gateway,functional,streaming,1,,,1,200,,0.26,0.35,38,10,,,,,,,1 2 3 4 5
+2026-12-27T12:49:03,N2-gateway,functional,tool_calling,1,,,1,200,,,0.53,180,26,,,,,,,"[{""type"": ""function"", ""function"": {""name"": ""get_weather"", ""arguments"": ""{\""city\"":\""Paris\""}""}, ""id"": ""apSMVPohS6RJZders"
+2026-12-27T12:49:03,N2-gateway,functional,tool_calling_stream,1,,,1,200,,0.26,0.46,180,27,,,,,,,"[{""id"": ""pZKRQTdgxajkraBkYGbdtfPusORiQJHm"", ""type"": ""function"", ""function"": {""name"": ""get_weather"", ""arguments"": ""{\""cit"
+2026-12-27T12:49:03,N2-gateway,functional,image+tool_calling,1,,,1,200,,,0.55,1084,37,,,,,,,"[{""type"": ""function"", ""function"": {""name"": ""record_count"", ""arguments"": ""{\""color\"":\""blue\"",\""count\"":2}""}, ""id"": ""ybfH"
+2026-12-27T12:49:03,N2-gateway,functional,agent_tool_loop,1,,,1,200,,,1.55,248,126,,,,,,,"The file `main.py` defines one function:
+
+**`fibonacci_checksum(n)`** — It takes"
+2026-12-27T12:49:54,N2,gateway-overhead,overhead_nonstream,1,,,1,,,,0.097,,,,,,,,,added median 3.9ms p95 6.9ms n=150
+2026-12-27T12:52:13,N2,gateway-overhead,overhead_stream,1,,,1,,,,0.103,,,,,,,,,added median 0.7ms p95 3.0ms n=150
+2026-12-27T12:53:05,N2,gateway-overhead,overhead_nonstream,1,,,1,,,,0.098,,,,,,,,,added median 4.1ms p95 9.5ms n=200
+2026-12-27T12:54:35,N2,gateway-overhead,overhead_stream,1,,,1,,,,0.103,,,,,,,,,added median 0.5ms p95 3.2ms n=200
+2026-12-27T13:09:31,N3,live-1slot,priority_blocker,1,blocker,P0,1,,0.0,,6.795,,,,,,,,,start_offset=0.0s
+2026-12-27T13:09:31,N3,live-1slot,priority_coding2,1,coding2,P0,1,,5.842,,0.531,,,,,,,,,start_offset=6.79s
+2026-12-27T13:09:31,N3,live-1slot,priority_event,1,event,P1,1,,6.225,,0.817,,,,,,,,,start_offset=7.33s
+2026-12-27T13:09:31,N3,live-1slot,priority_patrol,1,patrol,P2,0,,10.34,,0.0,,,,,,,,,start_offset=11.14s
+2026-12-27T13:09:31,N3,live-1slot,priority_batch,1,batch,P3,1,,26.643,,0.885,,,,,,,,,start_offset=27.9s
+2026-12-27T13:10:10,N3,np1-cache-evict,cold_prefill,1,opencode,,1,200,,13.499,13.753,30074,24,2240.5,90.9,1.0,,,,prompt_n=30061 cache_n=13
+2026-12-27T13:10:11,N3,np1-cache-evict,warm_followup,1,opencode,,1,200,,0.222,0.476,30074,24,101.2,91.2,1.0,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:12,N3,np1-cache-evict,camera_snapshot,1,opencode,,1,200,,1.564,1.712,914,14,988.3,88.1,0.8,,,,prompt_n=914 cache_n=0
+2026-12-27T13:10:13,N3,np1-cache-evict,followup_after_camera,1,opencode,,1,200,,0.496,0.685,30074,14,96.8,69.4,0.583,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:13,N3,np1-cache-evict,warm_followup_again,1,opencode,,1,200,,0.216,0.402,30074,14,101.4,70.2,0.583,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:14,N3,np1-cache-evict,cold_prefill,2,opencode,,1,200,,0.216,0.467,30074,24,101.3,92.0,1.0,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:14,N3,np1-cache-evict,warm_followup,2,opencode,,1,200,,0.219,0.467,30074,24,101.6,93.3,0.938,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:16,N3,np1-cache-evict,camera_snapshot,2,opencode,,1,200,,1.557,1.704,914,14,995.3,89.3,0.8,,,,prompt_n=914 cache_n=0
+2026-12-27T13:10:17,N3,np1-cache-evict,followup_after_camera,2,opencode,,1,200,,0.5,0.686,30074,14,96.7,70.3,0.583,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:17,N3,np1-cache-evict,warm_followup_again,2,opencode,,1,200,,0.22,0.35,30074,11,100.8,78.3,0.875,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:18,N3,np1-cache-evict,cold_prefill,3,opencode,,1,200,,0.224,0.475,30074,24,99.0,92.2,1.0,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:18,N3,np1-cache-evict,warm_followup,3,opencode,,1,200,,0.227,0.327,30074,10,100.4,90.9,1.0,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:20,N3,np1-cache-evict,camera_snapshot,3,opencode,,1,200,,1.55,1.697,914,14,995.5,89.1,0.8,,,,prompt_n=914 cache_n=0
+2026-12-27T13:10:20,N3,np1-cache-evict,followup_after_camera,3,opencode,,1,200,,0.516,0.702,30074,14,96.4,70.3,0.583,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:10:21,N3,np1-cache-evict,warm_followup_again,3,opencode,,1,200,,0.216,0.374,30074,11,101.1,64.0,0.5,,,,prompt_n=20 cache_n=30054
+2026-12-27T13:31:09,N6,np1_mtp2,solo_coding:coding,1,opencode,,1,,0.0,2.044,4.983,4008,235,2036.6,79.6,,,,,kind=text agg_tps=47.11 wall=4.988
+2026-12-27T13:31:14,N6,np1_mtp2,solo_coding:coding,2,opencode,,1,,0.0,2.033,5.253,3682,256,1981.6,79.2,,,,,kind=text agg_tps=48.67 wall=5.26
+2026-12-27T13:31:20,N6,np1_mtp2,solo_coding:coding,3,opencode,,1,,0.0,2.454,5.428,4740,256,2064.1,85.8,,,,,kind=text agg_tps=47.1 wall=5.436
+2026-12-27T13:31:23,N6,np1_mtp2,solo_image:image,1,webui,,1,,0.0,2.21,2.607,2088,16,1067.7,37.9,,,,,kind=image agg_tps=6.12 wall=2.614
+2026-12-27T13:31:25,N6,np1_mtp2,solo_image:image,2,webui,,1,,0.0,2.052,2.231,2089,14,1095.8,72.5,,,,,kind=image agg_tps=6.26 wall=2.237
+2026-12-27T13:31:28,N6,np1_mtp2,solo_image:image,3,webui,,1,,0.0,2.092,2.39,2089,16,1075.3,50.4,,,,,kind=image agg_tps=6.68 wall=2.397
+2026-12-27T13:31:30,N6,np1_mtp2,solo_camera:camera,1,camera_front,,1,,0.0,1.109,1.44,923,28,971.4,82.6,,,,,kind=camera agg_tps=19.35 wall=1.447
+2026-12-27T13:31:31,N6,np1_mtp2,solo_camera:camera,2,camera_front,,1,,0.0,1.011,1.335,923,28,951.0,83.3,,,,,kind=camera agg_tps=20.89 wall=1.341
+2026-12-27T13:31:32,N6,np1_mtp2,solo_camera:camera,3,camera_front,,1,,0.0,0.991,1.314,923,28,957.6,83.5,,,,,kind=camera agg_tps=21.22 wall=1.32
+2026-12-27T13:31:53,N6,np1_mtp2,solo_video:video,1,batch_video,,1,,15.854,19.184,20.03,2315,74,767.8,86.3,,,,,kind=video agg_tps=3.69 wall=20.036
+2026-12-27T13:31:57,N6,np1_mtp2,solo_video:video,2,batch_video,,1,,0.0,3.202,4.044,2315,74,768.7,86.7,,,,,kind=video agg_tps=18.27 wall=4.05
+2026-12-27T13:32:01,N6,np1_mtp2,solo_video:video,3,batch_video,,1,,0.0,3.169,4.023,2315,74,769.6,85.8,,,,,kind=video agg_tps=18.37 wall=4.029
+2026-12-27T13:32:12,N6,np1_mtp2,text_text:codingA,1,opencode,,1,,0.0,1.822,5.115,3180,256,1859.6,77.5,,,,,kind=text agg_tps=48.92 wall=10.466
+2026-12-27T13:32:12,N6,np1_mtp2,text_text:codingB,1,opencode2,,1,,5.063,7.248,10.41,4243,256,2072.2,80.6,,,,,kind=text agg_tps=48.92 wall=10.466
+2026-12-27T13:32:23,N6,np1_mtp2,text_text:codingA,2,opencode,,1,,0.0,2.174,5.302,4070,256,2041.0,81.6,,,,,kind=text agg_tps=48.84 wall=10.483
+2026-12-27T13:32:23,N6,np1_mtp2,text_text:codingB,2,opencode2,,1,,5.252,7.122,10.426,3178,256,1854.3,77.2,,,,,kind=text agg_tps=48.84 wall=10.483
+2026-12-27T13:32:33,N6,np1_mtp2,text_text:codingA,3,opencode,,1,,0.0,2.015,5.259,3638,256,1971.5,78.6,,,,,kind=text agg_tps=50.33 wall=10.174
+2026-12-27T13:32:33,N6,np1_mtp2,text_text:codingB,3,opencode2,,1,,5.21,7.077,10.116,3241,256,1880.7,83.9,,,,,kind=text agg_tps=50.33 wall=10.174
+2026-12-27T13:32:41,N6,np1_mtp2,text_image:coding,1,opencode,,1,,0.0,2.118,5.475,3998,256,2048.1,76.0,,,,,kind=text agg_tps=34.58 wall=7.808
+2026-12-27T13:32:41,N6,np1_mtp2,text_image:image,1,webui,,1,,5.17,7.344,7.497,2088,14,1056.8,86.6,,,,,kind=image agg_tps=34.58 wall=7.808
+2026-12-27T13:32:49,N6,np1_mtp2,text_image:coding,2,opencode,,1,,0.0,1.876,4.939,3357,256,1917.5,83.3,,,,,kind=text agg_tps=37.11 wall=7.275
+2026-12-27T13:32:49,N6,np1_mtp2,text_image:image,2,webui,,1,,4.637,6.787,6.967,2085,14,1059.6,72.2,,,,,kind=image agg_tps=37.11 wall=7.275
+2026-12-27T13:32:57,N6,np1_mtp2,text_image:coding,3,opencode,,1,,0.0,2.155,5.405,4151,256,2054.3,78.5,,,,,kind=text agg_tps=34.95 wall=7.726
+2026-12-27T13:32:57,N6,np1_mtp2,text_image:image,3,webui,,1,,5.103,7.237,7.42,2086,14,1067.8,72.3,,,,,kind=image agg_tps=34.95 wall=7.726
+2026-12-27T13:33:01,N6,np1_mtp2,image_image:imageA,1,webui,,1,,0.0,2.141,2.291,2089,14,1062.1,87.1,,,,,kind=image agg_tps=7.89 wall=3.549
+2026-12-27T13:33:01,N6,np1_mtp2,image_image:imageB,1,opencode2,,1,,2.238,3.253,3.492,929,14,1025.1,55.2,,,,,kind=image agg_tps=7.89 wall=3.549
+2026-12-27T13:33:04,N6,np1_mtp2,image_image:imageA,2,webui,,1,,0.0,2.095,2.275,2086,14,1064.0,72.3,,,,,kind=image agg_tps=7.88 wall=3.551
+2026-12-27T13:33:04,N6,np1_mtp2,image_image:imageB,2,opencode2,,1,,2.224,3.314,3.495,928,14,983.6,73.3,,,,,kind=image agg_tps=7.88 wall=3.551
+2026-12-27T13:33:08,N6,np1_mtp2,image_image:imageA,3,webui,,1,,0.0,2.061,2.241,2089,14,1081.9,72.5,,,,,kind=image agg_tps=8.17 wall=3.673
+2026-12-27T13:33:08,N6,np1_mtp2,image_image:imageB,3,opencode2,,1,,2.192,3.237,3.617,927,16,1006.6,39.6,,,,,kind=image agg_tps=8.17 wall=3.673
+2026-12-27T13:33:39,N6,np1_mtp2,text_video:coding,1,opencode,,1,,0.0,2.137,5.142,4197,256,2060.5,84.9,,,,,kind=text agg_tps=10.86 wall=30.398
+2026-12-27T13:33:39,N6,np1_mtp2,text_video:video,1,batch_video,,1,,25.792,29.244,30.088,2315,74,767.0,86.6,,,,,kind=video agg_tps=10.86 wall=30.398
+2026-12-27T13:34:09,N6,np1_mtp2,text_video:coding,2,opencode,,1,,0.0,1.87,4.978,3246,256,1851.2,82.1,,,,,kind=text agg_tps=11.05 wall=29.853
+2026-12-27T13:34:09,N6,np1_mtp2,text_video:video,2,batch_video,,1,,25.264,28.699,29.548,2315,74,767.2,86.0,,,,,kind=video agg_tps=11.05 wall=29.853
+2026-12-27T13:34:39,N6,np1_mtp2,text_video:coding,3,opencode,,1,,0.0,1.955,4.941,3614,244,1974.3,81.5,,,,,kind=text agg_tps=10.68 wall=29.771
+2026-12-27T13:34:39,N6,np1_mtp2,text_video:video,3,batch_video,,1,,25.204,28.613,29.464,2315,74,768.0,85.8,,,,,kind=video agg_tps=10.68 wall=29.771
+2026-12-27T13:34:48,N6,np1_mtp2,coding_camera:coding,1,opencode,,1,,0.0,2.159,5.728,4234,300,2079.8,83.9,,,,,kind=text agg_tps=41.82 wall=8.514
+2026-12-27T13:34:48,N6,np1_mtp2,coding_camera:camera,1,camera_front,,1,,4.729,5.88,6.205,923,28,958.2,83.1,,,,,kind=camera agg_tps=41.82 wall=8.514
+2026-12-27T13:34:48,N6,np1_mtp2,coding_camera:camera2,1,camera_garage,,1,,5.204,6.18,6.505,923,28,965.3,83.4,,,,,kind=camera agg_tps=41.82 wall=8.514
+2026-12-27T13:34:56,N6,np1_mtp2,coding_camera:coding,2,opencode,,1,,0.0,2.161,5.575,4468,266,2151.4,77.6,,,,,kind=text agg_tps=38.49 wall=8.366
+2026-12-27T13:34:56,N6,np1_mtp2,coding_camera:camera,2,camera_front,,1,,4.575,5.728,6.054,923,28,968.1,82.9,,,,,kind=camera agg_tps=38.49 wall=8.366
+2026-12-27T13:34:56,N6,np1_mtp2,coding_camera:camera2,2,camera_garage,,1,,5.05,6.03,6.357,923,28,965.6,82.7,,,,,kind=camera agg_tps=38.49 wall=8.366
+2026-12-27T13:35:05,N6,np1_mtp2,coding_camera:coding,3,opencode,,1,,0.0,2.12,5.558,4153,300,2056.8,87.0,,,,,kind=text agg_tps=42.58 wall=8.36
+2026-12-27T13:35:05,N6,np1_mtp2,coding_camera:camera,3,camera_front,,1,,4.555,5.71,6.04,923,28,964.3,81.9,,,,,kind=camera agg_tps=42.58 wall=8.36
+2026-12-27T13:35:05,N6,np1_mtp2,coding_camera:camera2,3,camera_garage,,1,,5.039,6.022,6.35,923,28,961.1,82.5,,,,,kind=camera agg_tps=42.58 wall=8.36
+2026-12-27T13:35:25,N6,np1_mtp2,multi_stream:c1,1,opencode,,1,,0.0,1.667,4.982,2844,256,1813.6,76.9,,,,,kind=text agg_tps=49.31 wall=20.767
+2026-12-27T13:35:25,N6,np1_mtp2,multi_stream:c2,1,opencode2,,1,,4.93,6.789,9.944,3227,256,1866.5,80.9,,,,,kind=text agg_tps=49.31 wall=20.767
+2026-12-27T13:35:25,N6,np1_mtp2,multi_stream:w,1,webui,,1,,9.893,11.999,15.335,4031,256,2045.9,76.4,,,,,kind=text agg_tps=49.31 wall=20.767
+2026-12-27T13:35:25,N6,np1_mtp2,multi_stream:a,1,admin,,1,,15.284,17.379,20.609,3975,256,2040.8,79.0,,,,,kind=text agg_tps=49.31 wall=20.767
+2026-12-27T13:35:47,N6,np1_mtp2,multi_stream:c1,2,opencode,,1,,0.0,2.01,5.074,3678,256,1985.1,83.3,,,,,kind=text agg_tps=47.37 wall=21.469
+2026-12-27T13:35:47,N6,np1_mtp2,multi_stream:c2,2,opencode2,,1,,5.025,7.517,10.798,4829,256,2075.5,77.8,,,,,kind=text agg_tps=47.37 wall=21.469
+2026-12-27T13:35:47,N6,np1_mtp2,multi_stream:w,2,webui,,1,,10.749,12.479,15.82,2862,249,1813.6,74.2,,,,,kind=text agg_tps=47.37 wall=21.469
+2026-12-27T13:35:47,N6,np1_mtp2,multi_stream:a,2,admin,,1,,15.769,17.896,21.311,4073,256,2044.8,74.7,,,,,kind=text agg_tps=47.37 wall=21.469
+2026-12-27T13:36:09,N6,np1_mtp2,multi_stream:c1,3,opencode,,1,,0.0,2.223,5.48,4246,256,2078.5,78.3,,,,,kind=text agg_tps=46.7 wall=21.392
+2026-12-27T13:36:09,N6,np1_mtp2,multi_stream:c2,3,opencode2,,1,,5.428,7.884,11.212,4756,256,2068.8,76.6,,,,,kind=text agg_tps=46.7 wall=21.392
+2026-12-27T13:36:09,N6,np1_mtp2,multi_stream:w,3,webui,,1,,11.158,13.11,16.232,3482,234,1957.4,74.7,,,,,kind=text agg_tps=46.7 wall=21.392
+2026-12-27T13:36:09,N6,np1_mtp2,multi_stream:a,3,admin,,1,,16.178,18.031,21.232,3195,253,1853.9,78.7,,,,,kind=text agg_tps=46.7 wall=21.392
+2026-12-27T13:36:11,N6,np1_mtp2,tool_tool:toolA,1,opencode,,1,,0.0,0.509,0.848,206,34,600.5,97.3,,,,,kind=tool agg_tps=41.38 wall=2.078
+2026-12-27T13:36:11,N6,np1_mtp2,tool_tool:toolB,1,opencode2,,1,,0.831,1.248,1.442,206,26,596.0,97.4,,,,,kind=tool agg_tps=41.38 wall=2.078
+2026-12-27T13:36:11,N6,np1_mtp2,tool_tool:toolC,1,webui,,1,,1.423,1.838,2.031,206,26,600.3,97.5,,,,,kind=tool agg_tps=41.38 wall=2.078
+2026-12-27T13:36:13,N6,np1_mtp2,tool_tool:toolA,2,opencode,,1,,0.0,0.425,0.621,204,26,580.4,96.8,,,,,kind=tool agg_tps=42.06 wall=1.855
+2026-12-27T13:36:13,N6,np1_mtp2,tool_tool:toolB,2,opencode2,,1,,0.603,1.019,1.213,205,26,595.0,97.2,,,,,kind=tool agg_tps=42.06 wall=1.855
+2026-12-27T13:36:13,N6,np1_mtp2,tool_tool:toolC,2,webui,,1,,1.194,1.612,1.807,207,26,600.6,97.4,,,,,kind=tool agg_tps=42.06 wall=1.855
+2026-12-27T13:36:16,N6,np1_mtp2,tool_tool:toolA,3,opencode,,1,,0.0,0.425,0.621,207,26,593.4,96.9,,,,,kind=tool agg_tps=42.08 wall=1.853
+2026-12-27T13:36:16,N6,np1_mtp2,tool_tool:toolB,3,opencode2,,1,,0.598,1.018,1.211,206,26,595.1,97.3,,,,,kind=tool agg_tps=42.08 wall=1.853
+2026-12-27T13:36:16,N6,np1_mtp2,tool_tool:toolC,3,webui,,1,,1.195,1.61,1.805,207,26,597.7,97.1,,,,,kind=tool agg_tps=42.08 wall=1.853
+2026-12-27T13:36:25,N6,np1_mtp2,mtp_vision:coding,1,opencode,,1,,0.0,1.957,4.964,3312,256,1793.4,84.8,,,,,kind=text agg_tps=32.85 wall=8.706
+2026-12-27T13:36:25,N6,np1_mtp2,mtp_vision:img1,1,webui,,1,,4.766,6.944,7.156,2088,14,1049.2,61.2,,,,,kind=image agg_tps=32.85 wall=8.706
+2026-12-27T13:36:25,N6,np1_mtp2,mtp_vision:img2,1,opencode2,,1,,6.955,8.002,8.298,928,16,984.0,50.8,,,,,kind=image agg_tps=32.85 wall=8.706
+2026-12-27T13:36:34,N6,np1_mtp2,mtp_vision:coding,2,opencode,,1,,0.0,1.848,5.133,3376,256,1932.9,77.6,,,,,kind=text agg_tps=32.56 wall=8.723
+2026-12-27T13:36:34,N6,np1_mtp2,mtp_vision:img1,2,webui,,1,,4.932,7.072,7.309,2089,14,1069.7,55.0,,,,,kind=image agg_tps=32.56 wall=8.723
+2026-12-27T13:36:34,N6,np1_mtp2,mtp_vision:img2,2,opencode2,,1,,7.106,8.134,8.314,929,14,1025.4,73.0,,,,,kind=image agg_tps=32.56 wall=8.723
+2026-12-27T13:36:43,N6,np1_mtp2,mtp_vision:coding,3,opencode,,1,,0.0,1.656,4.917,2837,256,1818.6,78.2,,,,,kind=text agg_tps=33.23 wall=8.606
+2026-12-27T13:36:43,N6,np1_mtp2,mtp_vision:img1,3,webui,,1,,4.72,6.843,7.142,2088,16,1070.9,50.1,,,,,kind=image agg_tps=33.23 wall=8.606
+2026-12-27T13:36:43,N6,np1_mtp2,mtp_vision:img2,3,opencode2,,1,,6.941,7.993,8.2,927,14,983.6,63.5,,,,,kind=image agg_tps=33.23 wall=8.606
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b0,1,opencode,,1,,0.0,0.31,0.952,46,63,166.7,96.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b3,1,admin,,1,,0.89,1.145,1.84,46,65,168.8,92.2,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b7,1,admin,,1,,1.76,2.036,2.425,46,34,169.0,84.7,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b11,1,admin,,1,,2.343,2.604,2.836,46,22,167.4,90.9,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b15,1,admin,,1,,2.754,3.027,3.998,46,92,167.4,93.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b19,1,admin,,1,,3.918,4.185,4.883,46,67,168.0,94.5,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b1,1,opencode2,,1,,5.25,5.525,6.416,46,86,168.2,95.4,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b2,1,webui,,1,,6.394,6.651,7.321,46,64,167.7,94.1,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b5,1,opencode2,,1,,7.261,7.534,7.816,46,22,168.3,74.6,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b6,1,webui,,1,,7.796,8.051,8.417,46,32,167.9,84.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b4,1,opencode,,1,,8.457,8.715,9.352,46,55,167.5,84.7,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b9,1,opencode2,,1,,9.25,9.526,10.248,46,67,167.5,91.4,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b10,1,webui,,1,,10.23,10.487,11.323,46,79,168.8,93.4,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b8,1,opencode,,1,,11.366,11.637,11.92,46,24,167.4,81.5,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b13,1,opencode2,,1,,11.817,12.081,12.423,46,34,162.5,96.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b14,1,webui,,1,,12.403,12.68,13.353,46,60,167.8,87.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b12,1,opencode,,1,,13.394,13.65,14.603,46,96,167.9,99.8,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b16,1,opencode,,1,,14.523,14.761,15.378,46,60,209.7,95.7,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b17,1,opencode2,,1,,15.359,15.633,16.137,46,52,164.0,101.4,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:01,N6,np1_mtp2,burst20:b18,1,webui,,0,,16.119,16.376,17.42,46,96,167.9,91.1,,,,,kind=short agg_tps=60.35 wall=17.796
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b0,2,opencode,,1,,0.0,0.305,1.141,46,83,168.2,98.1,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b3,2,admin,,1,,1.08,1.34,2.006,46,69,167.3,102.1,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b7,2,admin,,1,,1.922,2.179,2.925,46,71,168.3,93.9,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b11,2,admin,,1,,2.843,3.138,3.531,46,34,162.4,84.3,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b15,2,admin,,1,,3.453,3.71,4.296,46,60,168.6,100.7,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b19,2,admin,,1,,4.214,4.468,5.246,46,76,169.1,96.5,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b1,2,opencode2,,1,,5.617,5.893,6.536,46,64,168.9,98.1,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b2,2,webui,,1,,6.514,6.771,7.415,46,65,167.8,99.5,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b4,2,opencode,,1,,7.374,7.639,8.551,46,90,168.4,97.6,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b5,2,opencode2,,1,,8.531,8.808,9.502,46,65,167.8,92.2,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b6,2,webui,,1,,9.482,9.736,10.674,46,92,168.6,97.2,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b8,2,opencode,,1,,10.635,10.927,11.564,46,61,163.1,94.2,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b9,2,opencode2,,1,,11.544,11.804,12.442,46,65,167.4,100.4,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b10,2,webui,,1,,12.423,12.688,13.247,46,53,166.8,93.1,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b12,2,opencode,,1,,13.208,13.488,14.105,46,63,167.8,100.6,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b13,2,opencode2,,1,,14.085,14.343,14.654,46,28,167.5,86.8,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b14,2,webui,,1,,14.633,14.907,15.907,46,94,167.0,93.0,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b16,2,opencode,,1,,15.868,16.155,16.808,46,65,161.0,98.0,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b17,2,opencode2,,1,,16.787,17.047,17.636,46,54,165.3,90.2,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:20,N6,np1_mtp2,burst20:b18,2,webui,,1,,17.619,17.875,18.685,46,77,167.5,93.9,,,,,kind=short agg_tps=69.73 wall=19.06
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b0,3,opencode,,1,,0.0,0.296,1.05,46,71,165.2,93.0,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b3,3,admin,,1,,0.986,1.247,1.838,46,53,165.0,88.1,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b7,3,admin,,1,,1.757,2.049,2.773,46,74,162.0,100.9,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b11,3,admin,,1,,2.695,2.953,3.289,46,28,167.8,80.4,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b15,3,admin,,1,,3.208,3.475,4.47,46,94,167.0,93.5,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b19,3,admin,,1,,4.386,4.658,5.022,46,34,168.3,90.7,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b1,3,opencode2,,1,,5.392,5.664,6.028,46,32,168.9,85.4,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b2,3,webui,,1,,6.007,6.274,6.53,46,22,169.2,82.1,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b4,3,opencode,,1,,6.488,6.753,7.67,46,86,168.3,92.8,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b5,3,opencode2,,1,,7.653,7.918,8.451,46,52,168.7,95.8,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b6,3,webui,,1,,8.431,8.719,9.226,46,52,162.3,100.8,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b8,3,opencode,,1,,9.188,9.447,10.059,46,56,166.1,89.9,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b9,3,opencode2,,1,,10.04,10.305,10.56,46,22,167.9,82.5,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b10,3,webui,,1,,10.542,10.808,11.392,46,57,167.0,95.9,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b12,3,opencode,,1,,11.356,11.622,12.397,46,75,167.9,95.6,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b13,3,opencode2,,1,,12.379,12.67,13.199,46,50,161.7,92.7,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b14,3,webui,,1,,13.182,13.439,14.0,46,57,166.9,99.8,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b16,3,opencode,,1,,13.959,14.226,14.977,46,71,166.8,93.2,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b17,3,opencode2,,1,,14.957,15.223,15.92,46,72,167.1,101.9,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:37:38,N6,np1_mtp2,burst20:b18,3,webui,,1,,15.9,16.169,16.396,46,22,168.2,92.3,,,,,kind=short agg_tps=64.4 wall=16.77
+2026-12-27T13:38:09,N6,np2_kvu_mtp2,solo_coding:coding,1,opencode,,1,,0.0,1.993,5.106,3771,247,1976.5,79.1,,,,,kind=text agg_tps=48.33 wall=5.111
+2026-12-27T13:38:14,N6,np2_kvu_mtp2,solo_coding:coding,2,opencode,,1,,0.0,1.869,4.778,2930,241,1719.5,82.5,,,,,kind=text agg_tps=50.38 wall=4.783
+2026-12-27T13:38:19,N6,np2_kvu_mtp2,solo_coding:coding,3,opencode,,1,,0.0,1.805,5.004,2841,256,1718.2,79.7,,,,,kind=text agg_tps=51.09 wall=5.011
+2026-12-27T13:38:22,N6,np2_kvu_mtp2,solo_image:image,1,webui,,1,,0.0,2.199,2.379,2089,14,1045.8,72.3,,,,,kind=image agg_tps=5.87 wall=2.386
+2026-12-27T13:38:25,N6,np2_kvu_mtp2,solo_image:image,2,webui,,1,,0.0,2.1,2.279,2088,14,1079.8,73.0,,,,,kind=image agg_tps=6.13 wall=2.285
+2026-12-27T13:38:27,N6,np2_kvu_mtp2,solo_image:image,3,webui,,1,,0.0,2.147,2.327,2088,14,1061.7,72.5,,,,,kind=image agg_tps=6.0 wall=2.333
+2026-12-27T13:38:29,N6,np2_kvu_mtp2,solo_camera:camera,1,camera_front,,1,,0.0,1.089,1.412,923,28,975.2,83.8,,,,,kind=camera agg_tps=19.7 wall=1.421
+2026-12-27T13:38:31,N6,np2_kvu_mtp2,solo_camera:camera,2,camera_front,,1,,0.0,0.993,1.314,923,28,958.0,84.0,,,,,kind=camera agg_tps=21.21 wall=1.32
+2026-12-27T13:38:32,N6,np2_kvu_mtp2,solo_camera:camera,3,camera_front,,1,,0.0,0.981,1.301,923,28,968.1,84.2,,,,,kind=camera agg_tps=21.42 wall=1.307
+2026-12-27T13:38:52,N6,np2_kvu_mtp2,solo_video:video,1,batch_video,,1,,15.862,19.148,20.0,2315,74,768.1,85.8,,,,,kind=video agg_tps=3.7 wall=20.005
+2026-12-27T13:38:56,N6,np2_kvu_mtp2,solo_video:video,2,batch_video,,1,,0.0,3.204,4.046,2315,74,769.4,86.8,,,,,kind=video agg_tps=18.26 wall=4.052
+2026-12-27T13:39:00,N6,np2_kvu_mtp2,solo_video:video,3,batch_video,,1,,0.0,3.173,4.014,2315,74,770.0,86.8,,,,,kind=video agg_tps=18.41 wall=4.02
+2026-12-27T13:39:09,N6,np2_kvu_mtp2,text_text:codingA,1,opencode,,1,,0.0,3.547,8.254,3228,256,938.9,54.2,,,,,kind=text agg_tps=60.99 wall=8.264
+2026-12-27T13:39:09,N6,np2_kvu_mtp2,text_text:codingB,1,opencode2,,1,,0.0,3.808,8.209,3833,248,1335.7,56.2,,,,,kind=text agg_tps=60.99 wall=8.264
+2026-12-27T13:39:18,N6,np2_kvu_mtp2,text_text:codingA,2,opencode,,1,,0.0,4.111,8.197,4035,256,1066.9,62.5,,,,,kind=text agg_tps=59.57 wall=8.595
+2026-12-27T13:39:18,N6,np2_kvu_mtp2,text_text:codingB,2,opencode2,,1,,0.0,4.316,8.538,4045,256,1281.0,60.4,,,,,kind=text agg_tps=59.57 wall=8.595
+2026-12-27T13:39:27,N6,np2_kvu_mtp2,text_text:codingB,3,opencode2,,1,,0.0,4.305,8.556,4903,256,1568.5,60.0,,,,,kind=text agg_tps=57.17 wall=8.955
+2026-12-27T13:39:27,N6,np2_kvu_mtp2,text_text:codingA,3,opencode,,1,,0.0,4.096,8.949,3199,256,852.4,52.5,,,,,kind=text agg_tps=57.17 wall=8.955
+2026-12-27T13:39:35,N6,np2_kvu_mtp2,text_image:image,1,webui,,1,,0.0,3.804,4.285,2087,16,720.0,31.2,,,,,kind=image agg_tps=36.72 wall=7.408
+2026-12-27T13:39:35,N6,np2_kvu_mtp2,text_image:coding,1,opencode,,1,,0.0,4.105,7.403,3486,256,923.8,77.3,,,,,kind=text agg_tps=36.72 wall=7.408
+2026-12-27T13:39:42,N6,np2_kvu_mtp2,text_image:image,2,webui,,1,,0.0,3.549,3.932,2088,16,748.3,39.1,,,,,kind=image agg_tps=35.86 wall=7.166
+2026-12-27T13:39:42,N6,np2_kvu_mtp2,text_image:coding,2,opencode,,1,,0.0,3.849,7.16,3256,241,903.7,72.5,,,,,kind=text agg_tps=35.86 wall=7.166
+2026-12-27T13:39:49,N6,np2_kvu_mtp2,text_image:image,3,webui,,1,,0.0,3.516,3.828,2089,14,750.0,42.0,,,,,kind=image agg_tps=38.26 wall=7.056
+2026-12-27T13:39:49,N6,np2_kvu_mtp2,text_image:coding,3,opencode,,1,,0.0,3.818,7.051,3241,256,900.4,78.9,,,,,kind=text agg_tps=38.26 wall=7.056
+2026-12-27T13:39:53,N6,np2_kvu_mtp2,image_image:imageA,1,webui,,1,,0.0,3.027,3.427,2088,14,757.5,32.5,,,,,kind=image agg_tps=8.06 wall=3.474
+2026-12-27T13:39:53,N6,np2_kvu_mtp2,image_image:imageB,1,opencode2,,1,,0.0,3.077,3.417,929,14,334.3,38.2,,,,,kind=image agg_tps=8.06 wall=3.474
+2026-12-27T13:39:56,N6,np2_kvu_mtp2,image_image:imageA,2,webui,,1,,0.0,2.936,3.348,2089,17,766.9,39.0,,,,,kind=image agg_tps=11.58 wall=3.455
+2026-12-27T13:39:56,N6,np2_kvu_mtp2,image_image:imageB,2,opencode2,,1,,0.0,3.02,3.396,928,23,333.6,59.2,,,,,kind=image agg_tps=11.58 wall=3.455
+2026-12-27T13:40:00,N6,np2_kvu_mtp2,image_image:imageA,3,webui,,1,,0.0,2.994,3.491,2087,14,756.1,26.2,,,,,kind=image agg_tps=8.36 wall=3.588
+2026-12-27T13:40:00,N6,np2_kvu_mtp2,image_image:imageB,3,opencode2,,1,,0.0,3.08,3.532,927,16,328.9,33.2,,,,,kind=image agg_tps=8.36 wall=3.588
+2026-12-27T13:40:31,N6,np2_kvu_mtp2,text_video:coding,1,opencode,,1,,0.0,2.051,5.363,3677,244,1992.3,73.5,,,,,kind=text agg_tps=10.56 wall=30.106
+2026-12-27T13:40:31,N6,np2_kvu_mtp2,text_video:video,1,batch_video,,1,,25.518,28.949,29.798,2315,74,765.0,86.1,,,,,kind=video agg_tps=10.56 wall=30.106
+2026-12-27T13:41:02,N6,np2_kvu_mtp2,text_video:coding,2,opencode,,1,,0.0,2.252,5.562,4150,256,1971.0,77.0,,,,,kind=text agg_tps=10.78 wall=30.623
+2026-12-27T13:41:02,N6,np2_kvu_mtp2,text_video:video,2,batch_video,,1,,26.023,29.465,30.314,2315,74,767.1,86.0,,,,,kind=video agg_tps=10.78 wall=30.623
+2026-12-27T13:41:32,N6,np2_kvu_mtp2,text_video:coding,3,opencode,,1,,0.0,2.094,5.313,3812,253,1957.8,78.3,,,,,kind=text agg_tps=11.04 wall=29.624
+2026-12-27T13:41:32,N6,np2_kvu_mtp2,text_video:video,3,batch_video,,1,,25.067,28.466,29.319,2315,74,767.3,85.9,,,,,kind=video agg_tps=11.04 wall=29.624
+2026-12-27T13:41:39,N6,np2_kvu_mtp2,coding_camera:camera,1,camera_front,,1,,0.0,1.854,2.287,923,28,638.4,62.3,,,,,kind=camera agg_tps=42.52 wall=7.337
+2026-12-27T13:41:39,N6,np2_kvu_mtp2,coding_camera:camera2,1,camera_garage,,1,,1.283,2.361,2.796,923,28,895.1,62.2,,,,,kind=camera agg_tps=42.52 wall=7.337
+2026-12-27T13:41:39,N6,np2_kvu_mtp2,coding_camera:coding,1,opencode,,1,,0.0,2.715,7.331,3048,256,1185.6,55.3,,,,,kind=text agg_tps=42.52 wall=7.337
+2026-12-27T13:41:47,N6,np2_kvu_mtp2,coding_camera:camera,2,camera_front,,1,,0.0,2.123,2.634,923,28,445.1,53.0,,,,,kind=camera agg_tps=40.39 wall=7.478
+2026-12-27T13:41:47,N6,np2_kvu_mtp2,coding_camera:camera2,2,camera_garage,,1,,1.633,2.708,3.224,923,28,893.4,52.5,,,,,kind=camera agg_tps=40.39 wall=7.478
+2026-12-27T13:41:47,N6,np2_kvu_mtp2,coding_camera:coding,2,opencode,,1,,0.0,3.123,7.472,4072,246,1408.7,56.3,,,,,kind=text agg_tps=40.39 wall=7.478
+2026-12-27T13:41:55,N6,np2_kvu_mtp2,coding_camera:camera,3,camera_front,,1,,0.0,2.212,2.647,923,28,434.6,62.1,,,,,kind=camera agg_tps=40.82 wall=7.619
+2026-12-27T13:41:55,N6,np2_kvu_mtp2,coding_camera:camera2,3,camera_garage,,1,,1.645,2.723,3.159,923,28,891.4,62.0,,,,,kind=camera agg_tps=40.82 wall=7.619
+2026-12-27T13:41:55,N6,np2_kvu_mtp2,coding_camera:coding,3,opencode,,1,,0.0,3.174,7.613,4222,255,1453.7,57.2,,,,,kind=text agg_tps=40.82 wall=7.619
+2026-12-27T13:42:11,N6,np2_kvu_mtp2,multi_stream:c2,1,opencode2,,1,,0.0,3.763,8.08,3646,256,1024.3,59.1,,,,,kind=text agg_tps=60.43 wall=16.449
+2026-12-27T13:42:11,N6,np2_kvu_mtp2,multi_stream:c1,1,opencode,,1,,0.0,4.072,10.064,4234,256,1435.4,42.6,,,,,kind=text agg_tps=60.43 wall=16.449
+2026-12-27T13:42:11,N6,np2_kvu_mtp2,multi_stream:w,1,webui,,1,,8.03,10.045,16.038,3205,226,1765.6,37.5,,,,,kind=text agg_tps=60.43 wall=16.449
+2026-12-27T13:42:11,N6,np2_kvu_mtp2,multi_stream:a,1,admin,,1,,9.914,12.02,16.292,3241,256,1750.0,59.7,,,,,kind=text agg_tps=60.43 wall=16.449
+2026-12-27T13:42:28,N6,np2_kvu_mtp2,multi_stream:c1,2,opencode,,1,,0.0,3.534,7.982,3235,256,1016.4,57.4,,,,,kind=text agg_tps=61.32 wall=16.699
+2026-12-27T13:42:28,N6,np2_kvu_mtp2,multi_stream:c2,2,opencode2,,1,,0.0,3.587,9.459,3075,256,1277.4,43.4,,,,,kind=text agg_tps=61.32 wall=16.699
+2026-12-27T13:42:28,N6,np2_kvu_mtp2,multi_stream:w,2,webui,,1,,7.88,11.561,16.447,3644,256,1049.8,52.2,,,,,kind=text agg_tps=61.32 wall=16.699
+2026-12-27T13:42:28,N6,np2_kvu_mtp2,multi_stream:a,2,admin,,1,,9.357,12.149,16.539,4254,256,1895.8,58.1,,,,,kind=text agg_tps=61.32 wall=16.699
+2026-12-27T13:42:45,N6,np2_kvu_mtp2,multi_stream:c2,3,opencode2,,1,,0.0,4.18,8.47,4222,256,1424.8,59.5,,,,,kind=text agg_tps=60.05 wall=17.053
+2026-12-27T13:42:45,N6,np2_kvu_mtp2,multi_stream:c1,3,opencode,,1,,0.0,3.97,9.546,3431,256,957.3,45.7,,,,,kind=text agg_tps=60.05 wall=17.053
+2026-12-27T13:42:45,N6,np2_kvu_mtp2,multi_stream:a,3,admin,,1,,9.393,12.535,16.89,3416,256,1519.6,58.6,,,,,kind=text agg_tps=60.05 wall=17.053
+2026-12-27T13:42:45,N6,np2_kvu_mtp2,multi_stream:w,3,webui,,1,,8.419,12.482,16.946,4488,256,1168.9,57.2,,,,,kind=text agg_tps=60.05 wall=17.053
+2026-12-27T13:42:47,N6,np2_kvu_mtp2,tool_tool:toolA,1,opencode,,1,,0.0,0.981,1.236,205,26,381.1,74.4,,,,,kind=tool agg_tps=40.56 wall=1.923
+2026-12-27T13:42:47,N6,np2_kvu_mtp2,tool_tool:toolB,1,opencode2,,1,,0.0,0.962,1.218,206,26,384.0,74.3,,,,,kind=tool agg_tps=40.56 wall=1.923
+2026-12-27T13:42:47,N6,np2_kvu_mtp2,tool_tool:toolC,1,webui,,1,,1.201,1.682,1.877,206,26,603.2,96.5,,,,,kind=tool agg_tps=40.56 wall=1.923
+2026-12-27T13:42:50,N6,np2_kvu_mtp2,tool_tool:toolA,2,opencode,,1,,0.0,0.749,1.024,206,26,349.9,59.0,,,,,kind=tool agg_tps=59.92 wall=1.936
+2026-12-27T13:42:50,N6,np2_kvu_mtp2,tool_tool:toolB,2,opencode2,,1,,0.001,0.682,1.817,206,56,411.2,48.5,,,,,kind=tool agg_tps=59.92 wall=1.936
+2026-12-27T13:42:50,N6,np2_kvu_mtp2,tool_tool:toolC,2,webui,,1,,0.985,1.434,1.89,206,34,505.3,72.3,,,,,kind=tool agg_tps=59.92 wall=1.936
+2026-12-27T13:42:52,N6,np2_kvu_mtp2,tool_tool:toolA,3,opencode,,1,,0.0,0.747,1.016,207,26,374.7,71.0,,,,,kind=tool agg_tps=50.23 wall=1.712
+2026-12-27T13:42:52,N6,np2_kvu_mtp2,tool_tool:toolB,3,opencode2,,1,,0.0,0.641,1.34,206,34,377.4,47.3,,,,,kind=tool agg_tps=50.23 wall=1.712
+2026-12-27T13:42:52,N6,np2_kvu_mtp2,tool_tool:toolC,3,webui,,1,,0.976,1.464,1.665,204,26,533.8,94.6,,,,,kind=tool agg_tps=50.23 wall=1.712
+2026-12-27T13:43:00,N6,np2_kvu_mtp2,mtp_vision:img1,1,webui,,1,,0.0,3.653,3.974,2089,14,735.8,41.1,,,,,kind=image agg_tps=34.26 wall=8.348
+2026-12-27T13:43:00,N6,np2_kvu_mtp2,mtp_vision:img2,1,opencode2,,1,,3.775,4.893,5.281,929,16,959.0,38.8,,,,,kind=image agg_tps=34.26 wall=8.348
+2026-12-27T13:43:00,N6,np2_kvu_mtp2,mtp_vision:coding,1,opencode,,1,,0.0,3.854,8.34,3443,256,928.3,56.9,,,,,kind=text agg_tps=34.26 wall=8.348
+2026-12-27T13:43:09,N6,np2_kvu_mtp2,mtp_vision:img1,2,webui,,1,,0.0,3.852,4.092,2088,14,697.3,54.8,,,,,kind=image agg_tps=32.58 wall=8.564
+2026-12-27T13:43:09,N6,np2_kvu_mtp2,mtp_vision:img2,2,opencode2,,1,,3.894,5.041,5.498,929,16,917.6,32.8,,,,,kind=image agg_tps=32.58 wall=8.564
+2026-12-27T13:43:09,N6,np2_kvu_mtp2,mtp_vision:coding,2,opencode,,1,,0.0,4.015,8.557,3844,249,1020.0,54.6,,,,,kind=text agg_tps=32.58 wall=8.564
+2026-12-27T13:43:17,N6,np2_kvu_mtp2,mtp_vision:img1,3,webui,,1,,0.0,3.694,3.996,2086,14,573.4,43.3,,,,,kind=image agg_tps=33.47 wall=8.545
+2026-12-27T13:43:17,N6,np2_kvu_mtp2,mtp_vision:img2,3,opencode2,,1,,3.797,4.936,5.401,928,16,927.5,32.6,,,,,kind=image agg_tps=33.47 wall=8.545
+2026-12-27T13:43:17,N6,np2_kvu_mtp2,mtp_vision:coding,3,opencode,,1,,0.0,3.996,8.537,3718,256,990.4,56.2,,,,,kind=text agg_tps=33.47 wall=8.545
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b1,1,opencode2,,1,,0.0,0.642,0.951,46,22,133.2,68.0,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b3,1,admin,,1,,0.911,1.234,1.82,46,41,142.3,68.3,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b0,1,opencode,,1,,0.0,0.561,2.393,46,93,108.1,50.2,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b2,1,webui,,1,,2.352,2.682,3.192,46,34,141.4,64.7,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b7,1,admin,,1,,1.739,2.084,3.439,46,63,143.1,45.8,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b11,1,admin,,1,,3.36,3.708,4.022,46,22,139.0,67.0,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b5,1,opencode2,,1,,3.131,3.478,4.178,46,32,142.7,44.3,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b15,1,admin,,1,,3.944,4.455,4.798,46,22,97.6,61.4,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b19,1,admin,,1,,4.721,5.045,5.367,46,22,142.5,65.4,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b6,1,webui,,1,,4.158,4.637,6.133,46,66,118.3,43.5,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b9,1,opencode2,,1,,5.57,5.902,6.503,46,24,140.6,38.3,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b10,1,webui,,1,,6.053,6.401,7.585,46,67,142.5,55.8,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b13,1,opencode2,,1,,6.424,6.751,8.181,46,87,141.9,60.2,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b14,1,webui,,1,,7.506,7.849,8.593,46,34,142.9,44.4,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b4,1,opencode,,1,,8.365,8.701,9.497,46,34,140.1,41.5,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b17,1,opencode2,,1,,8.532,8.875,9.89,46,57,142.3,55.2,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b18,1,webui,,1,,9.216,9.543,9.905,46,24,142.1,63.6,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b8,1,opencode,,1,,10.073,10.453,11.175,46,64,167.8,87.2,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b12,1,opencode,,1,,11.094,11.351,11.932,46,52,168.3,87.8,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:30,N6,np2_kvu_mtp2,burst20:b16,1,opencode,,1,,11.855,12.129,12.385,46,24,168.7,90.2,,,,,kind=short agg_tps=69.5 wall=12.72
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b0,2,opencode,,1,,0.0,0.431,1.338,46,65,97.7,70.6,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b1,2,opencode2,,1,,0.0,0.412,1.784,46,79,119.1,56.9,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b3,2,admin,,1,,1.278,1.609,2.99,46,82,142.7,58.7,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b2,2,webui,,1,,1.764,2.109,3.015,46,59,142.5,64.1,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b5,2,opencode2,,1,,2.954,3.45,4.216,46,55,119.3,70.7,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b7,2,admin,,1,,2.91,3.41,4.665,46,70,98.3,55.0,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b6,2,webui,,1,,4.198,4.526,5.907,46,77,141.8,55.0,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b11,2,admin,,1,,4.587,4.945,6.358,46,85,133.7,59.4,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b15,2,admin,,1,,6.277,6.608,7.741,46,77,141.9,67.1,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b9,2,opencode2,,1,,5.848,6.199,7.889,46,96,137.6,56.2,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b10,2,webui,,1,,7.869,8.361,8.672,46,22,119.0,67.6,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b19,2,admin,,1,,7.661,8.177,9.277,46,61,98.0,54.6,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b4,2,opencode,,1,,8.795,9.122,10.363,46,66,141.2,52.4,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b13,2,opencode2,,1,,9.403,9.742,10.718,46,53,140.1,53.4,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b8,2,opencode,,1,,10.283,10.62,11.37,46,32,142.2,41.4,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b12,2,opencode,,1,,11.291,11.625,12.089,46,32,141.3,66.8,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b14,2,webui,,1,,10.7,11.037,12.516,46,65,142.1,43.3,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b18,2,webui,,1,,12.437,12.766,13.164,46,24,141.0,57.9,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b17,2,opencode2,,1,,11.989,12.334,13.697,46,63,141.9,45.5,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:45,N6,np2_kvu_mtp2,burst20:b16,2,opencode,,1,,13.209,13.546,14.196,46,57,142.6,86.2,,,,,kind=short agg_tps=83.97 wall=14.529
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b1,3,opencode2,,1,,0.0,0.507,0.855,46,26,117.8,72.0,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b0,3,opencode,,1,,0.0,0.527,1.253,46,35,95.6,46.9,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b2,3,webui,,1,,1.211,1.562,2.335,46,53,140.9,67.3,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b3,3,admin,,1,,0.814,1.144,2.786,46,83,140.9,50.0,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b4,3,opencode,,1,,2.297,2.627,3.785,46,63,141.8,53.6,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b7,3,admin,,1,,2.708,3.072,4.552,46,87,137.2,58.1,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b5,3,opencode2,,1,,3.768,4.119,5.613,46,89,138.1,59.0,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b11,3,admin,,1,,4.474,4.802,5.851,46,56,141.0,52.5,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b6,3,webui,,1,,5.594,5.95,6.665,46,32,136.0,43.4,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b15,3,admin,,1,,5.745,6.1,7.108,46,56,141.7,54.7,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b8,3,opencode,,1,,6.627,6.964,7.76,46,38,142.7,46.5,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b19,3,admin,,1,,7.027,7.374,8.384,46,56,141.3,54.5,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b9,3,opencode2,,1,,7.741,8.073,9.276,46,63,141.5,51.6,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b10,3,webui,,1,,8.57,8.906,9.718,46,34,140.9,40.7,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b13,3,opencode2,,1,,9.658,9.99,10.491,46,34,141.2,65.8,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b12,3,opencode,,1,,9.216,9.584,10.896,46,57,136.7,42.7,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b14,3,webui,,1,,10.472,10.81,11.971,46,63,142.2,53.4,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b16,3,opencode,,1,,10.81,11.157,12.355,46,69,140.4,56.8,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b18,3,webui,,1,,12.317,12.657,13.162,46,34,140.5,65.5,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:43:59,N6,np2_kvu_mtp2,burst20:b17,3,opencode2,,1,,11.912,12.249,13.496,46,75,142.4,59.3,,,,,kind=short agg_tps=79.64 wall=13.851
+2026-12-27T13:44:22,N6,np4_kvu_mtp2,solo_coding:coding,1,opencode,,1,,0.0,1.829,5.25,3140,256,1805.3,74.6,,,,,kind=text agg_tps=48.71 wall=5.255
+2026-12-27T13:44:28,N6,np4_kvu_mtp2,solo_coding:coding,2,opencode,,1,,0.0,2.285,5.58,4250,256,1989.5,77.4,,,,,kind=text agg_tps=45.84 wall=5.585
+2026-12-27T13:44:33,N6,np4_kvu_mtp2,solo_coding:coding,3,opencode,,1,,0.0,1.807,5.103,2784,256,1706.9,77.4,,,,,kind=text agg_tps=50.11 wall=5.109
+2026-12-27T13:44:36,N6,np4_kvu_mtp2,solo_image:image,1,webui,,1,,0.0,2.197,2.492,2087,16,1046.1,50.9,,,,,kind=image agg_tps=6.41 wall=2.496
+2026-12-27T13:44:38,N6,np4_kvu_mtp2,solo_image:image,2,webui,,1,,0.0,2.145,2.324,2088,14,1057.5,72.9,,,,,kind=image agg_tps=6.01 wall=2.329
+2026-12-27T13:44:41,N6,np4_kvu_mtp2,solo_image:image,3,webui,,1,,0.0,2.133,2.518,2088,16,1062.7,39.2,,,,,kind=image agg_tps=6.34 wall=2.525
+2026-12-27T13:44:43,N6,np4_kvu_mtp2,solo_camera:camera,1,camera_front,,1,,0.0,1.092,1.418,923,28,967.2,83.2,,,,,kind=camera agg_tps=19.66 wall=1.425
+2026-12-27T13:44:44,N6,np4_kvu_mtp2,solo_camera:camera,2,camera_front,,1,,0.0,0.996,1.321,923,28,951.2,83.1,,,,,kind=camera agg_tps=21.08 wall=1.328
+2026-12-27T13:44:46,N6,np4_kvu_mtp2,solo_camera:camera,3,camera_front,,1,,0.0,0.976,1.3,923,28,968.1,83.6,,,,,kind=camera agg_tps=21.42 wall=1.307
+2026-12-27T13:45:06,N6,np4_kvu_mtp2,solo_video:video,1,batch_video,,1,,15.954,19.266,20.115,2315,74,767.9,85.9,,,,,kind=video agg_tps=3.68 wall=20.12
+2026-12-27T13:45:10,N6,np4_kvu_mtp2,solo_video:video,2,batch_video,,1,,0.0,3.196,4.035,2315,74,769.7,87.0,,,,,kind=video agg_tps=18.31 wall=4.041
+2026-12-27T13:45:14,N6,np4_kvu_mtp2,solo_video:video,3,batch_video,,1,,0.0,3.177,4.023,2315,74,768.1,86.3,,,,,kind=video agg_tps=18.36 wall=4.03
+2026-12-27T13:45:22,N6,np4_kvu_mtp2,text_text:codingA,1,opencode,,1,,0.0,3.327,7.722,3142,240,978.6,54.4,,,,,kind=text agg_tps=61.77 wall=7.852
+2026-12-27T13:45:22,N6,np4_kvu_mtp2,text_text:codingB,1,opencode2,,1,,0.0,3.38,7.795,3197,245,1313.9,55.3,,,,,kind=text agg_tps=61.77 wall=7.852
+2026-12-27T13:45:31,N6,np4_kvu_mtp2,text_text:codingB,2,opencode2,,1,,0.0,3.891,7.653,4206,213,1533.2,56.4,,,,,kind=text agg_tps=54.82 wall=8.555
+2026-12-27T13:45:31,N6,np4_kvu_mtp2,text_text:codingA,2,opencode,,1,,0.0,3.681,8.549,2777,256,825.5,52.4,,,,,kind=text agg_tps=54.82 wall=8.555
+2026-12-27T13:45:39,N6,np4_kvu_mtp2,text_text:codingA,3,opencode,,1,,0.0,3.931,8.41,4248,256,1172.1,57.0,,,,,kind=text agg_tps=60.4 wall=8.477
+2026-12-27T13:45:39,N6,np4_kvu_mtp2,text_text:codingB,3,opencode2,,1,,0.0,4.142,8.421,3589,256,1190.6,59.6,,,,,kind=text agg_tps=60.4 wall=8.477
+2026-12-27T13:45:47,N6,np4_kvu_mtp2,text_image:image,1,webui,,1,,0.0,3.737,4.077,2088,14,739.1,38.2,,,,,kind=image agg_tps=35.9 wall=7.521
+2026-12-27T13:45:47,N6,np4_kvu_mtp2,text_image:coding,1,opencode,,1,,0.0,4.037,7.516,3182,256,859.2,73.3,,,,,kind=text agg_tps=35.9 wall=7.521
+2026-12-27T13:45:54,N6,np4_kvu_mtp2,text_image:image,2,webui,,1,,0.0,3.726,3.931,2089,14,717.3,63.5,,,,,kind=image agg_tps=38.2 wall=7.069
+2026-12-27T13:45:54,N6,np4_kvu_mtp2,text_image:coding,2,opencode,,1,,0.0,4.026,7.061,3642,256,962.7,84.0,,,,,kind=text agg_tps=38.2 wall=7.069
+2026-12-27T13:46:02,N6,np4_kvu_mtp2,text_image:image,3,webui,,1,,0.0,3.644,3.883,2088,14,742.9,55.2,,,,,kind=image agg_tps=36.87 wall=7.323
+2026-12-27T13:46:02,N6,np4_kvu_mtp2,text_image:coding,3,opencode,,1,,0.0,3.907,7.316,3197,256,875.7,74.8,,,,,kind=text agg_tps=36.87 wall=7.323
+2026-12-27T13:46:06,N6,np4_kvu_mtp2,image_image:imageB,1,opencode2,,1,,0.0,3.053,3.311,927,14,329.3,50.6,,,,,kind=image agg_tps=8.3 wall=3.372
+2026-12-27T13:46:06,N6,np4_kvu_mtp2,image_image:imageA,1,webui,,1,,0.0,3.103,3.365,2089,14,742.0,50.4,,,,,kind=image agg_tps=8.3 wall=3.372
+2026-12-27T13:46:09,N6,np4_kvu_mtp2,image_image:imageB,2,opencode2,,1,,0.0,2.941,3.209,927,14,337.6,48.7,,,,,kind=image agg_tps=9.0 wall=3.334
+2026-12-27T13:46:09,N6,np4_kvu_mtp2,image_image:imageA,2,webui,,1,,0.0,3.029,3.327,2088,16,750.3,50.4,,,,,kind=image agg_tps=9.0 wall=3.334
+2026-12-27T13:46:13,N6,np4_kvu_mtp2,image_image:imageA,3,webui,,1,,0.0,3.052,3.383,2088,14,744.1,39.7,,,,,kind=image agg_tps=8.25 wall=3.394
+2026-12-27T13:46:13,N6,np4_kvu_mtp2,image_image:imageB,3,opencode2,,1,,0.0,3.003,3.335,929,14,331.0,39.4,,,,,kind=image agg_tps=8.25 wall=3.394
+2026-12-27T13:46:43,N6,np4_kvu_mtp2,text_video:coding,1,opencode,,1,,0.0,2.32,5.247,4126,256,1968.1,87.1,,,,,kind=text agg_tps=10.98 wall=30.068
+2026-12-27T13:46:43,N6,np4_kvu_mtp2,text_video:video,1,batch_video,,1,,25.475,28.915,29.762,2315,74,765.7,86.3,,,,,kind=video agg_tps=10.98 wall=30.068
+2026-12-27T13:47:13,N6,np4_kvu_mtp2,text_video:coding,2,opencode,,1,,0.0,1.997,5.253,3521,247,1889.5,75.6,,,,,kind=text agg_tps=10.86 wall=29.563
+2026-12-27T13:47:13,N6,np4_kvu_mtp2,text_video:video,2,batch_video,,1,,25.012,28.411,29.255,2315,74,767.9,86.5,,,,,kind=video agg_tps=10.86 wall=29.563
+2026-12-27T13:47:43,N6,np4_kvu_mtp2,text_video:coding,3,opencode,,1,,0.0,1.869,5.079,3019,256,1738.9,79.5,,,,,kind=text agg_tps=11.0 wall=30.004
+2026-12-27T13:47:43,N6,np4_kvu_mtp2,text_video:video,3,batch_video,,1,,25.441,28.848,29.695,2315,74,767.8,86.2,,,,,kind=video agg_tps=11.0 wall=30.004
+2026-12-27T13:47:51,N6,np4_kvu_mtp2,coding_camera:camera,1,camera_front,,1,,0.0,2.241,3.723,923,28,598.3,18.2,,,,,kind=camera agg_tps=43.81 wall=7.944
+2026-12-27T13:47:51,N6,np4_kvu_mtp2,coding_camera:camera2,1,camera_garage,,1,,0.0,2.16,2.806,923,28,475.6,41.8,,,,,kind=camera agg_tps=43.81 wall=7.944
+2026-12-27T13:47:51,N6,np4_kvu_mtp2,coding_camera:coding,1,opencode,,1,,0.0,3.042,7.939,4047,292,1389.7,59.4,,,,,kind=text agg_tps=43.81 wall=7.944
+2026-12-27T13:47:59,N6,np4_kvu_mtp2,coding_camera:camera,2,camera_front,,1,,0.0,1.934,3.349,923,28,519.9,19.1,,,,,kind=camera agg_tps=43.85 wall=8.119
+2026-12-27T13:47:59,N6,np4_kvu_mtp2,coding_camera:camera2,2,camera_garage,,1,,0.0,1.942,2.471,923,28,766.7,51.1,,,,,kind=camera agg_tps=43.85 wall=8.119
+2026-12-27T13:47:59,N6,np4_kvu_mtp2,coding_camera:coding,2,opencode,,1,,0.0,2.898,8.111,3073,300,1165.6,57.4,,,,,kind=text agg_tps=43.85 wall=8.119
+2026-12-27T13:48:07,N6,np4_kvu_mtp2,coding_camera:camera,3,camera_front,,1,,0.0,2.448,3.811,923,28,398.6,19.8,,,,,kind=camera agg_tps=40.61 wall=8.027
+2026-12-27T13:48:07,N6,np4_kvu_mtp2,coding_camera:camera2,3,camera_garage,,1,,0.0,2.324,2.894,923,28,472.0,47.4,,,,,kind=camera agg_tps=40.61 wall=8.027
+2026-12-27T13:48:07,N6,np4_kvu_mtp2,coding_camera:coding,3,opencode,,1,,0.0,3.411,8.02,4584,270,1446.3,58.4,,,,,kind=text agg_tps=40.61 wall=8.027
+2026-12-27T13:48:22,N6,np4_kvu_mtp2,multi_stream:c1,1,opencode,,1,,0.0,6.778,13.149,4097,237,726.5,37.0,,,,,kind=text agg_tps=70.1 wall=14.052
+2026-12-27T13:48:22,N6,np4_kvu_mtp2,multi_stream:w,1,webui,,1,,0.0,4.7,13.504,4149,256,915.3,29.0,,,,,kind=text agg_tps=70.1 wall=14.052
+2026-12-27T13:48:22,N6,np4_kvu_mtp2,multi_stream:c2,1,opencode2,,1,,0.0,7.977,13.679,3042,236,960.4,41.2,,,,,kind=text agg_tps=70.1 wall=14.052
+2026-12-27T13:48:22,N6,np4_kvu_mtp2,multi_stream:a,1,admin,,1,,0.0,7.557,13.894,4214,256,884.3,40.2,,,,,kind=text agg_tps=70.1 wall=14.052
+2026-12-27T13:48:37,N6,np4_kvu_mtp2,multi_stream:w,2,webui,,1,,0.0,8.02,13.782,4053,256,1170.5,44.3,,,,,kind=text agg_tps=70.87 wall=14.45
+2026-12-27T13:48:37,N6,np4_kvu_mtp2,multi_stream:c2,2,opencode2,,1,,0.0,5.572,14.008,3198,256,654.0,30.2,,,,,kind=text agg_tps=70.87 wall=14.45
+2026-12-27T13:48:37,N6,np4_kvu_mtp2,multi_stream:a,2,admin,,1,,0.0,7.696,13.907,4165,256,790.7,41.1,,,,,kind=text agg_tps=70.87 wall=14.45
+2026-12-27T13:48:37,N6,np4_kvu_mtp2,multi_stream:c1,2,opencode,,1,,0.0,6.582,14.441,3078,256,618.8,32.4,,,,,kind=text agg_tps=70.87 wall=14.45
+2026-12-27T13:48:51,N6,np4_kvu_mtp2,multi_stream:c1,3,opencode,,1,,0.0,7.92,13.237,4198,256,1202.8,48.0,,,,,kind=text agg_tps=70.42 wall=13.83
+2026-12-27T13:48:51,N6,np4_kvu_mtp2,multi_stream:w,3,webui,,1,,0.0,7.544,13.281,3012,213,718.4,37.0,,,,,kind=text agg_tps=70.42 wall=13.83
+2026-12-27T13:48:51,N6,np4_kvu_mtp2,multi_stream:c2,3,opencode2,,1,,0.0,5.228,13.652,4346,256,950.2,30.3,,,,,kind=text agg_tps=70.42 wall=13.83
+2026-12-27T13:48:51,N6,np4_kvu_mtp2,multi_stream:a,3,admin,,1,,0.0,7.046,13.671,3135,249,557.5,37.4,,,,,kind=text agg_tps=70.42 wall=13.83
+2026-12-27T13:48:53,N6,np4_kvu_mtp2,tool_tool:toolC,1,webui,,1,,0.0,1.548,1.869,207,26,263.7,60.1,,,,,kind=tool agg_tps=24.3 wall=2.469
+2026-12-27T13:48:53,N6,np4_kvu_mtp2,tool_tool:toolB,1,opencode2,,1,,0.0,1.473,1.977,207,34,263.5,65.6,,,,,kind=tool agg_tps=24.3 wall=2.469
+2026-12-27T13:48:53,N6,np4_kvu_mtp2,tool_tool:toolA,1,opencode,,0,,0.0,1.494,2.462,205,65,260.7,66.2,,,,,kind=tool agg_tps=24.3 wall=2.469
+2026-12-27T13:48:55,N6,np4_kvu_mtp2,tool_tool:toolA,2,opencode,,1,,0.0,1.058,1.361,205,26,269.5,63.2,,,,,kind=tool agg_tps=58.78 wall=1.463
+2026-12-27T13:48:55,N6,np4_kvu_mtp2,tool_tool:toolB,2,opencode2,,1,,0.0,1.038,1.341,205,26,272.1,63.1,,,,,kind=tool agg_tps=58.78 wall=1.463
+2026-12-27T13:48:55,N6,np4_kvu_mtp2,tool_tool:toolC,2,webui,,1,,0.0,0.923,1.413,206,34,275.8,67.5,,,,,kind=tool agg_tps=58.78 wall=1.463
+2026-12-27T13:48:57,N6,np4_kvu_mtp2,tool_tool:toolA,3,opencode,,1,,0.0,0.967,1.466,207,34,264.9,66.3,,,,,kind=tool agg_tps=70.33 wall=1.806
+2026-12-27T13:48:57,N6,np4_kvu_mtp2,tool_tool:toolC,3,webui,,1,,0.0,0.927,1.514,207,37,266.7,61.6,,,,,kind=tool agg_tps=70.33 wall=1.806
+2026-12-27T13:48:57,N6,np4_kvu_mtp2,tool_tool:toolB,3,opencode2,,1,,0.0,0.948,1.776,205,56,266.3,66.6,,,,,kind=tool agg_tps=70.33 wall=1.806
+2026-12-27T13:49:06,N6,np4_kvu_mtp2,mtp_vision:img1,1,webui,,1,,0.0,4.802,5.109,2089,14,531.1,42.7,,,,,kind=image agg_tps=32.63 wall=8.581
+2026-12-27T13:49:06,N6,np4_kvu_mtp2,mtp_vision:img2,1,opencode2,,1,,0.0,4.638,4.957,928,14,233.7,40.9,,,,,kind=image agg_tps=32.63 wall=8.581
+2026-12-27T13:49:06,N6,np4_kvu_mtp2,mtp_vision:coding,1,opencode,,1,,0.0,5.041,8.574,4249,252,877.3,71.1,,,,,kind=text agg_tps=32.63 wall=8.581
+2026-12-27T13:49:15,N6,np4_kvu_mtp2,mtp_vision:img1,2,webui,,1,,0.0,4.803,5.278,2089,14,452.5,27.7,,,,,kind=image agg_tps=32.59 wall=8.562
+2026-12-27T13:49:15,N6,np4_kvu_mtp2,mtp_vision:img2,2,opencode2,,1,,0.0,4.8,5.166,929,14,233.7,35.6,,,,,kind=image agg_tps=32.59 wall=8.562
+2026-12-27T13:49:15,N6,np4_kvu_mtp2,mtp_vision:coding,2,opencode,,1,,0.0,5.201,8.555,4326,251,898.2,74.6,,,,,kind=text agg_tps=32.59 wall=8.562
+2026-12-27T13:49:23,N6,np4_kvu_mtp2,mtp_vision:img1,3,webui,,1,,0.0,4.645,5.194,2088,14,469.0,23.8,,,,,kind=image agg_tps=33.78 wall=8.407
+2026-12-27T13:49:23,N6,np4_kvu_mtp2,mtp_vision:img2,3,opencode2,,1,,0.0,4.645,5.043,927,14,244.0,32.7,,,,,kind=image agg_tps=33.78 wall=8.407
+2026-12-27T13:49:23,N6,np4_kvu_mtp2,mtp_vision:coding,3,opencode,,1,,0.0,5.046,8.401,3809,256,818.5,76.0,,,,,kind=text agg_tps=33.78 wall=8.407
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b3,1,admin,,1,,0.0,0.964,1.431,46,24,77.4,49.3,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b0,1,opencode,,1,,0.0,0.818,1.86,46,34,73.9,31.7,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b2,1,webui,,1,,0.0,0.987,2.44,46,53,77.5,35.8,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b1,1,opencode2,,1,,0.0,1.01,2.718,46,55,77.1,31.6,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b7,1,admin,,1,,1.35,1.713,3.198,46,38,135.1,24.9,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b6,1,webui,,1,,2.356,2.717,3.86,46,32,138.5,27.1,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b4,1,opencode,,1,,1.778,2.164,4.645,46,81,136.4,32.3,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b5,1,opencode2,,1,,2.636,3.066,5.122,46,68,134.8,32.6,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b11,1,admin,,1,,3.118,3.482,5.944,46,90,135.3,36.2,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b8,1,opencode,,1,,4.567,4.931,6.453,46,53,135.6,34.2,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b10,1,webui,,1,,3.78,4.193,7.061,46,96,127.1,33.1,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b9,1,opencode2,,0,,5.04,5.397,8.041,46,96,136.7,35.9,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b15,1,admin,,1,,5.864,6.248,8.405,46,72,134.0,32.9,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b14,1,webui,,1,,6.982,7.366,9.139,46,63,135.9,35.0,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b12,1,opencode,,1,,6.375,6.74,9.637,46,96,133.1,32.8,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b19,1,admin,,1,,8.326,8.704,10.196,46,53,136.0,34.9,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b13,1,opencode2,,1,,7.961,8.329,10.616,46,80,135.1,34.5,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b18,1,webui,,1,,9.059,9.445,11.134,46,65,135.7,37.9,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b16,1,opencode,,1,,9.558,9.923,11.309,46,62,136.1,44.1,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:36,N6,np4_kvu_mtp2,burst20:b17,1,opencode2,,1,,10.535,10.954,12.042,46,85,140.6,77.3,,,,,kind=short agg_tps=96.81 wall=12.395
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b3,2,admin,,1,,0.0,0.866,1.588,46,34,85.4,45.7,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b0,2,opencode,,1,,0.0,0.769,2.194,46,55,65.3,37.9,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b2,2,webui,,1,,0.0,0.729,2.412,46,65,73.9,38.0,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b1,2,opencode2,,1,,0.0,0.909,2.93,46,73,85.3,35.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b7,2,admin,,1,,1.509,1.872,3.357,46,41,135.4,27.0,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b5,2,opencode2,,1,,2.848,3.222,4.118,46,32,136.2,34.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b6,2,webui,,1,,2.333,2.759,4.149,46,45,136.4,31.7,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b4,2,opencode,,1,,2.114,2.475,4.894,46,62,138.2,25.2,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b9,2,opencode2,,1,,4.04,4.569,5.339,46,24,96.5,29.9,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b8,2,opencode,,1,,4.818,5.185,5.963,46,24,136.8,29.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b11,2,admin,,1,,3.278,3.658,6.394,46,79,124.9,28.5,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b10,2,webui,,1,,4.069,4.66,6.822,46,65,116.8,29.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b13,2,opencode2,,1,,5.258,5.637,7.452,46,52,135.6,28.1,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b14,2,webui,,1,,6.742,7.106,7.843,46,22,136.5,28.5,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b15,2,admin,,1,,6.316,6.716,7.879,46,34,129.6,28.4,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b12,2,opencode,,1,,5.885,6.25,8.687,46,66,134.1,26.7,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b18,2,webui,,1,,7.763,8.347,9.2,46,32,86.4,36.3,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b19,2,admin,,1,,7.797,8.327,9.183,46,34,104.1,38.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b16,2,opencode,,1,,8.606,8.968,9.86,46,55,136.5,60.6,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:46,N6,np4_kvu_mtp2,burst20:b17,2,opencode2,,0,,7.37,7.777,10.01,46,96,132.2,42.5,,,,,kind=short agg_tps=86.27 wall=10.363
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b0,3,opencode,,1,,0.0,0.732,1.397,46,24,73.9,34.7,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b1,3,opencode2,,1,,0.0,0.92,2.125,46,47,77.3,38.2,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b3,3,admin,,1,,0.0,0.878,2.141,46,56,77.4,43.6,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b2,3,webui,,1,,0.0,0.899,2.764,46,63,77.2,33.3,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b4,3,opencode,,1,,1.318,1.68,3.087,46,34,134.5,23.5,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b5,3,opencode2,,1,,2.043,2.637,4.102,46,51,87.5,34.1,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b8,3,opencode,,1,,3.009,3.383,4.744,46,55,137.2,39.7,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b6,3,webui,,1,,2.686,3.045,4.841,46,64,134.0,35.1,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b7,3,admin,,1,,2.064,2.597,5.114,46,83,103.9,32.6,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b9,3,opencode2,,1,,4.021,4.339,6.315,46,66,134.9,32.9,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b12,3,opencode,,1,,4.665,5.203,7.019,46,65,97.4,35.3,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b11,3,admin,,1,,5.036,5.612,7.095,46,57,105.6,37.8,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b10,3,webui,,1,,4.762,5.516,8.075,46,96,83.6,37.1,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b13,3,opencode2,,1,,6.236,6.612,8.385,46,53,134.3,29.3,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b16,3,opencode,,1,,6.941,7.479,8.327,46,24,96.7,27.2,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b15,3,admin,,1,,7.015,7.613,9.438,46,66,101.1,35.6,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b14,3,webui,,1,,7.995,8.362,10.168,46,71,136.8,38.8,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b17,3,opencode2,,1,,8.304,8.741,10.662,46,77,135.6,39.6,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b19,3,admin,,1,,9.331,9.716,10.869,46,56,140.2,47.7,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:49:58,N6,np4_kvu_mtp2,burst20:b18,3,webui,,1,,10.088,10.439,11.203,46,53,141.3,68.1,,,,,kind=short agg_tps=100.29 wall=11.576
+2026-12-27T13:59:04,N6,np4_kvu_mtp2,ctx100k_cold,1,opencode,P0,1,200,,57.353,57.433,122045,7,2139.2,79.2,1.0,10381,8626,10367,needle_ok=True
+2026-12-27T13:59:04,N6,np4_kvu_mtp2,ctx100k_warm,1,opencode,P0,1,200,,0.179,0.261,122045,7,35.1,77.2,1.0,10381,8626,10367,
+2026-12-27T14:00:05,N6,np4_kvu_mtp2,ctx100k_coding_with_camera,1,opencode,P0,1,200,,60.403,60.483,122048,7,2106.6,79.5,1.0,10381,8626,10367,
+2026-12-27T14:02:00,N6,np4_kvu_mtp2,ctx100k_pool_pressure_A,1,opencode,P0,1,200,,87.075,87.155,122047,7,1445.0,79.9,1.0,10381,8626,10367,
+2026-12-27T14:02:00,N6,np4_kvu_mtp2,ctx100k_pool_pressure_B,1,opencode2,P0,1,200,,29.956,109.519,62092,96,2078.9,1.2,0.639,10381,8626,10367,
+2026-12-27T14:05:48,N6,np4_kvu_mtp2,ctx100k_pool_pressure_A,1,opencode,P0,1,200,,58.113,58.193,122001,7,2154.4,79.1,1.0,10381,8626,10367,
+2026-12-27T14:05:48,N6,np4_kvu_mtp2,ctx100k_pool_pressure_B,1,opencode2,P0,1,200,,82.781,84.026,62093,96,2288.6,76.5,0.714,10381,8626,10367,
+2026-12-27T14:08:29,N6,np2_kvu_mtp0,solo_coding:coding,1,opencode,,1,,0.0,1.722,5.646,3703,256,2253.5,65.0,,,,,kind=text agg_tps=45.28 wall=5.653
+2026-12-27T14:08:35,N6,np2_kvu_mtp0,solo_coding:coding,2,opencode,,1,,0.0,1.579,5.508,3077,256,2164.7,64.9,,,,,kind=text agg_tps=46.43 wall=5.514
+2026-12-27T14:08:41,N6,np2_kvu_mtp0,solo_coding:coding,3,opencode,,1,,0.0,1.513,5.442,3008,256,2197.8,64.9,,,,,kind=text agg_tps=46.98 wall=5.449
+2026-12-27T14:08:49,N6,np2_kvu_mtp0,text_text:codingB,1,opencode2,,1,,0.0,2.999,8.031,3344,256,1149.3,50.7,,,,,kind=text agg_tps=63.01 wall=8.125
+2026-12-27T14:08:49,N6,np2_kvu_mtp0,text_text:codingA,1,opencode,,1,,0.0,3.258,8.12,3698,256,1459.5,52.5,,,,,kind=text agg_tps=63.01 wall=8.125
+2026-12-27T14:08:58,N6,np2_kvu_mtp0,text_text:codingA,2,opencode,,1,,0.0,3.304,8.329,3139,256,1054.8,50.8,,,,,kind=text agg_tps=61.14 wall=8.374
+2026-12-27T14:08:58,N6,np2_kvu_mtp0,text_text:codingB,2,opencode2,,1,,0.0,3.461,8.318,4455,256,1712.9,52.5,,,,,kind=text agg_tps=61.14 wall=8.374
+2026-12-27T14:09:07,N6,np2_kvu_mtp0,text_text:codingA,3,opencode,,1,,0.0,3.451,8.819,4336,256,1402.2,47.5,,,,,kind=text agg_tps=57.66 wall=8.879
+2026-12-27T14:09:07,N6,np2_kvu_mtp0,text_text:codingB,3,opencode2,,1,,0.0,3.952,8.823,4418,256,1442.0,52.3,,,,,kind=text agg_tps=57.66 wall=8.879
+2026-12-27T14:09:15,N6,np2_kvu_mtp0,text_image:image,1,webui,,1,,0.0,3.441,3.723,2088,14,748.3,46.0,,,,,kind=image agg_tps=34.75 wall=7.769
+2026-12-27T14:09:15,N6,np2_kvu_mtp0,text_image:coding,1,opencode,,1,,0.0,3.705,7.764,3719,256,1115.9,62.8,,,,,kind=text agg_tps=34.75 wall=7.769
+2026-12-27T14:09:22,N6,np2_kvu_mtp0,text_image:image,2,webui,,1,,0.0,3.173,3.457,2088,14,790.0,45.8,,,,,kind=image agg_tps=35.96 wall=7.508
+2026-12-27T14:09:22,N6,np2_kvu_mtp0,text_image:coding,2,opencode,,1,,0.0,3.476,7.502,3846,256,1186.7,63.4,,,,,kind=text agg_tps=35.96 wall=7.508
+2026-12-27T14:09:30,N6,np2_kvu_mtp0,text_image:image,3,webui,,1,,0.0,3.098,3.391,2085,14,810.8,44.3,,,,,kind=image agg_tps=36.37 wall=7.424
+2026-12-27T14:09:30,N6,np2_kvu_mtp0,text_image:coding,3,opencode,,1,,0.0,3.398,7.419,3023,256,953.5,63.4,,,,,kind=text agg_tps=36.37 wall=7.424
+2026-12-27T14:09:38,N6,np2_kvu_mtp0,coding_camera:camera,1,camera_front,,1,,0.0,1.542,2.137,923,28,645.5,45.5,,,,,kind=camera agg_tps=41.81 wall=8.107
+2026-12-27T14:09:38,N6,np2_kvu_mtp0,coding_camera:camera2,1,camera_garage,,1,,1.134,2.067,2.658,923,28,1011.7,45.7,,,,,kind=camera agg_tps=41.81 wall=8.107
+2026-12-27T14:09:38,N6,np2_kvu_mtp0,coding_camera:coding,1,opencode,,1,,0.0,2.43,8.101,3594,283,1632.0,49.8,,,,,kind=text agg_tps=41.81 wall=8.107
+2026-12-27T14:09:46,N6,np2_kvu_mtp0,coding_camera:camera,2,camera_front,,1,,0.0,1.483,2.076,923,28,713.0,45.6,,,,,kind=camera agg_tps=40.71 wall=7.517
+2026-12-27T14:09:46,N6,np2_kvu_mtp0,coding_camera:camera2,2,camera_garage,,1,,1.077,2.025,2.607,923,28,1010.0,46.4,,,,,kind=camera agg_tps=40.71 wall=7.517
+2026-12-27T14:09:46,N6,np2_kvu_mtp0,coding_camera:coding,2,opencode,,1,,0.0,2.37,7.51,3149,250,1450.5,48.5,,,,,kind=text agg_tps=40.71 wall=7.517
+2026-12-27T14:09:55,N6,np2_kvu_mtp0,coding_camera:camera,3,camera_front,,1,,0.0,1.578,2.169,923,28,707.8,45.7,,,,,kind=camera agg_tps=42.22 wall=8.337
+2026-12-27T14:09:55,N6,np2_kvu_mtp0,coding_camera:camera2,3,camera_garage,,1,,1.168,2.116,2.707,923,28,1014.0,45.8,,,,,kind=camera agg_tps=42.22 wall=8.337
+2026-12-27T14:09:55,N6,np2_kvu_mtp0,coding_camera:coding,3,opencode,,1,,0.0,2.466,8.331,3690,296,1637.8,50.3,,,,,kind=text agg_tps=42.22 wall=8.337
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,4.043,,7.967,,,,,,,,,camera_a queued score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,1.897,,5.817,,,,,,,,,camera_a queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.815,,5.016,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_b None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,4.092,,,,,,,,,camera_b queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.174,,7.18,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,1.086,,4.983,,,,,,,,,camera_left queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.902,,7.816,,,,,,,,,camera_left queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,7.181,,11.219,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_center None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,5.044,,8.903,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_right None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,4.044,,7.951,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,4.212,,8.263,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_b None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.012,,4.052,,,,,,,,,camera_a queued score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,2.972,,6.891,,,,,,,,,camera_a queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,5.007,,9.084,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,0,409,,,0,,,,,,,,,camera_b None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,4.083,,8.164,,,,,,,,,camera_b queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,7.171,,11.078,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,0,409,,,0,,,,,,,,,camera_left None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.0,,3.889,,,,,,,,,camera_left queued score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,2.8,,7.168,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,0,409,,,0,,,,,,,,,camera_center None score=None
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,1.199,,5.032,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_right skipped score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.0,,4.031,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.0,,4.198,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:16:46,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:20:11,N7,np1_mtp2,B_coding_alone,1,opencode,,1,,,,,,,,,,,,,"{""n"": 8, ""ok"": 8, ""ttft_mean"": 8.82, ""e2e_mean"": 12.49, ""tg_mean"": 76.6, ""pp_mean"": 2339.29}"
+2026-12-27T14:20:11,N7,np1_mtp2,B_coding_with_cameras,1,opencode,,1,,,,,,,,,,,,,"{""n"": 8, ""ok"": 8, ""ttft_mean"": 8.73, ""e2e_mean"": 12.28, ""tg_mean"": 76.71, ""pp_mean"": 2340.7}"
+2026-12-27T14:21:15,N7,np1_mtp2,C_anomaly_event,1,camera_front,P1,1,,,,,,,,,,,,,events=1
+2026-12-27T14:23:05,N7,np1_mtp2,D_printer_spaghetti,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 0/4 events=0 (warp is advisory/unreliable)
+2026-12-27T14:24:55,N7,np1_mtp2,D_printer_detached,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 0/4 events=0 (warp is advisory/unreliable)
+2026-12-27T14:26:45,N7,np1_mtp2,D_printer_warp,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 0/4 events=0 (warp is advisory/unreliable)
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,2.654,,5.315,,,,,,,,,camera_a queued score=None
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,0,409,,,0,,,,,,,,,camera_a None score=None
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.316,,6.486,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,2.781,,5.439,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.143,,6.194,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_center skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.056,,6.024,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_right skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,2.823,,5.493,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.295,,6.465,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,2.663,,,,,,,,,camera_a queued score=None
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.0,,3.302,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.0,,2.768,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,3.152,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_center skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,3.064,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_right skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,2.831,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,3.303,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:31:03,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:34:21,N7,np1_mtp2,B_coding_alone,1,opencode,,1,,,,,,,,,,,,,"{""n"": 8, ""ok"": 8, ""ttft_mean"": 8.48, ""e2e_mean"": 12.07, ""tg_mean"": 78.05, ""pp_mean"": 2349.96}"
+2026-12-27T14:34:21,N7,np1_mtp2,B_coding_with_cameras,1,opencode,,1,,,,,,,,,,,,,"{""n"": 8, ""ok"": 8, ""ttft_mean"": 8.34, ""e2e_mean"": 11.83, ""tg_mean"": 77.19, ""pp_mean"": 2349.54}"
+2026-12-27T14:35:23,N7,np1_mtp2,C_anomaly_event,1,camera_front,P1,1,,,,,,,,,,,,,events=1
+2026-12-27T14:37:13,N7,np1_mtp2,D_printer_spaghetti,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 4/4 events=1 (warp is advisory/unreliable)
+2026-12-27T14:39:03,N7,np1_mtp2,D_printer_detached,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 4/4 events=1 (warp is advisory/unreliable)
+2026-12-27T14:40:53,N7,np1_mtp2,D_printer_warp,1,printer_p1s,P2,1,,,,,,,,,,,,,flagged 0/4 events=0 (warp is advisory/unreliable)
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.012,,2.782,,,,,,,,,camera_a queued score=None
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,3.262,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,2.781,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,3.135,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_center skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,3.101,,6.086,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_right skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,2.786,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,P2,1,202,0.011,,3.292,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_front,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,2.773,,5.442,,,,,,,,,camera_a queued score=None
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,3.254,,6.43,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,2.773,,5.436,,,,,,,,,camera_a queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_left skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,3.127,,6.169,,,,,,,,,camera_center queued score=0.02103
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_center skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,0.011,,3.11,,,,,,,,,camera_right queued score=0.02082
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_right skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,2.778,,5.438,,,,,,,,,camera_a queued score=0.02059
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_a skipped score=0.0
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,P2,1,202,3.284,,6.467,,,,,,,,,camera_b queued score=0.45572
+2026-12-27T14:48:35,N7,np1_mtp2,A_camera_idle,1,camera_garage,,1,200,,,0,,,,,,,,,camera_b skipped score=0.0
+2026-12-27T14:56:58,N9,np1_mtp2,E_smoke_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 18, ""ok"": 18, ""ttft_mean"": 5.254, ""e2e_mean"": 7.259, ""tg_mean"": 87.709, ""queue_mean"": 2.174}"
+2026-12-27T15:02:07,N9,np1_mtp2,A_coding,1,opencode,,0,,,,,,,,,,,,,"{""n"": 40, ""ok"": 39, ""ttft_mean"": 2.737, ""e2e_mean"": 4.617, ""tg_mean"": 82.679, ""queue_mean"": 0.0}"
+2026-12-27T15:07:32,N9,np1_mtp2,B_coding,1,opencode,,,,,,,,,,,,,,,"{""n"": 0, ""ok"": 0, ""ttft_mean"": null, ""e2e_mean"": null, ""tg_mean"": null, ""queue_mean"": null}"
+2026-12-27T15:13:03,N9,np1_mtp2,C_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 40, ""ok"": 40, ""ttft_mean"": 2.714, ""e2e_mean"": 4.533, ""tg_mean"": 81.827, ""queue_mean"": 0.0}"
+2026-12-27T15:18:31,N9,np1_mtp2,C2_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 29, ""ok"": 29, ""ttft_mean"": 5.481, ""e2e_mean"": 7.347, ""tg_mean"": 82.704, ""queue_mean"": 2.647}"
+2026-12-27T15:24:20,N9,np1_mtp2,D_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 40, ""ok"": 40, ""ttft_mean"": 2.79, ""e2e_mean"": 4.647, ""tg_mean"": 82.01, ""queue_mean"": 0.0}"
+2026-12-27T15:32:48,N9,np1_mtp2,A_two_agents_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 60, ""ok"": 60, ""ttft_mean"": 5.303, ""e2e_mean"": 7.204, ""tg_mean"": 80.506, ""queue_mean"": 2.105}"
+2026-12-27T16:33:34,N9,np1_mtp2,E_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 728, ""ok"": 728, ""ttft_mean"": 5.051, ""e2e_mean"": 6.904, ""tg_mean"": 81.66, ""queue_mean"": 1.95}"
+2026-12-27T16:41:28,N9,np1_mtp2,E_starve_check_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 29, ""ok"": 29, ""ttft_mean"": 6.02, ""e2e_mean"": 7.62, ""tg_mean"": 80.621, ""queue_mean"": 2.819}"
+2026-12-27T16:42:20,N9,np1_mtp2,F1_invalid_input,1,,,1,,,,,,,,,,,,,"{""malformed_json"": {""status"": 400, ""code"": ""invalid_json"", ""message"": ""request body is not valid JSON"", ""expected"": [400, 422], ""ok"": true}, ""missing_messages"": {""status"": 400, ""code"": ""invalid_request_error"", ""message"": ""'messages' must be a non-empty array"", ""expected"": [400, 422], ""ok"": true}, ""empty_messages"": {""status"": 400, ""code"": ""invalid_request_error"", ""message"": ""'messages' must be a no"
+2026-12-27T16:42:53,N9,np1_mtp2,F2_queue_full,1,,,0,,,,,,,,,,,,,"{""frame_responses"": [[202, ""queued"", null], [202, ""queued"", null], [202, ""queued"", null], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""]], ""accepted"": 3, ""rejected_429"": 5, ""retry_after_present"": true, ""max_queued_for_class_camera"": 4, ""coding_request_status"": 200, ""gatewa"
+2026-12-27T16:44:57,N9,np1_mtp2,F2_queue_full,1,,,0,,,,,,,,,,,,,"{""a_default_rate_limit"": {""responses"": [[202, ""queued"", null], [202, ""queued"", null], [202, ""queued"", null], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""]], ""accepted"": 3, ""limited"": 5, ""retry_after_on_all_429"": true}, ""b_per_client_queue_limit"": {""responses"": [[202, ""que"
+2026-12-27T16:47:06,N9,np1_mtp2,F2_queue_full,1,,,1,,,,,,,,,,,,,"{""a_default_rate_limit"": {""responses"": [[202, ""queued"", null], [202, ""queued"", null], [202, ""queued"", null], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""], [429, ""rate_limit_exceeded"", ""2""]], ""accepted"": 3, ""limited"": 5, ""retry_after_on_all_429"": true}, ""b_per_client_queue_limit"": {""responses"": [[202, ""que"
+2026-12-27T16:47:48,N9,np1_mtp2,F3_client_disconnect,1,,,1,,,,,,,,,,,,,"{""nonstream_during_prefill"": [{""backend_idle_after_s"": 1.02, ""gateway_clear_after_s"": 0.0}, {""backend_idle_after_s"": 1.02, ""gateway_clear_after_s"": 0.0}, {""backend_idle_after_s"": 1.01, ""gateway_clear_after_s"": 0.0}], ""stream_during_prefill"": [{""backend_idle_after_s"": 1.02, ""gateway_clear_after_s"": 0.0}, {""backend_idle_after_s"": 1.01, ""gateway_clear_after_s"": 0.0}, {""backend_idle_after_s"": 1.02, ""g"
+2026-12-27T16:48:01,N9,np1_mtp2,F4_request_timeout,1,,,1,,,,,,,,,,,,,"{""nonstream"": {""status"": 504, ""after_s"": 6.07, ""error"": ""max_exec_exceeded"", ""backend_idle_after_s"": 0.0}, ""stream_http_status"": 200, ""stream"": {""after_s"": 6.06, ""sse_events"": 454, ""last_event"": ""data: [DONE]"", ""backend_idle_after_s"": 0.0}, ""canary_after_on_test_gateway"": true}"
+2026-12-27T16:48:18,N9,np1_mtp2,F5_gateway_restart,1,,,1,,,,,,,,,,,,,"{""client_view"": {""status"": 200, ""end"": ""stream ended normally"", ""events"": 312, ""after_s"": 8.03}, ""gateway_down_after_s"": 3.54, ""backend_idle_after_gateway_stop_s"": 0.0, ""backend_health_while_gateway_down"": 200, ""gateway_restart_s"": 0.56, ""start_output"": ""gateway up on 127.0.0.1:8088 (pid 71491)"", ""status_after"": {""backend_healthy"": true, ""slots"": 1, ""queue"": 0, ""running"": 0}, ""canary_after"": true}"
+2026-12-27T16:48:58,N9,np1_mtp2,F6_llama_server_restart,1,,,0,,,,,,,,,,,,,"{""held_frame_before_fault"": ""queued"", ""in_flight_client_view"": {""status"": 200, ""last_event"": ""data: {\""error\"":{\""code\"":503,\""message\"":\""server is shutting down\"",\""type\"":\""unavailable_error\""}}"", ""end"": ""stream closed"", ""events"": 1, ""after_s"": 4.08}, ""fault_to_client_error_s"": 2.02, ""new_request_while_down"": {""status"": 502, ""after_s"": 0.01, ""code"": ""backend_unavailable""}, ""gateway_health_while"
+2026-12-27T16:49:36,N9,np1_mtp2,F7_llama_server_crash_kill9,1,,,0,,,,,,,,,,,,,"{""held_frame_before_fault"": null, ""in_flight_client_view"": {""status"": 200, ""last_event"": ""data: [DONE]"", ""end"": ""stream closed"", ""events"": 2, ""after_s"": 4.22}, ""fault_to_client_error_s"": 0.2, ""new_request_while_down"": {""status"": 502, ""after_s"": 0.01, ""code"": ""backend_unavailable""}, ""gateway_health_while_down"": 200, ""new_frame_while_down"": 202, ""queue_state_while_down_10s"": {""queued"": 2, ""running"":"
+2026-12-27T16:49:43,N9,np1_mtp2,F8_fake_backend_oom_and_disconnect,1,,,1,,,,,,,,,,,,,"{""pytest_tail"": [""....                                                                     [100%]"", ""4 passed, 18 deselected in 6.95s""], ""note"": ""OOM text injected by a fake backend; a real GPU OOM was NOT induced (it would risk the shared GPUs)""}"
+2026-12-27T16:53:09,N9,np1_mtp2,F6_llama_server_restart,1,,,1,,,,,,,,,,,,,"{""held_frame_before_fault"": ""queued"", ""in_flight_client_view"": {""status"": 200, ""last_event"": ""data: {\""error\"":{\""code\"":503,\""message\"":\""server is shutting down\"",\""type\"":\""unavailable_error\""}}"", ""error_event"": ""data: {\""error\"":{\""code\"":503,\""message\"":\""server is shutting down\"",\""type\"":\""unavailable_error\""}}"", ""end"": ""stream closed"", ""events"": 1, ""after_s"": 4.08}, ""fault_to_client_error_"
+2026-12-27T16:53:45,N9,np1_mtp2,F7_llama_server_crash_kill9,1,,,1,,,,,,,,,,,,,"{""held_frame_before_fault"": ""queued"", ""in_flight_client_view"": {""status"": 200, ""last_event"": ""data: [DONE]"", ""error_event"": ""data: {\""error\"": {\""message\"": \""upstream connection failed: RemoteProtocolError\"", \""type\"": \""server_error\"", \""code\"": \""backend_unavailable\""}}"", ""end"": ""stream closed"", ""events"": 2, ""after_s"": 4.28}, ""fault_to_client_error_s"": 0.25, ""new_request_while_down"": {""status"":"
+2026-12-27T17:10:43,N9,np1_mtp2,E_postfix_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 181, ""ok"": 181, ""ttft_mean"": 5.13, ""e2e_mean"": 6.997, ""tg_mean"": 81.863, ""queue_mean"": 2.018}"
+2026-12-27T17:21:39,N9,np1_mtp2,C_np2_coding,1,opencode,,1,,,,,,,,,,,,,"{""n"": 39, ""ok"": 39, ""ttft_mean"": 2.766, ""e2e_mean"": 4.725, ""tg_mean"": 82.777, ""queue_mean"": 0.0}"
+2026-12-27T17:32:29,N9,np1_mtp2,E_np2_coding,1,opencode,,0,,,,,,,,,,,,,"{""n"": 108, ""ok"": 102, ""ttft_mean"": 5.228, ""e2e_mean"": 8.279, ""tg_mean"": 53.06, ""queue_mean"": 0.101}"

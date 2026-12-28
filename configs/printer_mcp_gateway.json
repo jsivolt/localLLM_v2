@@ -1,0 +1,11 @@
+{
+  "_comment": "TEMPLATE (Phase N, not applied). Bambu Lab P1S monitor -> Inference Gateway. Replace <PRINTER_GATEWAY_KEY> with the 'printer_p1s' key. Advisory only: the gateway and this config never pause/stop/control the printer. Qwen4 warp detection is unreliable (Phase L, 0/4 in N7) — never use a single model verdict as the only failure signal; combine with printer telemetry (layer, temperature, error codes).",
+  "client_id": "printer_p1s",
+  "gateway": { "base_url": "http://127.0.0.1:8088", "api_key": "<PRINTER_GATEWAY_KEY>", "timeout_s": 60 },
+  "source": { "source_id": "p1s_chamber", "snapshot": { "width": 1280, "height": 720, "format": "jpeg", "quality": 80 }, "interval_s": 15 },
+  "submit": { "endpoint": "/api/vision/frames", "kind": "patrol", "ttl_s": 45, "max_pending_frames_per_source": 1, "motion_gate": false },
+  "decision": { "gateway_confirmation_frames": 3, "gateway_event": "P1 notify_only (cooldown 60 s)", "notify_via": "MCP / user notification", "auto_actions": [] },
+  "context": { "send_print_state_as_structured_text": true, "fields": ["job_name", "layer", "progress", "nozzle_temp", "bed_temp"] },
+  "reliable_detections": ["spaghetti", "detached_model"],
+  "unreliable_detections": ["warping"]
+}

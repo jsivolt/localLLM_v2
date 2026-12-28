@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-06 Inference Gateway</title>
+<style>
+  :root { --bg:#0f1419; --card:#18202a; --fg:#d7dde4; --mut:#8693a1; --ok:#3fb950; --warn:#d29922; --bad:#f85149; --acc:#58a6ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  header { display:flex; gap:12px; align-items:center; padding:10px 16px; background:#0b0f14; border-bottom:1px solid #222c37; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  .pill { padding:2px 8px; border-radius:10px; font-size:12px; background:#243040; }
+  .pill.ok { background:#12361d; color:var(--ok); } .pill.warn { background:#3b2e0b; color:var(--warn); } .pill.bad { background:#431a1a; color:var(--bad); }
+  main { padding:12px 16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:12px; }
+  section { background:var(--card); border:1px solid #222c37; border-radius:8px; padding:10px 12px; min-width:0; overflow-x:auto; }
+  section.wide { grid-column:1/-1; }
+  h2 { margin:0 0 8px; font-size:13px; color:var(--mut); text-transform:uppercase; letter-spacing:.05em; font-weight:600; }
+  table { width:100%; border-collapse:collapse; } th,td { text-align:left; padding:3px 6px; border-bottom:1px solid #222c37; white-space:nowrap; } th { color:var(--mut); font-weight:500; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  .kv { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; } .kv div:nth-child(odd) { color:var(--mut); }
+  .bar { height:8px; background:#243040; border-radius:4px; overflow:hidden; min-width:80px; } .bar > i { display:block; height:100%; background:var(--acc); }
+  .bar.warn > i { background:var(--warn); } .bar.bad > i { background:var(--bad); }
+  button, input { background:#243040; color:var(--fg); border:1px solid #33425a; border-radius:5px; padding:3px 8px; font:inherit; }
+  button { cursor:pointer; } button:hover { background:#2e3d54; } button.danger { border-color:#7a2b2b; } button:disabled { opacity:.5; cursor:default; }
+  input[type=password] { width:260px; } input[type=number] { width:90px; }
+  .spark { display:block; width:100%; height:44px; } .lbl { display:flex; justify-content:space-between; color:var(--mut); font-size:12px; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; } .big { font-size:20px; font-weight:600; font-variant-numeric:tabular-nums; }
+  #msg { color:var(--warn); margin-left:auto; } .mut { color:var(--mut); }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI-06 Inference Gateway</h1>
+  <span id="p-backend" class="pill">backend ?</span>
+  <span id="p-res" class="pill">resources ?</span>
+  <span id="p-bg" class="pill">background ?</span>
+  <span class="mut" id="uptime"></span>
+  <span id="msg"></span>
+  <form id="keyform" style="display:flex;gap:6px;align-items:center">
+    <input id="key" type="password" placeholder="API key (kept in this tab only)" autocomplete="off">
+    <button type="submit">Connect</button><button type="button" id="forget">Forget</button>
+  </form>
+</header>
+<main>
+  <section><h2>Load</h2>
+    <div class="grid2">
+      <div><div class="mut">Active</div><div class="big" id="m-active">-</div></div>
+      <div><div class="mut">Pending</div><div class="big" id="m-pending">-</div></div>
+      <div><div class="mut">Req / min (5 min)</div><div class="big" id="m-rpm">-</div></div>
+      <div><div class="mut">Avg latency</div><div class="big" id="m-lat">-</div></div>
+      <div><div class="mut">Avg TG tok/s</div><div class="big" id="m-tg">-</div></div>
+      <div><div class="mut">Error rate</div><div class="big" id="m-err">-</div></div>
+      <div><div class="mut">Text / Vision</div><div class="big" id="m-tv">-</div></div>
+      <div><div class="mut">Gateway overhead p50/p99</div><div class="big" id="m-ovh">-</div></div>
+    </div>
+  </section>
+  <section><h2>Scheduler</h2><div class="kv" id="sched"></div>
+    <div style="margin-top:8px;display:flex;gap:6px"><button id="bg-pause" class="danger">Pause background vision</button><button id="bg-resume">Resume background</button></div>
+  </section>
+  <section><h2>Resource conditions</h2><div id="conds" class="mut">-</div></section>
+  <section class="wide"><h2>GPUs (NVML)</h2>
+    <table><thead><tr><th>GPU</th><th>PCIe</th><th>Util</th><th>VRAM used / total</th><th></th><th class="n">Temp</th><th class="n">Power</th><th class="n">SM clock</th><th class="n">PCIe RX/TX MB/s</th></tr></thead><tbody id="gpus"></tbody></table>
+  </section>
+  <section class="wide"><h2>Running &amp; queued tasks</h2>
+    <table><thead><tr><th>Task</th><th>Client</th><th>Prio</th><th>Type</th><th>State</th><th class="n">Wait s</th><th class="n">Exec s</th><th>Est tok</th><th></th></tr></thead><tbody id="tasks"></tbody></table>
+  </section>
+  <section><h2>History (60 min)</h2>
+    <div class="lbl"><span>queued (blue) / running (green)</span><span id="h-q"></span></div><canvas class="spark" id="s-q"></canvas>
+    <div class="lbl"><span>req / min</span><span id="h-rpm"></span></div><canvas class="spark" id="s-rpm"></canvas>
+    <div class="lbl"><span>TG tok/s</span><span id="h-tg"></span></div><canvas class="spark" id="s-tg"></canvas>
+  </section>
+  <section><h2>History: GPU</h2>
+    <div class="lbl"><span>util % GPU0 blue / GPU1 green / GPU2 amber</span><span></span></div><canvas class="spark" id="s-util"></canvas>
+    <div class="lbl"><span>max temp °C</span><span id="h-temp"></span></div><canvas class="spark" id="s-temp"></canvas>
+    <div class="lbl"><span>total power W</span><span id="h-pow"></span></div><canvas class="spark" id="s-pow"></canvas>
+  </section>
+  <section><h2>Vision sources / events</h2><div id="vision" class="mut">-</div></section>
+  <section><h2>Scheduling parameters (admin; runtime only)</h2>
+    <div class="kv" id="params"></div>
+    <div style="margin-top:8px"><button id="params-apply">Apply</button> <span class="mut">Not persisted; never touches hardware or start-up config.</span></div>
+  </section>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let KEY = sessionStorage.getItem("gw_key") || "";
+let timer = null, histTimer = null, paramsLoaded = false;
+
+// All dynamic content goes through textContent (no innerHTML) so task/client strings can never inject markup.
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) { if (k === "class") e.className = v; else if (k === "onclick") e.onclick = v; else e.setAttribute(k, v); }
+  for (const k of kids) e.append(k instanceof Node ? k : document.createTextNode(k == null ? "" : String(k)));
+  return e;
+}
+const fmt = (v, d = 1) => (v == null || Number.isNaN(v)) ? "-" : Number(v).toFixed(d);
+let msgUntil = 0;
+function msg(t, hold) { $("msg").textContent = t || ""; msgUntil = t && hold ? Date.now() + 6000 : 0; }
+
+async function api(path, opt = {}) {
+  const r = await fetch(path, Object.assign({ headers: { "Authorization": "Bearer " + KEY, "Content-Type": "application/json" } }, opt));
+  if (!r.ok) { let t = ""; try { t = (await r.json()).error.message; } catch (e) { t = r.statusText; } throw new Error(r.status + " " + t); }
+  return r.json();
+}
+function pill(id, text, cls) { const p = $(id); p.textContent = text; p.className = "pill " + (cls || ""); }
+
+function bar(frac, warn, bad) {
+  const cls = frac >= bad ? "bad" : frac >= warn ? "warn" : "";
+  const b = el("div", { class: "bar " + cls }); const i = el("i"); i.style.width = Math.max(0, Math.min(100, frac * 100)) + "%"; b.append(i); return b;
+}
+
+function spark(canvasId, series, colors) {
+  const c = $(canvasId); const w = c.clientWidth || 300, h = c.clientHeight || 44; c.width = w; c.height = h;
+  const g = c.getContext("2d"); g.clearRect(0, 0, w, h);
+  let max = 0; for (const s of series) for (const v of s) if (v != null && v > max) max = v; max = max || 1;
+  series.forEach((s, si) => {
+    g.beginPath(); g.strokeStyle = colors[si]; g.lineWidth = 1.5; let started = false;
+    s.forEach((v, i) => { if (v == null) return; const x = s.length < 2 ? 0 : i * (w - 2) / (s.length - 1) + 1, y = h - 2 - (v / max) * (h - 6); if (!started) { g.moveTo(x, y); started = true; } else g.lineTo(x, y); });
+    g.stroke();
+  });
+  g.fillStyle = "#8693a1"; g.font = "10px sans-serif"; g.fillText(fmt(max, max < 10 ? 1 : 0), 2, 10);
+}
+
+async function refresh() {
+  try {
+    const [st, gpu, q, m] = await Promise.all([api("/api/status"), api("/api/gpu"), api("/api/queue"), api("/api/metrics?window_s=300")]);
+    if (Date.now() > msgUntil) msg("");
+    const b = st.backends[0] || {};
+    pill("p-backend", "backend " + (b.healthy ? "healthy" : "DOWN") + " · slots " + (b.slots ?? "?") + " · ctx/slot " + (b.ctx_per_slot ?? "?"), b.healthy ? "ok" : "bad");
+    const crit = st.resources.conditions.some(c => c.severity === "critical"), warn = st.resources.conditions.length > 0;
+    pill("p-res", crit ? "resources: CRITICAL" : warn ? "resources: warning" : "resources OK", crit ? "bad" : warn ? "warn" : "ok");
+    pill("p-bg", st.scheduler.background_paused ? "background PAUSED" : "background running", st.scheduler.background_paused ? "warn" : "ok");
+    $("uptime").textContent = "uptime " + fmt(st.uptime_s / 3600, 2) + " h · GPU " + st.gpu_mode;
+    $("m-active").textContent = st.scheduler.running_count; $("m-pending").textContent = st.scheduler.queue_length;
+    const s = m.summary; $("m-rpm").textContent = fmt(s.requests_per_min); $("m-lat").textContent = s.avg_latency_s == null ? "-" : fmt(s.avg_latency_s, 2) + " s";
+    $("m-tg").textContent = fmt(s.avg_tg_tps); $("m-err").textContent = fmt(s.error_rate * 100, 1) + " %"; $("m-tv").textContent = s.text_requests + " / " + s.vision_requests;
+    const o = m.gateway_overhead_ms; $("m-ovh").textContent = o.n ? fmt(o.p50, 1) + " / " + fmt(o.p99, 1) + " ms" : "-";
+    const sc = $("sched"); sc.replaceChildren();
+    const rows = [["mode", st.scheduler.mode], ["effective grace s", st.scheduler.effective_grace_s], ["vision budget used s", st.scheduler.budget_used_s], ["interactive active", st.scheduler.interactive_active], ["max queue", st.scheduler.max_queue]].concat(Object.entries(st.scheduler.counters || {}));
+    for (const [k, v] of rows) { sc.append(el("div", {}, k), el("div", {}, v)); }
+    const cd = $("conds"); cd.replaceChildren();
+    if (!st.resources.conditions.length) cd.textContent = "none (healthy); OOM events recent: " + st.resources.oom_events_recent;
+    for (const c of st.resources.conditions) cd.append(el("div", { class: "pill " + (c.severity === "critical" ? "bad" : "warn"), style: "margin:2px 4px 2px 0;display:inline-block" }, c.condition + ": " + c.detail));
+
+    const tb = $("gpus"); tb.replaceChildren();
+    for (const g of gpu.gpus) {
+      const uf = (g.mem_used_mib || 0) / (g.mem_total_mib || 1);
+      const barTd = el("td"); barTd.append(bar(uf, .85, .95));
+      tb.append(el("tr", {}, el("td", {}, "GPU" + g.index + " " + (g.pci_bus || "").slice(-7)), el("td", {}, "Gen" + g.pcie_gen + " x" + g.pcie_width),
+        el("td", {}, fmt(g.util_gpu_pct, 0) + " %"), el("td", {}, fmt(g.mem_used_mib, 0) + " / " + fmt(g.mem_total_mib, 0) + " MiB (free " + fmt(g.mem_free_mib, 0) + ")"), barTd,
+        el("td", { class: "n" }, fmt(g.temp_c, 0) + " °C"), el("td", { class: "n" }, fmt(g.power_w, 0) + " / " + fmt(g.power_limit_w, 0) + " W"),
+        el("td", { class: "n" }, fmt(g.sm_clock_mhz, 0)), el("td", { class: "n" }, fmt((g.pcie_rx_kbps || 0) / 1024, 1) + " / " + fmt((g.pcie_tx_kbps || 0) / 1024, 1))));
+    }
+    const tk = $("tasks"); tk.replaceChildren();
+    for (const t of q.running.concat(q.queued)) {
+      const btn = el("button", { class: "danger", onclick: () => cancelTask(t.task_id) }, "cancel");
+      tk.append(el("tr", {}, el("td", {}, t.task_id.slice(-10)), el("td", {}, t.client), el("td", {}, t.priority + (t.eff_priority && t.eff_priority !== t.priority ? "→" + t.eff_priority : "")),
+        el("td", {}, t.type + (t.source ? " · " + t.source : "")), el("td", {}, t.state + (t.held ? " (held)" : "")), el("td", { class: "n" }, fmt(t.queue_wait_s, 1)),
+        el("td", { class: "n" }, fmt(t.exec_s, 1)), el("td", {}, t.est_tokens), el("td", {}, btn)));
+    }
+    if (!q.running.length && !q.queued.length) tk.append(el("tr", {}, el("td", { colspan: 9, class: "mut" }, "idle")));
+    const v = $("vision"); v.replaceChildren();
+    const vs = st.vision || {}; v.append(el("div", {}, "frames " + (vs.frames_received || 0) + " · analysed " + (vs.analysed || 0) + " · skipped (no motion) " + (vs.skipped_no_motion || 0) + " · anomaly frames " + (vs.anomaly_frames || 0) + " · events " + (vs.events || 0)));
+    for (const [k, o] of Object.entries(st.scheduler.sources || {})) v.append(el("div", {}, "source " + k + ": last analysis " + (o.since_last_analysis_s == null ? "never" : fmt(o.since_last_analysis_s, 0) + " s ago")));
+    const pp = (st.preproc || {}).sources || {}; for (const [k, o] of Object.entries(pp)) v.append(el("div", { class: "mut" }, "cpu filter " + k + ": " + JSON.stringify(o.reasons)));
+    try { const ev = await api("/api/events"); for (const e of ev.events.slice(-5).reverse()) v.append(el("div", {}, new Date(e.ts * 1000).toLocaleTimeString() + " " + e.client + "/" + e.source + " " + e.type + " → " + e.action)); } catch (e) { /* no events */ }
+    if (!paramsLoaded) loadParams();
+  } catch (e) { msg(e.message); }
+}
+
+async function history() {
+  try {
+    const h = (await api("/api/history?minutes=60")).samples; if (!h.length) return;
+    const col = k => h.map(r => r[k]);
+    spark("s-q", [col("qlen"), col("running")], ["#58a6ff", "#3fb950"]); spark("s-rpm", [col("rpm")], ["#58a6ff"]); spark("s-tg", [col("tg_tps")], ["#3fb950"]);
+    spark("s-util", [col("util0"), col("util1"), col("util2")], ["#58a6ff", "#3fb950", "#d29922"]); spark("s-temp", [col("temp_max")], ["#f85149"]);
+    spark("s-pow", [col("power_sum")], ["#d29922"]);
+    const last = h[h.length - 1]; $("h-q").textContent = last.qlen; $("h-rpm").textContent = fmt(last.rpm); $("h-tg").textContent = fmt(last.tg_tps); $("h-temp").textContent = fmt(last.temp_max, 0); $("h-pow").textContent = fmt(last.power_sum, 0);
+  } catch (e) { /* history not available */ }
+}
+
+async function cancelTask(id) {
+  try { const r = await api("/api/tasks/" + encodeURIComponent(id) + "/cancel", { method: "POST" }); msg("cancel " + id.slice(-8) + ": " + r.state, true); refresh(); } catch (e) { msg(e.message); }
+}
+async function bgAction(a) { try { const r = await api("/api/admin/background/" + a, { method: "POST" }); msg("background paused = " + !!r.background_paused, true); refresh(); } catch (e) { msg(e.message); } }
+
+const PARAM_FIELDS = [["max_queue", "max queue"], ["interactive_grace_s", "interactive grace s"], ["starvation_s", "starvation s"], ["aging_p2_s", "aging P2 s"], ["aging_p3_s", "aging P3 s"]];
+async function loadParams() {
+  try {
+    const c = await api("/api/config"); paramsLoaded = true; const p = $("params"); p.replaceChildren();
+    const s = c.scheduler; const cur = { max_queue: s.max_queue, interactive_grace_s: s.interactive_grace_s, starvation_s: s.starvation_s, aging_p2_s: s.aging_s["2"], aging_p3_s: s.aging_s["3"] };
+    for (const [k, label] of PARAM_FIELDS) { p.append(el("div", {}, label), el("div", {}, el("input", { type: "number", id: "pr-" + k, value: cur[k] }))); }
+    const ms = el("select", { id: "pr-mode" }); for (const m of ["agent", "balanced", "vision"]) ms.append(el("option", m === (s.mode || "agent") ? { value: m, selected: "selected" } : { value: m }, m));
+    p.append(el("div", {}, "scheduler mode"), el("div", {}, ms));
+    for (const [cid, cc] of Object.entries(c.clients)) {
+      if (cc.admin) continue; const cls = c.classes[cc.class] || {};
+      p.append(el("div", {}, cid + " rpm"), el("div", {}, el("input", { type: "number", id: "rpm-" + cid, value: cc.rpm ?? cls.rpm })));
+    }
+  } catch (e) { $("params").textContent = "admin key required"; }
+}
+async function applyParams() {
+  const body = { client_rpm: {} }; const md = $("pr-mode"); if (md) { const cur = md.querySelector("option[selected]"); if (!cur || cur.value !== md.value) body.mode = md.value; }
+  for (const [k] of PARAM_FIELDS) { const v = $("pr-" + k); if (v && v.value !== "" && v.value !== v.defaultValue) body[k] = Number(v.value); }
+  document.querySelectorAll("[id^=rpm-]").forEach(i => { if (i.value !== i.defaultValue) body.client_rpm[i.id.slice(4)] = Number(i.value); });
+  try { const r = await api("/api/admin/params", { method: "PATCH", body: JSON.stringify(body) }); msg("applied: " + Object.keys(r.changed).length + " change(s)", true); } catch (e) { msg(e.message); }
+}
+
+function start() {
+  clearInterval(timer); clearInterval(histTimer); paramsLoaded = false;
+  if (!KEY) { msg("enter an API key"); return; }
+  refresh(); history(); timer = setInterval(refresh, 2000); histTimer = setInterval(history, 15000);
+}
+$("keyform").onsubmit = e => { e.preventDefault(); KEY = $("key").value.trim(); $("key").value = ""; sessionStorage.setItem("gw_key", KEY); start(); };
+$("forget").onclick = () => { KEY = ""; sessionStorage.removeItem("gw_key"); clearInterval(timer); clearInterval(histTimer); msg("key removed"); };
+$("bg-pause").onclick = () => bgAction("pause"); $("bg-resume").onclick = () => bgAction("resume"); $("params-apply").onclick = applyParams;
+start();
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[Unit]
+Description=Rotate Qwen4 stack logs (user-level logrotate)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/logrotate -s %h/.local/state/qwen4-logrotate.status /home/sihot/localLLM_v2/deploy/logrotate/qwen4.conf

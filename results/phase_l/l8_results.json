@@ -1,0 +1,152 @@
+[
+ {
+  "test": "GET /health (no key)",
+  "ok": true,
+  "detail": "200 {\"status\":\"ok\"}"
+ },
+ {
+  "test": "GET /v1/models (key)",
+  "ok": true,
+  "detail": "200 ids=['qwen4-35b-a3b']"
+ },
+ {
+  "test": "GET /v1/models (no key) rejected",
+  "ok": true,
+  "detail": "401"
+ },
+ {
+  "test": "GET /v1/models (wrong key) rejected",
+  "ok": true,
+  "detail": "401"
+ },
+ {
+  "test": "POST chat (no key) rejected",
+  "ok": true,
+  "detail": "401"
+ },
+ {
+  "test": "/props modalities",
+  "ok": true,
+  "detail": "{'vision': True, 'video': True, 'audio': False}"
+ },
+ {
+  "test": "text-only chat",
+  "ok": true,
+  "detail": "0.29s 'Paris'"
+ },
+ {
+  "test": "base64 image",
+  "ok": true,
+  "detail": "1.03s '2' usage={'completion_tokens': 2, 'prompt_tokens': 920, 'total_tokens': 922, 'prompt_tokens_details': {'cached_tokens': 13}}"
+ },
+ {
+  "test": "image_url http://127.0.0.1 (loopback server)",
+  "ok": false,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"host is not a public address: 127.0.0.1\",\"type\":\"invalid_request_error\"}}"
+ },
+ {
+  "test": "image_url https public",
+  "ok": false,
+  "detail": "HTTP 500 {\"error\":{\"code\":500,\"message\":\"Failed to download image\",\"type\":\"server_error\"}} [outbound fetch by server; informational]"
+ },
+ {
+  "test": "multiple images",
+  "ok": true,
+  "detail": "0.86s '2'"
+ },
+ {
+  "test": "streaming SSE",
+  "ok": true,
+  "detail": "TTFT=0.98s chunks=54 usage=True chars=239"
+ },
+ {
+  "test": "JSON schema structured output",
+  "ok": true,
+  "detail": "1.66s {'blue_squares': 2, 'red_circles': 3}"
+ },
+ {
+  "test": "response_format json_object",
+  "ok": false,
+  "detail": "{\n  \"objects\": [\n    {\"bbox_2d\": [47, 166, 283, 535], \"label\": \"brown building\"}"
+ },
+ {
+  "test": "multi-turn visual conversation",
+  "ok": true,
+  "detail": "answers '3' '2' '5'"
+ },
+ {
+  "test": "thinking mode returns reasoning_content",
+  "ok": true,
+  "detail": "3.0s reasoning_chars=669 answer='There are **2** blue squares in the imag'"
+ },
+ {
+  "test": "error handling: malformed JSON body",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"[json.exception.parse_error.101] parse error at line 1, column 3: sy"
+ },
+ {
+  "test": "error handling: missing messages",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"'messages' is required\",\"type\":\"invalid_request_error\"}}"
+ },
+ {
+  "test": "error handling: empty messages",
+  "ok": false,
+  "detail": "HTTP 200 {\"choices\":[{\"finish_reason\":\"length\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"# 100% Off "
+ },
+ {
+  "test": "error handling: invalid base64 image",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"Failed to load image or audio file\",\"type\":\"invalid_request_error\"}}"
+ },
+ {
+  "test": "error handling: non-image bytes as image",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"Failed to load image or audio file\",\"type\":\"invalid_request_error\"}}"
+ },
+ {
+  "test": "error handling: unreachable image URL",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"host is not a public address: 127.0.0.1\",\"type\":\"invalid_request_err"
+ },
+ {
+  "test": "error handling: file:// image URL (local file read must be refused)",
+  "ok": true,
+  "detail": "HTTP 400 {\"error\":{\"code\":400,\"message\":\"file:// URLs are not allowed unless --media-path is specified\",\"type"
+ },
+ {
+  "test": "error handling: invalid role",
+  "ok": false,
+  "detail": "HTTP 500 {\"error\":{\"code\":500,\"message\":\"\\n------------\\nWhile executing CallExpression at line 211, column 2"
+ },
+ {
+  "test": "server alive after error requests",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "oversized image 8000x6000 px (48 MP) (0.2 MB PNG)",
+  "ok": true,
+  "detail": "HTTP 200 2.7s 'blue'"
+ },
+ {
+  "test": "oversized image 16000x12000 px (192 MP) (0.6 MB PNG)",
+  "ok": true,
+  "detail": "HTTP 200 4.5s 'blue'"
+ },
+ {
+  "test": "server alive after oversize requests",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "4 concurrent image requests (-np 1, queued)",
+  "ok": true,
+  "detail": "total 1.0s statuses=[200, 200, 200, 200]"
+ },
+ {
+  "test": "150 consecutive mixed requests",
+  "ok": true,
+  "detail": "failures=0 latency mean=0.26s p95=0.29s max=2.03s first10=0.51s last10=0.24s VRAM before=[10289, 8492, 10291] after=[10289, 8492, 10291]"
+ }
+]

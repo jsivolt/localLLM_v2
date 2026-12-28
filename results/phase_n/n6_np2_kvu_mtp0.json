@@ -1,0 +1,926 @@
+[
+ {
+  "scenario": "solo_coding",
+  "rep": 1,
+  "wall_s": 5.653,
+  "agg_tps": 45.28,
+  "n": 1,
+  "n_ok": 1,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.001,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.7224818909999158,
+    "e2e_s": 5.646,
+    "prompt_n": 3690,
+    "cache_n": 13,
+    "pp_tps": 2253.468142433843,
+    "tg_tps": 65.00082716738886,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3703
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10253,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    30.4,
+    26.8,
+    37.4
+   ],
+   "util_max": [
+    98,
+    84,
+    70
+   ],
+   "power_max_w": [
+    112.6,
+    96.4,
+    103.8
+   ],
+   "samples": 13
+  }
+ },
+ {
+  "scenario": "solo_coding",
+  "rep": 2,
+  "wall_s": 5.514,
+  "agg_tps": 46.43,
+  "n": 1,
+  "n_ok": 1,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.5790288370008057,
+    "e2e_s": 5.508,
+    "prompt_n": 3077,
+    "cache_n": 0,
+    "pp_tps": 2164.6772787678015,
+    "tg_tps": 64.91061807890536,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3077
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10253,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    40.8,
+    35.1,
+    38.2
+   ],
+   "util_max": [
+    98,
+    82,
+    72
+   ],
+   "power_max_w": [
+    100.6,
+    87.4,
+    93.3
+   ],
+   "samples": 13
+  }
+ },
+ {
+  "scenario": "solo_coding",
+  "rep": 3,
+  "wall_s": 5.449,
+  "agg_tps": 46.98,
+  "n": 1,
+  "n_ok": 1,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.5132577539989143,
+    "e2e_s": 5.442,
+    "prompt_n": 3008,
+    "cache_n": 0,
+    "pp_tps": 2197.7620528032794,
+    "tg_tps": 64.90837101624874,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3008
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10253,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    28.0,
+    23.3,
+    37.8
+   ],
+   "util_max": [
+    72,
+    29,
+    73
+   ],
+   "power_max_w": [
+    97.4,
+    85.6,
+    98.0
+   ],
+   "samples": 13
+  }
+ },
+ {
+  "scenario": "text_text",
+  "rep": 1,
+  "wall_s": 8.125,
+  "agg_tps": 63.01,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "codingA",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.2583178429995314,
+    "e2e_s": 8.12,
+    "prompt_n": 3698,
+    "cache_n": 0,
+    "pp_tps": 1459.503705592291,
+    "tg_tps": 52.46227036955657,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3698
+   },
+   {
+    "role": "codingB",
+    "client": "opencode2",
+    "kind": "text",
+    "start_s": 0.052,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 2.999255323999023,
+    "e2e_s": 8.031,
+    "prompt_n": 3344,
+    "cache_n": 0,
+    "pp_tps": 1149.34983026124,
+    "tg_tps": 50.68487187758828,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3344
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10255,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    34.2,
+    28.4,
+    34.6
+   ],
+   "util_max": [
+    100,
+    85,
+    73
+   ],
+   "power_max_w": [
+    124.5,
+    99.2,
+    107.1
+   ],
+   "samples": 18
+  }
+ },
+ {
+  "scenario": "text_text",
+  "rep": 2,
+  "wall_s": 8.374,
+  "agg_tps": 61.14,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "codingA",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.3044189030006237,
+    "e2e_s": 8.329,
+    "prompt_n": 3139,
+    "cache_n": 0,
+    "pp_tps": 1054.8236085586216,
+    "tg_tps": 50.767161490539785,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3139
+   },
+   {
+    "role": "codingB",
+    "client": "opencode2",
+    "kind": "text",
+    "start_s": 0.051,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.4605348910008615,
+    "e2e_s": 8.318,
+    "prompt_n": 4455,
+    "cache_n": 0,
+    "pp_tps": 1712.8561097058387,
+    "tg_tps": 52.51133936039953,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 4455
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10255,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    36.8,
+    33.4,
+    37.6
+   ],
+   "util_max": [
+    98,
+    96,
+    99
+   ],
+   "power_max_w": [
+    125.7,
+    108.6,
+    104.8
+   ],
+   "samples": 19
+  }
+ },
+ {
+  "scenario": "text_text",
+  "rep": 3,
+  "wall_s": 8.879,
+  "agg_tps": 57.66,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "codingA",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.451488991999213,
+    "e2e_s": 8.819,
+    "prompt_n": 4336,
+    "cache_n": 0,
+    "pp_tps": 1402.2356215063362,
+    "tg_tps": 47.51354182523923,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 4336
+   },
+   {
+    "role": "codingB",
+    "client": "opencode2",
+    "kind": "text",
+    "start_s": 0.052,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.95154522699886,
+    "e2e_s": 8.823,
+    "prompt_n": 4418,
+    "cache_n": 0,
+    "pp_tps": 1441.9775393557381,
+    "tg_tps": 52.34898088851618,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 4418
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10255,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    35.5,
+    33.4,
+    27.9
+   ],
+   "util_max": [
+    100,
+    94,
+    74
+   ],
+   "power_max_w": [
+    126.0,
+    99.5,
+    107.7
+   ],
+   "samples": 20
+  }
+ },
+ {
+  "scenario": "text_image",
+  "rep": 1,
+  "wall_s": 7.769,
+  "agg_tps": 34.75,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.705467072000829,
+    "e2e_s": 7.764,
+    "prompt_n": 3719,
+    "cache_n": 0,
+    "pp_tps": 1115.8571126814654,
+    "tg_tps": 62.8466888297774,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3719
+   },
+   {
+    "role": "image",
+    "client": "webui",
+    "kind": "image",
+    "start_s": 0.303,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.440535120998902,
+    "e2e_s": 3.723,
+    "prompt_n": 2088,
+    "cache_n": 0,
+    "pp_tps": 748.2977838128996,
+    "tg_tps": 46.031223332873026,
+    "completion_tokens": 14,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 2088
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10303,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    39.8,
+    34.8,
+    30.0
+   ],
+   "util_max": [
+    100,
+    96,
+    93
+   ],
+   "power_max_w": [
+    140.9,
+    95.4,
+    99.1
+   ],
+   "samples": 18
+  }
+ },
+ {
+  "scenario": "text_image",
+  "rep": 2,
+  "wall_s": 7.508,
+  "agg_tps": 35.96,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.475889738998376,
+    "e2e_s": 7.502,
+    "prompt_n": 3833,
+    "cache_n": 13,
+    "pp_tps": 1186.7211078457963,
+    "tg_tps": 63.35403726708074,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3846
+   },
+   {
+    "role": "image",
+    "client": "webui",
+    "kind": "image",
+    "start_s": 0.305,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.172608376000426,
+    "e2e_s": 3.457,
+    "prompt_n": 2088,
+    "cache_n": 0,
+    "pp_tps": 790.033769403218,
+    "tg_tps": 45.803032865437736,
+    "completion_tokens": 14,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 2088
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10309,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    47.1,
+    28.4,
+    31.2
+   ],
+   "util_max": [
+    100,
+    89,
+    77
+   ],
+   "power_max_w": [
+    146.8,
+    92.5,
+    102.3
+   ],
+   "samples": 17
+  }
+ },
+ {
+  "scenario": "text_image",
+  "rep": 3,
+  "wall_s": 7.424,
+  "agg_tps": 36.37,
+  "n": 2,
+  "n_ok": 2,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.397567079999135,
+    "e2e_s": 7.419,
+    "prompt_n": 3010,
+    "cache_n": 13,
+    "pp_tps": 953.5488649442175,
+    "tg_tps": 63.408907633611896,
+    "completion_tokens": 256,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3023
+   },
+   {
+    "role": "image",
+    "client": "webui",
+    "kind": "image",
+    "start_s": 0.302,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 3.0977874979998887,
+    "e2e_s": 3.391,
+    "prompt_n": 2085,
+    "cache_n": 0,
+    "pp_tps": 810.8004058279633,
+    "tg_tps": 44.298146974436555,
+    "completion_tokens": 14,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 2085
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10309,
+    8564,
+    8965
+   ],
+   "util_avg": [
+    37.8,
+    29.9,
+    31.3
+   ],
+   "util_max": [
+    100,
+    86,
+    100
+   ],
+   "power_max_w": [
+    142.8,
+    87.1,
+    96.9
+   ],
+   "samples": 17
+  }
+ },
+ {
+  "scenario": "coding_camera",
+  "rep": 1,
+  "wall_s": 8.107,
+  "agg_tps": 41.81,
+  "n": 3,
+  "n_ok": 3,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 2.4304662909999024,
+    "e2e_s": 8.101,
+    "prompt_n": 3581,
+    "cache_n": 13,
+    "pp_tps": 1631.9607272137312,
+    "tg_tps": 49.76718838680894,
+    "completion_tokens": 283,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3594
+   },
+   {
+    "role": "camera",
+    "client": "camera_front",
+    "kind": "camera",
+    "start_s": 1.003,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.5422678280010587,
+    "e2e_s": 2.137,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 645.5181944513411,
+    "tg_tps": 45.49582870651989,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   },
+   {
+    "role": "camera2",
+    "client": "camera_garage",
+    "kind": "camera",
+    "start_s": 2.007,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 1.134,
+    "ttft_s": 2.067107822998878,
+    "e2e_s": 2.658,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 1011.6853494150747,
+    "tg_tps": 45.676777587927795,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10309,
+    8564,
+    8967
+   ],
+   "util_avg": [
+    46.2,
+    30.1,
+    35.7
+   ],
+   "util_max": [
+    100,
+    95,
+    92
+   ],
+   "power_max_w": [
+    118.4,
+    96.9,
+    100.4
+   ],
+   "samples": 18
+  }
+ },
+ {
+  "scenario": "coding_camera",
+  "rep": 2,
+  "wall_s": 7.517,
+  "agg_tps": 40.71,
+  "n": 3,
+  "n_ok": 3,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 2.3697074779993272,
+    "e2e_s": 7.51,
+    "prompt_n": 3136,
+    "cache_n": 13,
+    "pp_tps": 1450.4846357784977,
+    "tg_tps": 48.450771972571026,
+    "completion_tokens": 250,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3149
+   },
+   {
+    "role": "camera",
+    "client": "camera_front",
+    "kind": "camera",
+    "start_s": 1.002,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.4830579110002873,
+    "e2e_s": 2.076,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 713.0066943835466,
+    "tg_tps": 45.57423536560664,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   },
+   {
+    "role": "camera2",
+    "client": "camera_garage",
+    "kind": "camera",
+    "start_s": 2.005,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 1.077,
+    "ttft_s": 2.025488192000921,
+    "e2e_s": 2.607,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 1009.9750077690385,
+    "tg_tps": 46.393426566937976,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10309,
+    8564,
+    8967
+   ],
+   "util_avg": [
+    37.3,
+    30.1,
+    32.8
+   ],
+   "util_max": [
+    97,
+    95,
+    88
+   ],
+   "power_max_w": [
+    105.8,
+    86.6,
+    99.0
+   ],
+   "samples": 17
+  }
+ },
+ {
+  "scenario": "coding_camera",
+  "rep": 3,
+  "wall_s": 8.337,
+  "agg_tps": 42.22,
+  "n": 3,
+  "n_ok": 3,
+  "reqs": [
+   {
+    "role": "coding",
+    "client": "opencode",
+    "kind": "text",
+    "start_s": 0.0,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 2.4660609809998277,
+    "e2e_s": 8.331,
+    "prompt_n": 3677,
+    "cache_n": 13,
+    "pp_tps": 1637.7714549396828,
+    "tg_tps": 50.301930946191256,
+    "completion_tokens": 296,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 3690
+   },
+   {
+    "role": "camera",
+    "client": "camera_front",
+    "kind": "camera",
+    "start_s": 1.003,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 0.0,
+    "ttft_s": 1.5784763840001688,
+    "e2e_s": 2.169,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 707.8020025505411,
+    "tg_tps": 45.69169612652876,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   },
+   {
+    "role": "camera2",
+    "client": "camera_garage",
+    "kind": "camera",
+    "start_s": 2.005,
+    "ok": true,
+    "status": 200,
+    "http_ok": true,
+    "error": "",
+    "fail_text": null,
+    "queue_s": 1.168,
+    "ttft_s": 2.11637570899984,
+    "e2e_s": 2.707,
+    "prompt_n": 923,
+    "cache_n": 0,
+    "pp_tps": 1014.0361053982316,
+    "tg_tps": 45.75891154802398,
+    "completion_tokens": 28,
+    "draft_n": null,
+    "draft_acc_n": null,
+    "prompt_tokens": 923
+   }
+  ],
+  "gpu": {
+   "vram_peak_mib": [
+    10309,
+    8564,
+    8967
+   ],
+   "util_avg": [
+    37.3,
+    28.6,
+    33.2
+   ],
+   "util_max": [
+    100,
+    83,
+    77
+   ],
+   "power_max_w": [
+    110.2,
+    98.4,
+    104.3
+   ],
+   "samples": 19
+  }
+ }
+]

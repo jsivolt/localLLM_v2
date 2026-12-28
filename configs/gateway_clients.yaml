@@ -1,0 +1,33 @@
+clients:
+  admin:
+    class: admin
+    description: dashboard / operations
+    key_sha256: 046444cb989c987873b0bdc1028a616dfa03d856550cccd24bdc6bac4faa9ebe
+  batch_video:
+    class: batch
+    description: background video / batch recognition
+    key_sha256: 20f9c6b77e4d5ca6728fa7238fe34b67b82de38846b419b87c7e2af0819b75e4
+  camera_front:
+    class: camera
+    description: Camera MCP - camera 1
+    key_sha256: 7b81b172dec1f86b8108759a2f5bac8f7d800bf734dcb3dcbe5bcef4490aa359
+  camera_garage:
+    class: camera
+    description: Camera MCP - camera 2
+    key_sha256: 14a502728f1c75833b295713cfa67159fa3a7cd81dde29ffe28371cf03976b7f
+  opencode:
+    class: coding_agent
+    description: OpenCode Coding Agent (primary)
+    key_sha256: 8c0aeb5e62dbd1284efda8183b2e3af57d46e5fce3d6998490b2460b9ecccfdb
+  opencode2:
+    class: coding_agent
+    description: second Coding Agent client
+    key_sha256: d018c044df9f3c1cd7250238280adfc4fd1586deab7c31fcef7c59c46c29ea1e
+  printer_p1s:
+    class: printer
+    description: Printer MCP - Bambu P1S
+    key_sha256: a0c1fc755a57f6033f26c178eff61febc346f7aaaaa5fc9f60f5677bb9f5b87d
+  webui:
+    class: interactive_vision
+    description: interactive image / video analysis
+    key_sha256: 7591b99627329fd70f9ed53ec0872df463782d0217a52ba436a3c22d69c91939

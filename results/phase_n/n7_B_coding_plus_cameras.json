@@ -1,0 +1,48 @@
+{
+ "coding_alone": {
+  "n": 8,
+  "ok": 8,
+  "ttft_mean": 8.48,
+  "e2e_mean": 12.07,
+  "tg_mean": 78.05,
+  "pp_mean": 2349.96
+ },
+ "coding_with_cameras": {
+  "n": 8,
+  "ok": 8,
+  "ttft_mean": 8.34,
+  "e2e_mean": 11.83,
+  "tg_mean": 77.19,
+  "pp_mean": 2349.54
+ },
+ "cameras": {
+  "camera_front": {
+   "frames": 18,
+   "skipped": 0,
+   "queued": 18,
+   "done": 0,
+   "expired": 1,
+   "cancelled": 17,
+   "failed": 0,
+   "http_err": 0
+  },
+  "camera_garage": {
+   "frames": 18,
+   "skipped": 0,
+   "queued": 18,
+   "done": 0,
+   "expired": 1,
+   "cancelled": 17,
+   "failed": 0,
+   "http_err": 0
+  }
+ },
+ "max_pending_per_source": 1,
+ "max_queue_len": 2,
+ "coding_delta_pct": {
+  "ttft_mean": -1.7,
+  "e2e_mean": -2.0,
+  "tg_mean": -1.1,
+  "pp_mean": -0.0
+ }
+}

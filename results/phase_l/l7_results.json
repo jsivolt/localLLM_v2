@@ -1,0 +1,262 @@
+{
+ "0": {
+  "n": 0,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 7436.2,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 240.0
+   },
+   "compute": {
+    "CUDA0": 742.38,
+    "CUDA1": 871.41,
+    "CUDA2": 870.38,
+    "CUDA_Host": 323.91
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 21657.780000000002,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "load_s": 6.123315811157227,
+  "idle_vram": [
+   9847,
+   8018,
+   8715
+  ],
+  "modalities": {
+   "vision": true,
+   "video": true,
+   "audio": false
+  },
+  "idle_vram_after": [
+   10009,
+   8072,
+   8771
+  ]
+ },
+ "1": {
+  "n": 1,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 8002.58,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 320.0
+   },
+   "compute": {
+    "CUDA0": 742.41,
+    "CUDA1": 871.41,
+    "CUDA2": 920.35,
+    "CUDA_Host": 403.32
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 22224.160000000003,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "load_s": 7.035153865814209,
+  "idle_vram": [
+   9845,
+   8014,
+   10349
+  ],
+  "modalities": {
+   "vision": true,
+   "video": true,
+   "audio": false
+  },
+  "idle_vram_after": [
+   10015,
+   8076,
+   10459
+  ]
+ },
+ "2": {
+  "n": 2,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 8002.58,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 960.0,
+    "CUDA1": 1280.0,
+    "CUDA2": 1280.0
+   },
+   "compute": {
+    "CUDA0": 324.32,
+    "CUDA1": 356.58,
+    "CUDA2": 362.78,
+    "CUDA_Host": 203.86
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 22224.160000000003,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "load_s": 7.08954644203186,
+  "idle_vram": [
+   10145,
+   8460,
+   10237
+  ],
+  "modalities": {
+   "vision": true,
+   "video": true,
+   "audio": false
+  },
+  "idle_vram_after": [
+   10287,
+   8492,
+   10291
+  ]
+ },
+ "3": {
+  "n": 3,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 8002.58,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 320.0
+   },
+   "compute": {
+    "CUDA0": 742.41,
+    "CUDA1": 871.41,
+    "CUDA2": 920.35,
+    "CUDA_Host": 403.32
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 22224.160000000003,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "load_s": 7.032848358154297,
+  "idle_vram": [
+   9847,
+   8016,
+   10351
+  ],
+  "modalities": {
+   "vision": true,
+   "video": true,
+   "audio": false
+  },
+  "idle_vram_after": [
+   10017,
+   8078,
+   10461
+  ]
+ },
+ "4": {
+  "n": 4,
+  "alloc": {
+   "model": {
+    "CUDA0": 7581.02,
+    "CUDA1": 6640.56,
+    "CUDA2": 8002.58,
+    "CUDA_Host": 333.44,
+    "CPU_Mapped": 10986.57
+   },
+   "kv": {
+    "CUDA0": 240.0,
+    "CUDA1": 320.0,
+    "CUDA2": 320.0
+   },
+   "compute": {
+    "CUDA0": 742.41,
+    "CUDA1": 871.41,
+    "CUDA2": 920.35,
+    "CUDA_Host": 403.32
+   },
+   "mtmd": {
+    "CUDA0": 248.1,
+    "CPU": 24.93
+   },
+   "offloaded": "42/42",
+   "fit_target": {
+    "CUDA0": 1169,
+    "CUDA1": 64,
+    "CUDA2": 64
+   },
+   "gpu_model_mib": 22224.160000000003,
+   "host_model_mib": 333.44,
+   "cpu_mapped_mib": 10986.57
+  },
+  "load_s": 7.085049867630005,
+  "idle_vram": [
+   9847,
+   8016,
+   10351
+  ],
+  "modalities": {
+   "vision": true,
+   "video": true,
+   "audio": false
+  },
+  "idle_vram_after": [
+   10017,
+   8078,
+   10461
+  ]
+ }
+}

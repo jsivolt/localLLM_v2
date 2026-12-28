@@ -1,0 +1,37 @@
+{
+ "label": "np4_kvu_mtp2",
+ "target_chars": 330000,
+ "pool_pressure": {
+  "A_100k": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 58.11,
+   "e2e_s": 58.19,
+   "prompt_tokens": 122001,
+   "cache_n": 0,
+   "pp_tps": 2154.4,
+   "tg_tps": 79.1,
+   "needle_ok": true,
+   "error": "",
+   "text": "NX-2947"
+  },
+  "B_second_client": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 82.78,
+   "e2e_s": 84.03,
+   "prompt_tokens": 62093,
+   "cache_n": 0,
+   "pp_tps": 2288.6,
+   "tg_tps": 76.5,
+   "needle_ok": null,
+   "error": "",
+   "text": "This workspace documents the end-to-end optimization and deployment of a Qwen4-3"
+  }
+ },
+ "vram_mib_end": [
+  10381,
+  8626,
+  10367
+ ]
+}

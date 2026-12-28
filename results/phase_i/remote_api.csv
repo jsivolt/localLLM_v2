@@ -1,0 +1,7 @@
+endpoint,test,status,value,note
+LAN,all,NOT TESTED,,remote client skipped by user
+ZeroTier,all,NOT TESTED,,remote client skipped by user
+local,listen_scope,MEASURED,0.0.0.0:8090,LAN+ZeroTier interfaces only; no public IP on host (ss -ltn)
+local,auth_without_key,MEASURED,401,
+local,auth_with_key,MEASURED,200,
+local,health,MEASURED,200,

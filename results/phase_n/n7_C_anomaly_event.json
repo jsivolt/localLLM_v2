@@ -1,0 +1,70 @@
+{
+ "source": "c28e95",
+ "frames": [
+  {
+   "name": "camera_a",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_b",
+   "anomaly": true,
+   "state": "done",
+   "event_task": "t-1798410884-72-eb4bc0"
+  },
+  {
+   "name": "camera_left",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_right",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_center",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_a",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_b",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  },
+  {
+   "name": "camera_left",
+   "anomaly": true,
+   "state": "done",
+   "event_task": null
+  }
+ ],
+ "events": [
+  {
+   "type": "camera",
+   "action": "notify_only",
+   "note": "advisory only; no hardware action is ever taken by the gateway",
+   "has_result": true
+  }
+ ],
+ "event_tasks": [
+  {
+   "priority": "P1",
+   "type": "event",
+   "state": "done",
+   "queue_wait_s": 0.001
+  }
+ ],
+ "expected": "2 consecutive anomaly frames -> exactly ONE P1 event within the 60 s cooldown; action must be notify_only"
+}

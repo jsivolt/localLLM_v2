@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large artifacts
+models/
+tools/cuda-*/
+tools/redist_dl/
+data/wikitext-2-raw-v1.zip
+data/phase_l/videos/
+logs/
+run/
+
+# Secrets
+configs/api_key
+configs/gateway_client_keys.json
+
+# Nested repo
+llama.cpp/

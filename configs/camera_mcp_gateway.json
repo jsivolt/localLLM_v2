@@ -1,0 +1,12 @@
+{
+  "_comment": "TEMPLATE (Phase N, not applied). Camera MCP -> Inference Gateway. Replace <CAMERA_GATEWAY_KEY> with the 'camera_front' (or 'camera_garage') key. The camera MCP must never send frames to the chat endpoint in a loop; use /api/vision/frames so the gateway applies the motion gate, latest-frame-wins and TTL. The gateway never moves the camera: any PTZ suggestion is advisory output for the MCP/user to act on.",
+  "client_id": "camera_front",
+  "gateway": { "base_url": "http://127.0.0.1:8088", "api_key": "<CAMERA_GATEWAY_KEY>", "timeout_s": 30 },
+  "sources": [
+    { "source_id": "camera_front", "rtsp": "<rtsp url kept in the camera MCP, not here>", "snapshot": { "width": 1280, "height": 720, "format": "jpeg", "quality": 80 }, "interval_s": 5 }
+  ],
+  "submit": { "endpoint": "/api/vision/frames", "kind": "patrol", "ttl_s": 10, "max_pending_frames_per_source": 1, "latest_frame_wins": true },
+  "result": { "poll_endpoint": "/api/tasks/{task_id}", "poll_interval_s": 1, "poll_timeout_s": 30, "events_endpoint": "/api/events", "schema": "camera_report (scene, person_present, objects, anomaly, anomaly_reason, suggested_pan_tilt)" },
+  "backoff": { "on_429": "honour Retry-After", "on_503_background_paused": "retry after 10 s", "on_409_duplicate_or_superseded": "drop, a newer frame is already in the queue" },
+  "privacy": { "store_frames": false, "log_prompts": false }
+}

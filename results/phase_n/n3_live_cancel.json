@@ -1,0 +1,152 @@
+{
+ "disconnect_stream": [
+  {
+   "rep": 1,
+   "chunks_before_close": 133,
+   "backend_busy_at_close": 1,
+   "backend_idle_after_s": 0.06795936699927552,
+   "gateway_idle_after_s": 0.071,
+   "task_state": "cancelled",
+   "cancel_reason": "client_disconnect",
+   "confirmation": {
+    "task_id": "t-1798405722-1-7fc7ed",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 54,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 2.305,
+    "ts": 1798405725.1062
+   }
+  },
+  {
+   "rep": 2,
+   "chunks_before_close": 127,
+   "backend_busy_at_close": 1,
+   "backend_idle_after_s": 0.06887068299874954,
+   "gateway_idle_after_s": 0.073,
+   "task_state": "cancelled",
+   "cancel_reason": "client_disconnect",
+   "confirmation": {
+    "task_id": "t-1798405725-2-70870a",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 57,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 2.158,
+    "ts": 1798405727.3460703
+   }
+  },
+  {
+   "rep": 3,
+   "chunks_before_close": 121,
+   "backend_busy_at_close": 1,
+   "backend_idle_after_s": 0.06994502299858141,
+   "gateway_idle_after_s": 0.075,
+   "task_state": "cancelled",
+   "cancel_reason": "client_disconnect",
+   "confirmation": {
+    "task_id": "t-1798405727-3-1733fc",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 56,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 2.17,
+    "ts": 1798405729.598917
+   }
+  }
+ ],
+ "disconnect_nonstream": [
+  {
+   "rep": 1,
+   "backend_busy_after_client_timeout": 1,
+   "backend_idle_after_s": 0.5160171620009351,
+   "confirmation": {
+    "task_id": "t-1798405729-4-b2566f",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 56,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 3.003,
+    "ts": 1798405732.6827116
+   }
+  },
+  {
+   "rep": 2,
+   "backend_busy_after_client_timeout": 1,
+   "backend_idle_after_s": 0.5380103989991767,
+   "confirmation": {
+    "task_id": "t-1798405732-5-cf25d5",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 536,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 2.503,
+    "ts": 1798405735.9010825
+   }
+  },
+  {
+   "rep": 3,
+   "backend_busy_after_client_timeout": 1,
+   "backend_idle_after_s": 0.5157402779987024,
+   "confirmation": {
+    "task_id": "t-1798405735-6-531ed8",
+    "reason": "client_disconnect",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 530,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 2.506,
+    "ts": 1798405738.9476624
+   }
+  }
+ ],
+ "cancel_api": [
+  {
+   "rep": 1,
+   "cancel_call_s": 0.068,
+   "state": "cancelled",
+   "backend_busy_after_cancel_returned": 0,
+   "confirmation": {
+    "task_id": "t-1798405739-7-0c8f82",
+    "reason": "user",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 58,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 0.407,
+    "ts": 1798405739.6137533
+   },
+   "stream_ended_with_error_event": true
+  },
+  {
+   "rep": 2,
+   "cancel_call_s": 0.069,
+   "state": "cancelled",
+   "backend_busy_after_cancel_returned": 0,
+   "confirmation": {
+    "task_id": "t-1798405739-8-4b2aae",
+    "reason": "user",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 59,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 0.355,
+    "ts": 1798405740.0379977
+   },
+   "stream_ended_with_error_event": true
+  },
+  {
+   "rep": 3,
+   "cancel_call_s": 0.065,
+   "state": "cancelled",
+   "backend_busy_after_cancel_returned": 0,
+   "confirmation": {
+    "task_id": "t-1798405740-9-24544a",
+    "reason": "user",
+    "backend_confirmed_idle": true,
+    "confirm_ms": 57,
+    "busy_slots_after": 0,
+    "exec_s_before_cancel": 0.336,
+    "ts": 1798405740.441804
+   },
+   "stream_ended_with_error_event": true
+  }
+ ]
+}

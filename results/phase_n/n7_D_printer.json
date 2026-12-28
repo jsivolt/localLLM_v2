@@ -1,0 +1,203 @@
+{
+ "spaghetti": {
+  "frames": [
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_spaghetti",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "spaghetti",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_spaghetti",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "spaghetti",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_spaghetti",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "spaghetti",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_spaghetti",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "spaghetti",
+    "print_state": "printing",
+    "state": "done"
+   }
+  ],
+  "events": [
+   {
+    "action": "notify_only",
+    "type": "printer",
+    "note": "advisory only; no hardware action is ever taken by the gateway; model output is not a sole failure criterion"
+   }
+  ],
+  "good_false_positives": 0,
+  "failure_frames_flagged": "4/4"
+ },
+ "detached": {
+  "frames": [
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_detached",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "detached_model",
+    "print_state": "unknown",
+    "state": "done"
+   },
+   {
+    "img": "printer_detached",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "detached_model",
+    "print_state": "unknown",
+    "state": "done"
+   },
+   {
+    "img": "printer_detached",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "detached_model",
+    "print_state": "unknown",
+    "state": "done"
+   },
+   {
+    "img": "printer_detached",
+    "status": "queued",
+    "anomaly": true,
+    "anomaly_type": "detached_model",
+    "print_state": "unknown",
+    "state": "done"
+   }
+  ],
+  "events": [
+   {
+    "action": "notify_only",
+    "type": "printer",
+    "note": "advisory only; no hardware action is ever taken by the gateway; model output is not a sole failure criterion"
+   }
+  ],
+  "good_false_positives": 0,
+  "failure_frames_flagged": "4/4"
+ },
+ "warp": {
+  "frames": [
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_good",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_warp",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_warp",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_warp",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   },
+   {
+    "img": "printer_warp",
+    "status": "queued",
+    "anomaly": false,
+    "anomaly_type": "none",
+    "print_state": "printing",
+    "state": "done"
+   }
+  ],
+  "events": [],
+  "good_false_positives": 0,
+  "failure_frames_flagged": "0/4"
+ }
+}

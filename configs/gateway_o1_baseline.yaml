@@ -1,0 +1,19 @@
+# Inference Gateway configuration (Phase N). Client keys/hashes live in configs/gateway_clients.yaml (generated, mode 600; never committed/synced).
+server:
+  host: 127.0.0.1          # loopback only; LAN/ZeroTier exposure is a separate, explicit decision (see deployment_manual.md)
+  port: 8088
+  max_body_mb: 256
+  dashboard: true
+
+backends:                  # registry: add AI-08 here later (not deployed in this phase)
+  - id: ai06-unified
+    url: http://127.0.0.1:8091
+    key_file: configs/api_key
+    capabilities: [text, vision, video, tools]
+    model: qwen4-35b-a3b
+    kv_pool_tokens: 131072   # = -c with -kvu (unified KV pool); used for aggregate KV admission when np > 1
+
+clients_file: configs/gateway_clients.yaml
+
+history:
+  sqlite_path: results/phase_o/o1_baseline_history.sqlite

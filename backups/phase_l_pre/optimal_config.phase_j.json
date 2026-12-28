@@ -1,0 +1,113 @@
+{
+  "_comment": "Phase J profiles for AI-06 (3 x RTX 3060). NOT the production config: configs/optimal_config.json is untouched and is what scripts/start_inference.sh reads by default. Use these profiles with: CFG=configs/optimal_config.phase_j.json scripts/start_inference.sh <profile>. Production is NOT switched until the user confirms. Status strings state what was validated.",
+  "host": "AI-06 (i9-9820X, 62 GiB DDR4-2133 quad-channel, 3x RTX 3060 12 GB; GPU2 on PCIe x8, no P2P)",
+  "llama_cpp_commit": "22089e2be17c78565b3a63f3d3a2285ff008f83e",
+  "model": "Qwen4-35B-A3B UD-Q4_K_M (2 shards)",
+  "port": 8090,
+  "gpu_notes": {
+    "CUDA0": "17:00.0 x16",
+    "CUDA1": "65:00.0 x16",
+    "CUDA2": "B3:00.0 x8 (invisible under layer split; only 1-GPU expert-offload prefill is ~15% slower there)"
+  },
+  "residency_measured": {
+    "nonple_gib": 21.47,
+    "experts_on_host_3gpu_16K_to_256K": 0,
+    "ple_cpu_mapped_mib": 10986.57,
+    "token_embd_cuda_host_mib": 333.44,
+    "mtp_extra_mib_on_cuda2": 566
+  },
+  "design_findings": {
+    "split_mode": "layer (tensor split 2.5-4x slower, no NCCL; row split unsupported)",
+    "ngl_fit": "-ngl auto -fitt 64 (fitt 64..2048 identical; >=3072 starts pushing layers to host)",
+    "threads": "-t 6 (4..20 identical, CPU 6-12%)",
+    "mtp_off_ub": "-b 2048 -ub 2048 (+3.5% PP at 32K, +10.7% at 128K)",
+    "mtp_on_ub": "-ub 512 (ub 2048 rebalances layers and drops PP to 1631)",
+    "mtp_n": "N=2 for agent (95% of N=3 TG, higher acceptance); N=3 for speed; no statistically significant correctness penalty from MTP N<=3 on code tasks (J6d controlled test)",
+    "kv": "f16 is fastest and most accurate with 3 GPUs and fits at 128K with >=1.7 GiB headroom"
+  },
+  "profiles": {
+    "speed_3gpu": {
+      "purpose": "Fastest decode, short context (16K), MTP-3",
+      "status": "CANDIDATE: J6 measured MTP-N at 128K/q4_0; 16K f16 MTP-3 validated only by the J8 smoke test",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1,CUDA2", "--split-mode", "layer",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "16384", "-t", "6", "-b", "2048", "-ub", "512",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "8192",
+        "--spec-type", "draft-mtp", "--spec-draft-n-max", "3"
+      ]
+    },
+    "agent_3gpu": {
+      "purpose": "OpenCode coding agent: 128K, f16 KV, MTP-2",
+      "status": "VALIDATED J7 (128K needle 9/9, tool 3/3, PP 2169, TG long 87.1 / short 106.3, session+cache+overflow OK); J8 stability: see phase_j8 report",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1,CUDA2", "--split-mode", "layer",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "131072", "-t", "6", "-b", "2048", "-ub", "512",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "8192",
+        "--spec-type", "draft-mtp", "--spec-draft-n-max", "2"
+      ]
+    },
+    "long_context_3gpu": {
+      "purpose": "Best 128K: f16 KV, MTP OFF, ub 2048 (fastest cold prefill)",
+      "status": "VALIDATED J7 (128K needle 9/9 PP 3824, TTFT 31 s, session+cache+overflow OK, headroom 1.9 GiB min)",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1,CUDA2", "--split-mode", "layer",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "131072", "-t", "6", "-b", "2048", "-ub", "2048",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "8192"
+      ]
+    },
+    "extended_context_3gpu": {
+      "purpose": "EXPERIMENTAL 192K (q8_0 KV), MTP OFF. 256K q4_0 also loads fully (change -c 262144 and q4_0).",
+      "status": "EXPERIMENTAL: 192K q8_0 needle 3/3 (1 rep per depth), 192K q4_0 2/3, 256K q4_0 3/3, 256K q8_0 3/3; PPL and MTP at >128K NOT TESTED",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1,CUDA2", "--split-mode", "layer",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "196608", "-t", "6", "-b", "2048", "-ub", "1024",
+        "--load-mode", "none", "-fa", "on",
+        "-ctk", "q8_0", "-ctv", "q8_0",
+        "-np", "1", "--cache-ram", "8192"
+      ]
+    },
+    "agent_2gpu": {
+      "purpose": "Phase I production agent profile (2-GPU fallback, unchanged)",
+      "status": "VERIFIED in Phase I; re-measured in J2 (MTP off)",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0,CUDA1", "--split-mode", "layer",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "131072", "-t", "6", "-b", "2048", "-ub", "512",
+        "--load-mode", "none", "-fa", "on",
+        "-ctk", "q4_0", "-ctv", "q4_0",
+        "-np", "1", "--cache-ram", "8192",
+        "--spec-type", "draft-mtp", "--spec-draft-n-max", "3"
+      ]
+    },
+    "single_gpu": {
+      "purpose": "Phase I single-GPU fallback (unchanged)",
+      "status": "VERIFIED in Phase I; J2 re-measured on all 3 cards (32K PP 1185/1188/1036, TG 37-40)",
+      "server_args": [
+        "-m", "/home/sihot/localLLM_v2/models/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "--alias", "qwen4-35b-a3b",
+        "--device", "CUDA0", "--split-mode", "none",
+        "-ngl", "auto", "-fitt", "64",
+        "-c", "32768", "-t", "16", "-b", "4096", "-ub", "4096",
+        "--load-mode", "none", "-fa", "on",
+        "-np", "1", "--cache-ram", "4096"
+      ]
+    }
+  }
+}

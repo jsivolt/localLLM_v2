@@ -1,0 +1,154 @@
+{
+ "label": "B",
+ "workload": {
+  "coding": 0,
+  "cameras": 0,
+  "printer": 0,
+  "video_every": 60,
+  "vision_loop": 1,
+  "duration": 300
+ },
+ "wall_s": 305.2,
+ "config_note": "np=1 MTP-2 ctx131072",
+ "coding": {},
+ "coding_all": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "ttft_p95": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "tg_mean": null,
+  "pp_mean": null,
+  "queue_mean": null,
+  "queue_p95": null,
+  "cache_hit_turns": 0,
+  "turn1_ttft_mean": null,
+  "later_ttft_mean": null,
+  "draft_acc": null
+ },
+ "coding_failures": [],
+ "frames": {},
+ "interactive_vision": {
+  "n": 85,
+  "ok": 85,
+  "by_kind": {
+   "ocr": [
+    21,
+    21
+   ],
+   "image": [
+    43,
+    43
+   ],
+   "multi_image": [
+    21,
+    21
+   ]
+  },
+  "ttft_mean": 0.978,
+  "e2e_mean": 1.56,
+  "queue_mean": 0.0,
+  "errors": []
+ },
+ "video": {
+  "n": 1,
+  "ok": 1,
+  "e2e_mean": 305.188,
+  "queue_mean": 301.032,
+  "errors": []
+ },
+ "resources": {
+  "samples": 60,
+  "vram_peak_mib": [
+   10293,
+   8548,
+   10291
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   16.6,
+   6.1,
+   12.3
+  ],
+  "temp_max_c": [
+   61,
+   59,
+   65
+  ],
+  "power_max_w": [
+   139.8,
+   77.9,
+   97.9
+  ],
+  "power_avg_total_w": 157.5,
+  "queue_len_max": 1,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 91,
+  "gw_rss_last_mean": 91,
+  "be_rss_first_mean": 13755,
+  "be_rss_last_mean": 14772,
+  "mem_avail_first_mean": 51234,
+  "mem_avail_last_mean": 50298,
+  "vram_first_mean_mib": [
+   10288,
+   8548,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10293,
+   8548,
+   10291
+  ],
+  "cpu_load1_avg": 0.43
+ },
+ "leaks": [],
+ "vram_before_mib": [
+  10245,
+  8548,
+  10291
+ ],
+ "vram_after_mib": [
+  10293,
+  8548,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 425,
+   "requests": 100,
+   "requests_per_min": 14.12,
+   "text_requests": 14,
+   "vision_requests": 86,
+   "avg_latency_s": 4.976,
+   "p50_latency_s": 1.8379065834997164,
+   "p95_latency_s": 4.212648747849926,
+   "avg_tg_tps": 76.6,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 145,
+   "p50": 1.62,
+   "p95": 2.7140000000000004,
+   "p99": 11.412000000000033,
+   "max": 20.11
+  },
+  "counters_delta": {
+   "submitted": 86,
+   "completed": 86,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "label": "O1_S6_g20",
+ "args": {
+  "label": "O1_S6",
+  "duration": 300.0,
+  "coding": 1,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 1,
+  "grace": 20.0,
+  "mode": null,
+  "think_gap": 3.0,
+  "tag": "g20",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O1"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  }
+ },
+ "wall_s": 304.3,
+ "window_s": 300.0,
+ "coding": {
+  "agent1": {
+   "n": 38,
+   "ok": 32,
+   "ttft_mean": 3.096,
+   "ttft_p95": 6.387,
+   "e2e_mean": 4.94,
+   "e2e_p50": 4.427,
+   "e2e_p95": 8.42,
+   "e2e_p99": 8.836,
+   "tg_mean": 77.999,
+   "pp_mean": 1928.034,
+   "queue_mean": 0.284,
+   "queue_p95": 2.186,
+   "cache_hit_turns": 26,
+   "turn1_ttft_mean": 6.126,
+   "later_ttft_mean": 2.397,
+   "draft_acc": 0.674
+  }
+ },
+ "coding_all": {
+  "n": 38,
+  "ok": 32,
+  "ttft_mean": 3.096,
+  "ttft_p95": 6.387,
+  "e2e_mean": 4.94,
+  "e2e_p50": 4.427,
+  "e2e_p95": 8.42,
+  "e2e_p99": 8.836,
+  "tg_mean": 77.999,
+  "pp_mean": 1928.034,
+  "queue_mean": 0.284,
+  "queue_p95": 2.186,
+  "cache_hit_turns": 26,
+  "turn1_ttft_mean": 6.126,
+  "later_ttft_mean": 2.397,
+  "draft_acc": 0.674
+ },
+ "coding_failures": [
+  {
+   "name": "agent1",
+   "turn": 1,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  },
+  {
+   "name": "agent1",
+   "turn": 2,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  },
+  {
+   "name": "agent1",
+   "turn": 3,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  },
+  {
+   "name": "agent1",
+   "turn": 4,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  },
+  {
+   "name": "agent1",
+   "turn": 5,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  },
+  {
+   "name": "agent1",
+   "turn": 6,
+   "status": 200,
+   "error": "",
+   "ok_status": true
+  }
+ ],
+ "frames": {},
+ "interactive_vision": {
+  "n": 43,
+  "ok": 43,
+  "ttft_mean": 4.413,
+  "e2e_mean": 5.032,
+  "e2e_p95": 8.407,
+  "queue_mean": 3.097,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 59,
+  "vram_peak_mib": [
+   10289,
+   8610,
+   10293
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   29.5,
+   19.2,
+   25.4
+  ],
+  "temp_max_c": [
+   63,
+   65,
+   64
+  ],
+  "power_max_w": [
+   139.5,
+   108.9,
+   113.6
+  ],
+  "power_avg_total_w": 220.4,
+  "queue_len_max": 1,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 2,
+  "gw_rss_last_mean": 2,
+  "be_rss_first_mean": 14985,
+  "be_rss_last_mean": 15292,
+  "mem_avail_first_mean": 50991,
+  "mem_avail_last_mean": 50747,
+  "vram_first_mean_mib": [
+   10287,
+   8610,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10289,
+   8602,
+   10291
+  ],
+  "cpu_load1_avg": 2.17,
+  "cpu_pct_avg": 10.3,
+  "cpu_pct_max": 14.2,
+  "backend_cpu_pct_avg": 106.907,
+  "gateway_cpu_pct_avg": 0.0,
+  "mem_avail_min_mib": 49755,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "vram_before_mib": [
+  10205,
+  8610,
+  10291
+ ],
+ "vram_after_mib": [
+  10289,
+  8602,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 424,
+   "requests": 105,
+   "requests_per_min": 14.86,
+   "text_requests": 62,
+   "vision_requests": 43,
+   "avg_latency_s": 5.49,
+   "p50_latency_s": 5.009021185000165,
+   "p95_latency_s": 9.539416408599934,
+   "avg_tg_tps": 75.24,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 192,
+   "p50": 1.66,
+   "p95": 2.5479999999999996,
+   "p99": 2.7681,
+   "max": 2.86
+  },
+  "counters_delta": {
+   "submitted": 81,
+   "completed": 81,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  }
+ }
+}

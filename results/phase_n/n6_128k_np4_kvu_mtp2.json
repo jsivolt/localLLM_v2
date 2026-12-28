@@ -1,0 +1,93 @@
+{
+ "label": "np4_kvu_mtp2",
+ "target_chars": 330000,
+ "cold_prefill": {
+  "ok": true,
+  "status": 200,
+  "ttft_s": 57.35,
+  "e2e_s": 57.43,
+  "prompt_tokens": 122045,
+  "cache_n": 0,
+  "pp_tps": 2139.2,
+  "tg_tps": 79.2,
+  "needle_ok": true,
+  "error": "",
+  "text": "NX-9695"
+ },
+ "warm_followup": {
+  "ok": true,
+  "status": 200,
+  "ttft_s": 0.18,
+  "e2e_s": 0.26,
+  "prompt_tokens": 122045,
+  "cache_n": 122041,
+  "pp_tps": 35.1,
+  "tg_tps": 77.2,
+  "needle_ok": true,
+  "error": "",
+  "text": "NX-9695"
+ },
+ "mid_prefill_camera": {
+  "camera": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 5.0,
+   "e2e_s": 14.88,
+   "prompt_tokens": 923,
+   "cache_n": 0,
+   "pp_tps": 202.2,
+   "tg_tps": 2.7,
+   "needle_ok": null,
+   "error": "",
+   "text": "{\n    \"person\": \"left\",\n    \"light\": \"on\",\n    \"door\": \"closed\"\n}"
+  },
+  "camera_correct": true,
+  "coding": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 60.4,
+   "e2e_s": 60.48,
+   "prompt_tokens": 122048,
+   "cache_n": 0,
+   "pp_tps": 2106.6,
+   "tg_tps": 79.5,
+   "needle_ok": true,
+   "error": "",
+   "text": "NX-6650"
+  },
+  "camera_sent_at_s": 20
+ },
+ "pool_pressure": {
+  "A_100k": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 87.07,
+   "e2e_s": 87.15,
+   "prompt_tokens": 122047,
+   "cache_n": 0,
+   "pp_tps": 1445.0,
+   "tg_tps": 79.9,
+   "needle_ok": true,
+   "error": "",
+   "text": "NX-8142"
+  },
+  "B_second_client": {
+   "ok": true,
+   "status": 200,
+   "ttft_s": 29.96,
+   "e2e_s": 109.52,
+   "prompt_tokens": 62092,
+   "cache_n": 0,
+   "pp_tps": 2078.9,
+   "tg_tps": 1.2,
+   "needle_ok": null,
+   "error": "",
+   "text": "This workspace documents the end-to-end optimization and deployment of a Qwen4-3"
+  }
+ },
+ "vram_mib_end": [
+  10381,
+  8626,
+  10367
+ ]
+}

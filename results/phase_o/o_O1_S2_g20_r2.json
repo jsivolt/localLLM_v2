@@ -1,0 +1,237 @@
+{
+ "label": "O1_S2_g20_r2",
+ "args": {
+  "label": "O1_S2",
+  "duration": 300.0,
+  "coding": 2,
+  "cameras": 0,
+  "camera_interval": 5.0,
+  "printer": 0,
+  "printer_interval": 15.0,
+  "video_every": 0,
+  "vision_loop": 0,
+  "grace": 20.0,
+  "mode": null,
+  "think_gap": 3.0,
+  "scene": "alternate",
+  "tag": "g20_r2",
+  "outdir": "/home/sihot/localLLM_v2/results/phase_o",
+  "notes": "O1"
+ },
+ "scheduler_live": {
+  "max_queue": 64,
+  "aging_s": {
+   "2": 90.0,
+   "3": 180.0
+  },
+  "aging_floor": 1,
+  "interactive_grace_s": 20.0,
+  "starvation_s": 300.0,
+  "fair_window_s": 120.0,
+  "cancel_confirm_s": 10.0,
+  "default_max_exec_s": {
+   "0": 1800,
+   "1": 120,
+   "2": 60,
+   "3": 180
+  },
+  "default_ttl_s": {
+   "0": 600,
+   "1": 60,
+   "2": 10,
+   "3": 900
+  }
+ },
+ "wall_s": 304.5,
+ "window_s": 300.0,
+ "coding": {
+  "agent1": {
+   "n": 29,
+   "ok": 29,
+   "ttft_mean": 5.445,
+   "ttft_p95": 12.39,
+   "e2e_mean": 7.479,
+   "e2e_p50": 6.5,
+   "e2e_p95": 14.718,
+   "e2e_p99": 17.658,
+   "tg_mean": 80.634,
+   "pp_mean": 1941.894,
+   "queue_mean": 2.212,
+   "queue_p95": 5.866,
+   "cache_hit_turns": 24,
+   "turn1_ttft_mean": 11.871,
+   "later_ttft_mean": 4.107,
+   "draft_acc": 0.689
+  },
+  "agent2": {
+   "n": 30,
+   "ok": 30,
+   "ttft_mean": 5.323,
+   "ttft_p95": 8.298,
+   "e2e_mean": 7.245,
+   "e2e_p50": 6.834,
+   "e2e_p95": 10.369,
+   "e2e_p99": 10.495,
+   "tg_mean": 81.684,
+   "pp_mean": 1915.264,
+   "queue_mean": 2.185,
+   "queue_p95": 5.815,
+   "cache_hit_turns": 25,
+   "turn1_ttft_mean": 7.587,
+   "later_ttft_mean": 4.871,
+   "draft_acc": 0.703
+  }
+ },
+ "coding_all": {
+  "n": 59,
+  "ok": 59,
+  "ttft_mean": 5.383,
+  "ttft_p95": 11.53,
+  "e2e_mean": 7.36,
+  "e2e_p50": 6.609,
+  "e2e_p95": 13.435,
+  "e2e_p99": 17.658,
+  "tg_mean": 81.168,
+  "pp_mean": 1928.354,
+  "queue_mean": 2.198,
+  "queue_p95": 5.845,
+  "cache_hit_turns": 49,
+  "turn1_ttft_mean": 9.729,
+  "later_ttft_mean": 4.497,
+  "draft_acc": 0.696
+ },
+ "coding_failures": [],
+ "frames": {},
+ "interactive_vision": {
+  "n": 0,
+  "ok": 0,
+  "ttft_mean": null,
+  "e2e_mean": null,
+  "e2e_p95": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "video": {
+  "n": 0,
+  "ok": 0,
+  "e2e_mean": null,
+  "queue_mean": null,
+  "errors": []
+ },
+ "resources": {
+  "samples": 59,
+  "vram_peak_mib": [
+   10291,
+   8676,
+   10291
+  ],
+  "vram_min_free_note": "total 12288 MiB per RTX 3060",
+  "util_avg": [
+   33.7,
+   26.7,
+   37.3
+  ],
+  "temp_max_c": [
+   63,
+   64,
+   66
+  ],
+  "power_max_w": [
+   115.7,
+   108.4,
+   114.0
+  ],
+  "power_avg_total_w": 247.3,
+  "queue_len_max": 1,
+  "running_max": 1,
+  "pending_per_source_max": 0,
+  "backend_unhealthy_samples": 0,
+  "resource_conditions_seen": {},
+  "gw_rss_first_mean": 2,
+  "gw_rss_last_mean": 2,
+  "be_rss_first_mean": 15967,
+  "be_rss_last_mean": 15819,
+  "mem_avail_first_mean": 50386,
+  "mem_avail_last_mean": 50573,
+  "vram_first_mean_mib": [
+   10289,
+   8676,
+   10291
+  ],
+  "vram_last_mean_mib": [
+   10289,
+   8676,
+   10291
+  ],
+  "cpu_load1_avg": 1.01,
+  "cpu_pct_avg": 6.8,
+  "cpu_pct_max": 9.0,
+  "backend_cpu_pct_avg": 128.183,
+  "gateway_cpu_pct_avg": 0.0,
+  "mem_avail_min_mib": 49524,
+  "swap_used_max_mib": 0
+ },
+ "leaks": [],
+ "status_end": {
+  "preproc": null,
+  "sources": null,
+  "counters": {
+   "submitted": 2709,
+   "completed": 1353,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 16,
+   "rejected": 0,
+   "superseded": 1340,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  },
+  "mode": null
+ },
+ "vram_before_mib": [
+  10289,
+  8676,
+  10291
+ ],
+ "vram_after_mib": [
+  10289,
+  8676,
+  10291
+ ],
+ "gateway_metrics": {
+  "summary": {
+   "window_s": 424,
+   "requests": 59,
+   "requests_per_min": 8.35,
+   "text_requests": 59,
+   "vision_requests": 0,
+   "avg_latency_s": 7.356,
+   "p50_latency_s": 6.604970915999729,
+   "p95_latency_s": 13.313751432595017,
+   "avg_tg_tps": 81.17,
+   "error_rate": 0.0,
+   "cancelled": 0,
+   "expired": 0
+  },
+  "overhead_ms": {
+   "n": 1121,
+   "p50": 1.9,
+   "p95": 2.7800000000000002,
+   "p99": 2.908,
+   "max": 3.59
+  },
+  "counters_delta": {
+   "submitted": 59,
+   "completed": 59,
+   "failed": 0,
+   "cancelled": 0,
+   "expired": 0,
+   "rejected": 0,
+   "superseded": 0,
+   "duplicates": 0,
+   "cancel_confirmed": 0,
+   "cancel_unconfirmed": 0
+  }
+ }
+}

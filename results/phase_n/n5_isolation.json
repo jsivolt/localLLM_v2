@@ -1,0 +1,107 @@
+[
+ {
+  "test": "coding agent recalls its own history",
+  "pass": true,
+  "detail": "ZX-PINEAPPLE-7731"
+ },
+ {
+  "test": "opencode2 cannot see coding session content",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "camera_front cannot see coding session content",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "printer_p1s cannot see coding session content",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "batch_video cannot see coding session content",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "webui cannot see coding session content",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "camera content not visible to printer",
+  "pass": true,
+  "detail": "UNKNOWN"
+ },
+ {
+  "test": "stateless camera requests never reuse prompt cache",
+  "pass": true,
+  "detail": "[0, 0]"
+ },
+ {
+  "test": "coding agent prompt cache reused within its session",
+  "pass": true,
+  "detail": "cache_n=1619"
+ },
+ {
+  "test": "client lists only its own sessions",
+  "pass": true,
+  "detail": "3 sessions"
+ },
+ {
+  "test": "other client's delete cannot remove my session",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "camera sessions are ephemeral and distinct",
+  "pass": true,
+  "detail": "5"
+ },
+ {
+  "test": "camera cannot read coding task by id",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "malformed session id rejected (400)",
+  "pass": true,
+  "detail": "{\"error\":{\"message\":\"X-Session-Id must match [A-Za-z0-9_.:-]{1,96}\",\"type\":\"inva"
+ },
+ {
+  "test": "single 4K image is capped by the encoder (~2.1K tokens) and fits the 8K budget",
+  "pass": true,
+  "detail": "prompt_tokens=2101"
+ },
+ {
+  "test": "camera request with 5 images exceeds 8K budget -> explicit 400 (vision tokens counted)",
+  "pass": true,
+  "detail": "{\"error\":{\"message\":\"request needs ~11011 input + 256 output tokens which exceeds the 8192-token budget of client class 'camera'\",\"type\":\"invalid_request_error\",\"code\":\"context_length_exceeded\",\"estim"
+ },
+ {
+  "test": "camera output cap enforced / clamped",
+  "pass": true,
+  "detail": "status=200 completion=330 "
+ },
+ {
+  "test": "camera 720p snapshot fits 8K budget",
+  "pass": true,
+  "detail": "prompt_tokens=907"
+ },
+ {
+  "test": "coding agent over 128K -> explicit 400 context_length_exceeded",
+  "pass": true,
+  "detail": "{\"error\":{\"message\":\"request needs ~150008 input + 16384 output tokens which exceeds the 131072-token budget of client class 'coding_agent'\",\"type\":\"invalid_req"
+ },
+ {
+  "test": "interactive_vision 32K budget enforced",
+  "pass": true,
+  "detail": "{\"error\":{\"message\":\"request needs ~66674 input + 64 output tokens which exceeds the 32768-token budget of client class "
+ },
+ {
+  "test": "camera cannot self-declare interactive (P0)",
+  "pass": true,
+  "detail": "{\"error\":{\"message\":\"client class 'camera' may not use task kind 'interactive' (allowed: ['event', '"
+ }
+]

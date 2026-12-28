@@ -1,0 +1,45 @@
+# Optimal single-node configuration — AGENT PRIORITY (default). Phase O measured results; no keys or key hashes in this file.
+# Effective runtime file: configs/gateway_o_motion_suspect.yaml (mode agent + preproc + motion_suspect). Applying it to production requires user approval.
+profile: agent_priority_np1
+status: prepared, NOT switched (production port 8090 untouched and not running)
+
+unified_server:                    # scripts/start_unified_server.sh environment (identical to the Phase N/J/L best profile; unchanged in Phase O)
+  PORT: 8091
+  HOST: 127.0.0.1
+  NP: 1                            # one slot; the scheduler is the isolation mechanism
+  CTX: 131072                      # Coding Agent 128K preserved (121,731-token session verified in O5)
+  KV: f16
+  UB: 512
+  BATCH: 2048
+  MTP_N: 2                         # global; per-request MTP on/off is unsupported by this build
+  FITT: 64
+  CACHE_RAM: 8192                  # O5: <= 2048 MiB loses the text cache on every vision/other-client switch (56 s restore); 8192 restores in 1.3 s
+  THREADS: 6
+  LV: 0
+  GPUS: CUDA0,CUDA1,CUDA2          # layer split, -ngl auto, --load-mode none, -fa on, mmproj F16
+
+gateway:
+  host: 127.0.0.1                  # LAN/ZeroTier only by explicit decision
+  port: 8088
+  config_file: configs/gateway_o_motion_suspect.yaml
+
+scheduler:
+  mode: agent
+  interactive_grace_s: 20          # O1: grace 0 or 2 costs the agent +12...+63 % E2E; >= 5 s costs nothing
+  modes:
+    agent: {max_gap_s: 120, budget_frac: 0.05, budget_window_s: 120, defer_p0_queue: 8, p0_wait_cap_s: 8, suspect_promote: true, suspect_cooldown_s: 30}
+  preemption: false
+
+vision:
+  preproc:
+    enabled: true
+    motion_suspect: true           # O4: event detection 1/3 -> 3/3 in Agent mode, no measurable agent cost
+    max_skip_s: 60                 # forced keyframe: low-motion anomalies are never filtered forever
+  camera: {resolution: 1280x720, interval_s: 5, ttl_s: 10, latest_frame_wins: true, max_pending_per_source: 1}
+  printer: {resolution: 1280x720, interval_s: 15, notify_only: true}   # CPU pre-filter is bypassed for the printer class (class motion_gate: false -> frames forced); O3: filtering an always-moving printer scene is useless
+
+measured_expectations:             # real runs, SIMULATED frames, 1 run per cell (see phase_o8 / phase_o10 reports)
+  coding_tg_tps: "79.8-81.9"
+  coding_e2e_vs_solo: "within +-5 % (agent alone 4.47 s); +9...+10 % with interactive vision / two cameras"
+  camera_analysis_rate: "4-8 % of submitted frames under continuous coding (target >= 30 % NOT met)"
+  camera_max_observation_gap_s: "124-136 (limit 120 slightly exceeded)"

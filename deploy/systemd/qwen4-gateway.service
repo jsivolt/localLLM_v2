@@ -1,0 +1,19 @@
+[Unit]
+Description=Phase N Inference Gateway (FastAPI, 127.0.0.1:8088 -> unified llama-server 8091)
+After=network.target qwen4-unified.service
+Wants=qwen4-unified.service
+
+[Service]
+Type=forking
+WorkingDirectory=/home/sihot/localLLM_v2
+Environment=GW_HOST=127.0.0.1 GW_PORT=8088 GATEWAY_CONFIG=/home/sihot/localLLM_v2/configs/gateway.yaml
+ExecStart=/home/sihot/localLLM_v2/scripts/start_gateway.sh
+ExecStop=/home/sihot/localLLM_v2/scripts/stop_gateway.sh
+PIDFile=/home/sihot/localLLM_v2/run/gateway.pid
+TimeoutStartSec=60
+SuccessExitStatus=4
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
