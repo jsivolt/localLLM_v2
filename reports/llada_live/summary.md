@@ -30,4 +30,4 @@ All quantitative acceptance criteria are met on one RTX 3060. The only gap is th
 
 ## Files
 
-`environment_report.md`, `deployment_report.md`, `offline_validation.md`, `realtime_validation.md`, `performance_report.md`, `deployment_manual.md`, `summary.md` in `llada-live-lab/` of the repo (raw data in `results/`). The demo server is stopped; GPUs are idle (15/88/15 MiB).
+`environment_report.md`, `deployment_report.md`, `offline_validation.md`, `realtime_validation.md`, `performance_report.md`, `deployment_manual.md`, `summary.md` in `reports/llada_live/` (raw data in `results/`). The demo server is stopped; GPUs are idle (15/88/15 MiB).
