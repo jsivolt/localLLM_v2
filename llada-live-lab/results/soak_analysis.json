@@ -1,0 +1,101 @@
+{
+ "qa": {
+  "n": 21,
+  "first_audio_ok": 21,
+  "ttfa_ms_p50/p95/max": [
+   518.9,
+   636.6,
+   638.5
+  ],
+  "finished": 21
+ },
+ "barge_voice": {
+  "n": 41,
+  "first_audio_ok": 41,
+  "ttfa_ms_p50/p95/max": [
+   516.9,
+   637.2,
+   643.3
+  ],
+  "interrupt_success": 41,
+  "resumed": 41,
+  "interrupt_ms_p50/p95/max": [
+   64.5,
+   459.5,
+   479.1
+  ],
+  "resume_ms_p50/p95/max": [
+   518.7,
+   639.5,
+   644.7
+  ],
+  "reasons": {
+   "model_listen": 41
+  }
+ },
+ "barge_manual": {
+  "n": 40,
+  "first_audio_ok": 40,
+  "ttfa_ms_p50/p95/max": [
+   519.3,
+   639.7,
+   646.2
+  ],
+  "interrupt_success": 40,
+  "resumed": 40,
+  "interrupt_ms_p50/p95/max": [
+   0.7,
+   0.9,
+   1.0
+  ],
+  "resume_ms_p50/p95/max": [
+   516.8,
+   638.1,
+   644.8
+  ],
+  "reasons": {
+   "manual": 40
+  }
+ },
+ "chunks": {
+  "n": 4534,
+  "p50": 56.3,
+  "p95": 87.8,
+  "p99": 97.5,
+  "max": 113.4,
+  "miss400": 0
+ },
+ "by_state_p50/p95": {
+  "listen": [
+   53.4,
+   63.3,
+   2170
+  ],
+  "response": [
+   81.3,
+   98.2,
+   701
+  ],
+  "silence": [
+   55.7,
+   71.6,
+   1663
+  ]
+ },
+ "errors": [],
+ "gpu0": {
+  "vram_peak": 9821.0,
+  "vram_min": 8825.0,
+  "util_mean": 20.8,
+  "util_p95": 66.0,
+  "util_max": 96.0
+ },
+ "proc": {
+  "cpu_mean": 113.8,
+  "cpu_max": 124.2,
+  "rss_peak_mib": 1368.0,
+  "rss_start": 1360.0,
+  "rss_end": 1288.0,
+  "sys_ram_used_peak_mib": 4410.0
+ }
+}

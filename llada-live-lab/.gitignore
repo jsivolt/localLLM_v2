@@ -1,0 +1,11 @@
+# Heavy / reproducible (see deployment_manual.md)
+.venv-gguf/
+models/
+repo/
+llama.cpp-live/
+audio/voices/
+*.log
+results/**/*.wav
+results/offline_rec/
+__pycache__/
+audio/g2pW/

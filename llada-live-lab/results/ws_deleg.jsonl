@@ -1,0 +1,86 @@
+{"ev": "scenario", "kind": "qa", "q": "zh_q4", "q2": "en_q4", "t": 3128.051963744}
+{"ev": "chunk", "seq": 0, "state": "listen", "lat": 43.58241500038159, "q": 0.36241500038158847, "eos": false, "deleg": [], "t": 3128.111723749}
+{"ev": "cancel", "reason": "model_listen", "epoch": 1, "t": 3128.111835311}
+{"ev": "chunk", "seq": 1, "state": "listen", "lat": 41.8183259996149, "q": 0.31832599961489905, "eos": false, "deleg": [], "t": 3128.513662206}
+{"ev": "chunk", "seq": 2, "state": "listen", "lat": 41.70435400013739, "q": 0.35435400013739127, "eos": false, "deleg": [], "t": 3128.913247098}
+{"ev": "chunk", "seq": 3, "state": "listen", "lat": 41.85447400003046, "q": 0.34447400003045914, "eos": false, "deleg": [], "t": 3129.313417511}
+{"ev": "chunk", "seq": 4, "state": "listen", "lat": 41.80841700001678, "q": 0.31841700001677964, "eos": false, "deleg": [], "t": 3129.714621597}
+{"ev": "chunk", "seq": 5, "state": "listen", "lat": 41.99550000014453, "q": 0.3255000001445296, "eos": false, "deleg": [], "t": 3130.114015274}
+{"ev": "chunk", "seq": 6, "state": "listen", "lat": 41.68996699974319, "q": 0.329966999743192, "eos": false, "deleg": [], "t": 3130.513968535}
+{"ev": "chunk", "seq": 7, "state": "listen", "lat": 46.057684000239966, "q": 0.32768400023996946, "eos": false, "deleg": [], "t": 3130.91826703}
+{"ev": "chunk", "seq": 8, "state": "listen", "lat": 42.491383999916145, "q": 0.3613839999161428, "eos": false, "deleg": [], "t": 3131.3148019}
+{"ev": "chunk", "seq": 9, "state": "listen", "lat": 41.99231600026629, "q": 0.28231600026629167, "eos": false, "deleg": [], "t": 3131.713403224}
+{"ev": "chunk", "seq": 10, "state": "listen", "lat": 42.39327099976712, "q": 0.35327099976711906, "eos": false, "deleg": [], "t": 3132.114367943}
+{"ev": "chunk", "seq": 11, "state": "listen", "lat": 41.63578400002123, "q": 0.3557840000212309, "eos": false, "deleg": [], "t": 3132.513207503}
+{"ev": "chunk", "seq": 12, "state": "listen", "lat": 41.31764499974292, "q": 0.3276449997429154, "eos": false, "deleg": [], "t": 3132.913592008}
+{"ev": "chunk", "seq": 13, "state": "listen", "lat": 41.949579000157975, "q": 0.3495790001579735, "eos": false, "deleg": [], "t": 3133.31411714}
+{"ev": "chunk", "seq": 14, "state": "listen", "lat": 42.10647200002131, "q": 0.35647200002131285, "eos": false, "deleg": [], "t": 3133.713537582}
+{"ev": "chunk", "seq": 15, "state": "listen", "lat": 41.926866999936756, "q": 0.35686699993675575, "eos": false, "deleg": [], "t": 3134.113363645}
+{"ev": "chunk", "seq": 16, "state": "listen", "lat": 42.598283000019144, "q": 0.33828300001914613, "eos": false, "deleg": [], "t": 3134.514403554}
+{"ev": "chunk", "seq": 17, "state": "listen", "lat": 42.52854199995811, "q": 0.3585419999581063, "eos": false, "deleg": [], "t": 3134.914087768}
+{"ev": "chunk", "seq": 18, "state": "listen", "lat": 42.37556199969098, "q": 0.3355619996909809, "eos": false, "deleg": [], "t": 3135.314325357}
+{"ev": "chunk", "seq": 19, "state": "listen", "lat": 41.63245900016889, "q": 0.3524590001688921, "eos": false, "deleg": [], "t": 3135.710455146}
+{"ev": "chunk", "seq": 20, "state": "response", "lat": 65.78419700023136, "q": 0.344197000231361, "eos": false, "deleg": [], "t": 3136.133119863}
+{"ev": "text", "text": "我先查明天去上海的", "t": 3136.133272434}
+{"ev": "first_audio", "ttfa": 0.49177196299979187, "t": 3136.157116318}
+{"ev": "chunk", "seq": 21, "state": "response", "lat": 64.70199400013473, "q": 0.3319940001347277, "eos": false, "deleg": [], "t": 3136.531851804}
+{"ev": "text", "text": "航班，订票和", "t": 3136.53216284}
+{"ev": "chunk", "seq": 22, "state": "response", "lat": 64.88346899979516, "q": 0.23346899979515, "eos": false, "deleg": [], "t": 3136.931451079}
+{"ev": "text", "text": "发邮件都先不", "t": 3136.931697341}
+{"ev": "chunk", "seq": 23, "state": "response", "lat": 71.30567200024569, "q": 0.3756720002456859, "eos": false, "deleg": [], "t": 3137.339065671}
+{"ev": "text", "text": "办。", "t": 3137.339391961}
+{"ev": "chunk", "seq": 24, "state": "response", "lat": 79.4678429996701, "q": 0.33784299967010156, "eos": false, "deleg": [], "t": 3137.746746562}
+{"ev": "chunk", "seq": 25, "state": "response", "lat": 79.27823899992873, "q": 0.3782389999287261, "eos": false, "deleg": [], "t": 3138.146532669}
+{"ev": "chunk", "seq": 26, "state": "response", "lat": 77.20994799969151, "q": 0.33994799969150336, "eos": false, "deleg": [], "t": 3138.544389456}
+{"ev": "chunk", "seq": 27, "state": "response", "lat": 69.85269400021004, "q": 0.34269400021003094, "eos": false, "deleg": [], "t": 3138.937092146}
+{"ev": "chunk", "seq": 28, "state": "response", "lat": 75.81676500010595, "q": 0.3567650001059519, "eos": false, "deleg": [], "t": 3139.343242487}
+{"ev": "chunk", "seq": 29, "state": "response", "lat": 69.070292000146, "q": 0.16029200014600065, "eos": true, "deleg": ["查询2027-01-02飞往上海的可用航班，按价格从低到高排序；仅查询，不修改预订。"], "t": 3139.736415001}
+{"ev": "task", "task": {"task_id": "48555a63ec8045e0a8c333c82f6ece28", "status": "preview", "goal": "查询2027-01-02飞往上海的可用航班，按价格从低到高排序；仅查询，不修改预订。"}, "t": 3139.736548588}
+{"ev": "chunk", "seq": 30, "state": "silence", "lat": 48.640237999807866, "q": 0.3402379998078686, "eos": false, "deleg": [], "t": 3140.115487344}
+{"ev": "speech_finished", "t": 3140.509381444}
+{"ev": "result", "kind": "qa", "q": "zh_q4", "ok_first_audio": true, "ttfa": 0.49177196299979187, "finished": true, "t": 3140.509442582}
+{"ev": "chunk", "seq": 31, "state": "silence", "lat": 46.75287300028766, "q": 0.3728730002876546, "eos": false, "deleg": [], "t": 3140.513251987}
+{"ev": "chunk", "seq": 32, "state": "silence", "lat": 41.95587900017868, "q": 0.3458790001786838, "eos": false, "deleg": [], "t": 3140.909079202}
+{"ev": "chunk", "seq": 33, "state": "silence", "lat": 41.60301599988685, "q": 0.29301599988684757, "eos": false, "deleg": [], "t": 3141.309769079}
+{"ev": "chunk", "seq": 34, "state": "silence", "lat": 42.61732500024693, "q": 0.29732500024692854, "eos": false, "deleg": [], "t": 3141.709569464}
+{"ev": "scenario", "kind": "qa", "q": "en_q4", "q2": "zh_q4", "t": 3142.010371269}
+{"ev": "chunk", "seq": 35, "state": "listen", "lat": 42.22277000011352, "q": 0.24277000011352357, "eos": false, "deleg": [], "t": 3142.112991277}
+{"ev": "cancel", "reason": "model_listen", "epoch": 2, "t": 3142.113132589}
+{"ev": "chunk", "seq": 36, "state": "listen", "lat": 42.16982100007444, "q": 0.2698210000744439, "eos": false, "deleg": [], "t": 3142.513323364}
+{"ev": "chunk", "seq": 37, "state": "listen", "lat": 42.38086300001945, "q": 0.34086300001945347, "eos": false, "deleg": [], "t": 3142.913895292}
+{"ev": "chunk", "seq": 38, "state": "listen", "lat": 42.11536700018667, "q": 0.23536700018667034, "eos": false, "deleg": [], "t": 3143.312750134}
+{"ev": "chunk", "seq": 39, "state": "listen", "lat": 42.131898999977274, "q": 0.3418989999772748, "eos": false, "deleg": [], "t": 3143.714382871}
+{"ev": "chunk", "seq": 40, "state": "listen", "lat": 42.66253200005376, "q": 0.3625320000537613, "eos": false, "deleg": [], "t": 3144.114376588}
+{"ev": "chunk", "seq": 41, "state": "listen", "lat": 41.69477600007027, "q": 0.23477600007026922, "eos": false, "deleg": [], "t": 3144.512155151}
+{"ev": "chunk", "seq": 42, "state": "listen", "lat": 42.361521000084174, "q": 0.3515210000841762, "eos": false, "deleg": [], "t": 3144.913866685}
+{"ev": "chunk", "seq": 43, "state": "listen", "lat": 43.11363999980589, "q": 0.3236399998058914, "eos": false, "deleg": [], "t": 3145.315286286}
+{"ev": "chunk", "seq": 44, "state": "listen", "lat": 42.839029999951165, "q": 0.3890299999511626, "eos": false, "deleg": [], "t": 3145.715281506}
+{"ev": "chunk", "seq": 45, "state": "listen", "lat": 41.21424299964361, "q": 0.20424299964361126, "eos": false, "deleg": [], "t": 3146.112440223}
+{"ev": "chunk", "seq": 46, "state": "listen", "lat": 42.83297900012665, "q": 0.35297900012665195, "eos": false, "deleg": [], "t": 3146.515828889}
+{"ev": "chunk", "seq": 47, "state": "listen", "lat": 42.684327000422925, "q": 0.3543270004229271, "eos": false, "deleg": [], "t": 3146.91411641}
+{"ev": "chunk", "seq": 48, "state": "listen", "lat": 42.46728499986158, "q": 0.3472849998615857, "eos": false, "deleg": [], "t": 3147.313777891}
+{"ev": "chunk", "seq": 49, "state": "listen", "lat": 43.11972899978427, "q": 0.3197289997842745, "eos": false, "deleg": [], "t": 3147.714939671}
+{"ev": "chunk", "seq": 50, "state": "listen", "lat": 42.44364799987292, "q": 0.35364799987291917, "eos": false, "deleg": [], "t": 3148.112728079}
+{"ev": "chunk", "seq": 51, "state": "response", "lat": 66.40561400030317, "q": 0.325614000303176, "eos": false, "deleg": [], "t": 3148.533829281}
+{"ev": "text", "text": "I’ll check the flights", "t": 3148.533940283}
+{"ev": "first_audio", "ttfa": 0.6112793199999942, "t": 3148.677221057}
+{"ev": "chunk", "seq": 52, "state": "response", "lat": 63.96350500012195, "q": 0.3135050001219497, "eos": false, "deleg": [], "t": 3148.931296676}
+{"ev": "text", "text": " and leave the booking and", "t": 3148.931520946}
+{"ev": "chunk", "seq": 53, "state": "response", "lat": 65.69424400018906, "q": 0.34424400018906454, "eos": false, "deleg": [], "t": 3149.332933396}
+{"ev": "text", "text": " email requests out of this", "t": 3149.333285225}
+{"ev": "chunk", "seq": 54, "state": "response", "lat": 71.35924499974907, "q": 0.3792449997490621, "eos": false, "deleg": [], "t": 3149.738888145}
+{"ev": "text", "text": ".", "t": 3149.73916882}
+{"ev": "chunk", "seq": 55, "state": "response", "lat": 65.07615799995664, "q": 0.3461579999566311, "eos": false, "deleg": [], "t": 3150.132328166}
+{"ev": "chunk", "seq": 56, "state": "response", "lat": 65.40799100012576, "q": 0.16799100012576673, "eos": false, "deleg": [], "t": 3150.53231656}
+{"ev": "chunk", "seq": 57, "state": "response", "lat": 68.24492599979756, "q": 0.1649259997975605, "eos": false, "deleg": [], "t": 3150.936232357}
+{"ev": "chunk", "seq": 58, "state": "response", "lat": 72.20605400014698, "q": 0.34605400014697807, "eos": false, "deleg": [], "t": 3151.339134988}
+{"ev": "chunk", "seq": 59, "state": "response", "lat": 90.05967600029427, "q": 0.3396760002942756, "eos": false, "deleg": [], "t": 3151.757223393}
+{"ev": "chunk", "seq": 60, "state": "response", "lat": 93.08557000001078, "q": 0.4455700000107754, "eos": true, "deleg": ["Find available flights to Shanghai on 2027-01-02, sorted by lowest total fare; only query, do not book or change."], "t": 3152.160614735}
+{"ev": "task", "task": {"task_id": "8652b5d8901c4df59a6865ce24a672ac", "status": "preview", "goal": "Find available flights to Shanghai on 2027-01-02, sorted by lowest total fare; only query, do not book or change."}, "t": 3152.160714945}
+{"ev": "chunk", "seq": 61, "state": "silence", "lat": 53.46165000023582, "q": 0.3816500002358225, "eos": false, "deleg": [], "t": 3152.522126678}
+{"ev": "speech_finished", "t": 3152.542447997}
+{"ev": "result", "kind": "qa", "q": "en_q4", "ok_first_audio": true, "ttfa": 0.6112793199999942, "finished": true, "t": 3152.542509782}
+{"ev": "chunk", "seq": 62, "state": "silence", "lat": 42.1800510001686, "q": 0.35005100016860524, "eos": false, "deleg": [], "t": 3152.909658844}
+{"ev": "chunk", "seq": 63, "state": "silence", "lat": 42.307587000154456, "q": 0.49758700015445356, "eos": false, "deleg": [], "t": 3153.310973384}
+{"ev": "chunk", "seq": 64, "state": "silence", "lat": 41.547523999759285, "q": 0.2875239997592871, "eos": false, "deleg": [], "t": 3153.708879757}
+{"ev": "summary", "scenarios": 2, "chunks": 65, "p50": 42.598283000019144, "p95": 78.86458079988128, "p99": 91.14899784019221, "max": 93.08557000001078, "miss400": 0.0, "elapsed": 26.49452261999977, "t": 3154.044956894}

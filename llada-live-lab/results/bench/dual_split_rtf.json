@@ -1,0 +1,20 @@
+{
+ "chinese": {
+  "audio_s": 7.6,
+  "wall_s": 1.787,
+  "rtf": 0.235,
+  "first_packet_ms": 137.4,
+  "packet_ms_p50": 17.5,
+  "packet_ms_p95": 17.5,
+  "packet_ms_max": 137.4
+ },
+ "english": {
+  "audio_s": 5.76,
+  "wall_s": 1.386,
+  "rtf": 0.241,
+  "first_packet_ms": 137.6,
+  "packet_ms_p50": 17.5,
+  "packet_ms_p95": 17.5,
+  "packet_ms_max": 137.6
+ }
+}

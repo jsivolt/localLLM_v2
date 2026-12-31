@@ -1,0 +1,171 @@
+{"ev": "scenario", "kind": "qa", "q": "zh_q1", "q2": "en_q2", "t": 3058.135858666}
+{"ev": "chunk", "seq": 0, "state": "listen", "lat": 42.81477200026435, "q": 0.3547720002643473, "eos": false, "deleg": [], "t": 3058.194083448}
+{"ev": "cancel", "reason": "model_listen", "epoch": 1, "t": 3058.194145395}
+{"ev": "chunk", "seq": 1, "state": "listen", "lat": 42.250403999921836, "q": 0.32040399992183666, "eos": false, "deleg": [], "t": 3058.596964977}
+{"ev": "chunk", "seq": 2, "state": "listen", "lat": 41.89880799997452, "q": 0.31880799997452414, "eos": false, "deleg": [], "t": 3058.996747609}
+{"ev": "chunk", "seq": 3, "state": "listen", "lat": 42.390215999838404, "q": 0.33021599983840133, "eos": false, "deleg": [], "t": 3059.397370586}
+{"ev": "chunk", "seq": 4, "state": "listen", "lat": 42.56069599976443, "q": 0.33069599976442987, "eos": false, "deleg": [], "t": 3059.797190974}
+{"ev": "chunk", "seq": 5, "state": "listen", "lat": 41.90783000026218, "q": 0.2478300002621836, "eos": false, "deleg": [], "t": 3060.196124304}
+{"ev": "chunk", "seq": 6, "state": "listen", "lat": 42.56085400006414, "q": 0.3608540000641369, "eos": false, "deleg": [], "t": 3060.597804006}
+{"ev": "chunk", "seq": 7, "state": "listen", "lat": 42.79775099993567, "q": 0.3477509999356698, "eos": false, "deleg": [], "t": 3060.998068367}
+{"ev": "chunk", "seq": 8, "state": "listen", "lat": 41.55686100000021, "q": 0.35686100000020815, "eos": false, "deleg": [], "t": 3061.396895811}
+{"ev": "chunk", "seq": 9, "state": "listen", "lat": 42.49509900014105, "q": 0.3850990001410537, "eos": false, "deleg": [], "t": 3061.797887825}
+{"ev": "chunk", "seq": 10, "state": "listen", "lat": 42.61890600025188, "q": 0.3389060002518818, "eos": false, "deleg": [], "t": 3062.197791456}
+{"ev": "chunk", "seq": 11, "state": "listen", "lat": 42.13903800001805, "q": 0.32903800001804484, "eos": false, "deleg": [], "t": 3062.597137774}
+{"ev": "chunk", "seq": 12, "state": "listen", "lat": 42.32002699976554, "q": 0.3400269997655414, "eos": false, "deleg": [], "t": 3062.997082379}
+{"ev": "chunk", "seq": 13, "state": "listen", "lat": 41.81841499978531, "q": 0.3284149997853092, "eos": false, "deleg": [], "t": 3063.396012732}
+{"ev": "chunk", "seq": 14, "state": "response", "lat": 65.56035499978316, "q": 0.31035499978315784, "eos": false, "deleg": [], "t": 3063.816435593}
+{"ev": "text", "text": "我是LLaDA-L", "t": 3063.816546969}
+{"ev": "first_audio", "ttfa": 0.4915973259999191, "t": 3063.84080075}
+{"ev": "chunk", "seq": 15, "state": "response", "lat": 65.35298500021483, "q": 0.3829850002148305, "eos": false, "deleg": [], "t": 3064.215690386}
+{"ev": "text", "text": "ive，可以帮您处理出行", "t": 3064.215814686}
+{"ev": "chunk", "seq": 16, "state": "response", "lat": 65.90534799962988, "q": 0.3553479996298847, "eos": false, "deleg": [], "t": 3064.616666007}
+{"ev": "text", "text": "预订相关的问题。今天可以", "t": 3064.616817173}
+{"ev": "chunk", "seq": 17, "state": "response", "lat": 65.56844800029532, "q": 0.3484480002953205, "eos": false, "deleg": [], "t": 3065.016362491}
+{"ev": "text", "text": "帮您查询航班和酒店", "t": 3065.016434144}
+{"ev": "chunk", "seq": 18, "state": "response", "lat": 65.13896499977942, "q": 0.2789649997794186, "eos": true, "deleg": [], "t": 3065.415241735}
+{"ev": "text", "text": "信息。", "t": 3065.415375363}
+{"ev": "chunk", "seq": 19, "state": "silence", "lat": 49.88780300004233, "q": 0.1778030000423314, "eos": false, "deleg": [], "t": 3065.799481616}
+{"ev": "chunk", "seq": 20, "state": "silence", "lat": 45.840834999860526, "q": 0.1608349998605263, "eos": false, "deleg": [], "t": 3066.195599078}
+{"ev": "chunk", "seq": 21, "state": "silence", "lat": 45.693870999990466, "q": 0.3638709999904677, "eos": false, "deleg": [], "t": 3066.596159518}
+{"ev": "chunk", "seq": 22, "state": "silence", "lat": 42.36254099995844, "q": 0.27254099995843717, "eos": false, "deleg": [], "t": 3066.992704328}
+{"ev": "chunk", "seq": 23, "state": "silence", "lat": 43.099115999799544, "q": 0.3591159997995419, "eos": false, "deleg": [], "t": 3067.39353749}
+{"ev": "chunk", "seq": 24, "state": "silence", "lat": 42.81236400021356, "q": 0.3723640002135653, "eos": false, "deleg": [], "t": 3067.793423554}
+{"ev": "chunk", "seq": 25, "state": "silence", "lat": 52.3546470000199, "q": 0.3446470000199042, "eos": false, "deleg": [], "t": 3068.203420637}
+{"ev": "chunk", "seq": 26, "state": "silence", "lat": 50.578379000115525, "q": 0.34837900011552847, "eos": false, "deleg": [], "t": 3068.600633164}
+{"ev": "chunk", "seq": 27, "state": "silence", "lat": 47.27441199997877, "q": 0.3544119999787654, "eos": false, "deleg": [], "t": 3068.997300782}
+{"ev": "chunk", "seq": 28, "state": "silence", "lat": 46.91526799997038, "q": 0.19526799997038324, "eos": false, "deleg": [], "t": 3069.396774072}
+{"ev": "chunk", "seq": 29, "state": "silence", "lat": 43.22017200025322, "q": 0.3501720002532238, "eos": false, "deleg": [], "t": 3069.793109771}
+{"ev": "chunk", "seq": 30, "state": "silence", "lat": 42.80490399977789, "q": 0.3549039997778891, "eos": false, "deleg": [], "t": 3070.193016323}
+{"ev": "chunk", "seq": 31, "state": "silence", "lat": 43.393728999875314, "q": 0.3737289998753113, "eos": false, "deleg": [], "t": 3070.59374438}
+{"ev": "chunk", "seq": 32, "state": "silence", "lat": 42.79509900024205, "q": 0.345099000242044, "eos": false, "deleg": [], "t": 3070.992901104}
+{"ev": "speech_finished", "t": 3071.374113147}
+{"ev": "result", "kind": "qa", "q": "zh_q1", "ok_first_audio": true, "ttfa": 0.4915973259999191, "finished": true, "t": 3071.374192736}
+{"ev": "chunk", "seq": 33, "state": "silence", "lat": 45.72082799983386, "q": 0.38082799983385485, "eos": false, "deleg": [], "t": 3071.396170717}
+{"ev": "chunk", "seq": 34, "state": "silence", "lat": 42.58629800004244, "q": 0.35629800004244316, "eos": false, "deleg": [], "t": 3071.792628214}
+{"ev": "chunk", "seq": 35, "state": "silence", "lat": 42.77960699976072, "q": 0.29960699976072647, "eos": false, "deleg": [], "t": 3072.193406014}
+{"ev": "chunk", "seq": 36, "state": "silence", "lat": 42.30327700005728, "q": 0.3032770000572782, "eos": false, "deleg": [], "t": 3072.59280979}
+{"ev": "scenario", "kind": "barge_manual", "q": "en_q1", "q2": "zh_q2", "t": 3072.875324769}
+{"ev": "chunk", "seq": 37, "state": "listen", "lat": 42.880088000080285, "q": 0.2300880000802863, "eos": false, "deleg": [], "t": 3072.995442065}
+{"ev": "cancel", "reason": "model_listen", "epoch": 2, "t": 3072.995553923}
+{"ev": "chunk", "seq": 38, "state": "listen", "lat": 45.546187000306524, "q": 0.1761870003065269, "eos": false, "deleg": [], "t": 3073.400076918}
+{"ev": "chunk", "seq": 39, "state": "listen", "lat": 44.33279100024578, "q": 0.6427910002457793, "eos": false, "deleg": [], "t": 3073.799895871}
+{"ev": "chunk", "seq": 40, "state": "listen", "lat": 45.71084699988555, "q": 0.3708469998855435, "eos": false, "deleg": [], "t": 3074.201220793}
+{"ev": "chunk", "seq": 41, "state": "listen", "lat": 43.62847900011882, "q": 0.19847900011882302, "eos": false, "deleg": [], "t": 3074.597972147}
+{"ev": "chunk", "seq": 42, "state": "listen", "lat": 43.439962000200325, "q": 0.3499620002003212, "eos": false, "deleg": [], "t": 3074.998651878}
+{"ev": "chunk", "seq": 43, "state": "listen", "lat": 46.14465999988242, "q": 0.344659999882424, "eos": false, "deleg": [], "t": 3075.40124379}
+{"ev": "chunk", "seq": 44, "state": "listen", "lat": 44.172888999966816, "q": 0.3428889999668172, "eos": false, "deleg": [], "t": 3075.797404018}
+{"ev": "chunk", "seq": 45, "state": "response", "lat": 73.18570899965226, "q": 0.36570899965227, "eos": false, "deleg": [], "t": 3076.223590382}
+{"ev": "text", "text": "月球是地球唯一的天然", "t": 3076.223728199}
+{"ev": "first_audio", "ttfa": 0.49882559600018794, "t": 3076.247147019}
+{"ev": "chunk", "seq": 46, "state": "response", "lat": 66.12383999981306, "q": 0.3838399998130626, "eos": false, "deleg": [], "t": 3076.616856724}
+{"ev": "text", "text": "卫星，也是太阳系中最大的", "t": 3076.617134995}
+{"ev": "chunk", "seq": 47, "state": "response", "lat": 59.96917400014616, "q": 0.3391740001461585, "eos": true, "deleg": [], "t": 3077.009860772}
+{"ev": "text", "text": "卫星之一。", "t": 3077.009923728}
+{"ev": "chunk", "seq": 48, "state": "silence", "lat": 46.982084000092435, "q": 0.3320840000924363, "eos": false, "deleg": [], "t": 3077.396705117}
+{"ev": "cancel", "reason": "manual", "epoch": 3, "t": 3077.4493255}
+{"ev": "chunk", "seq": 49, "state": "silence", "lat": 43.0675109999477, "q": 0.537510999947699, "eos": false, "deleg": [], "t": 3077.793739609}
+{"ev": "chunk", "seq": 50, "state": "silence", "lat": 42.56233100005716, "q": 0.3023310000571655, "eos": false, "deleg": [], "t": 3078.19353157}
+{"ev": "chunk", "seq": 51, "state": "listen", "lat": 42.52509999977672, "q": 0.34509999977672123, "eos": false, "deleg": [], "t": 3078.597343709}
+{"ev": "cancel", "reason": "model_listen", "epoch": 4, "t": 3078.597401071}
+{"ev": "chunk", "seq": 52, "state": "listen", "lat": 43.26291499989398, "q": 0.3529149998939829, "eos": false, "deleg": [], "t": 3078.997818123}
+{"ev": "chunk", "seq": 53, "state": "listen", "lat": 42.53288800012902, "q": 0.37288800012902357, "eos": false, "deleg": [], "t": 3079.396998058}
+{"ev": "chunk", "seq": 54, "state": "listen", "lat": 42.550355999924214, "q": 0.3403559999242134, "eos": false, "deleg": [], "t": 3079.797736287}
+{"ev": "chunk", "seq": 55, "state": "listen", "lat": 41.4483280000485, "q": 0.3183280000484956, "eos": false, "deleg": [], "t": 3080.196281161}
+{"ev": "chunk", "seq": 56, "state": "listen", "lat": 46.02709900026224, "q": 0.33709900026224204, "eos": false, "deleg": [], "t": 3080.600007581}
+{"ev": "chunk", "seq": 57, "state": "listen", "lat": 42.842861999999734, "q": 0.3528619999997318, "eos": false, "deleg": [], "t": 3080.998254885}
+{"ev": "chunk", "seq": 58, "state": "listen", "lat": 42.8022979995978, "q": 0.35229799959779484, "eos": false, "deleg": [], "t": 3081.39730045}
+{"ev": "chunk", "seq": 59, "state": "listen", "lat": 42.136254000153855, "q": 0.22625400015385821, "eos": false, "deleg": [], "t": 3081.79558092}
+{"ev": "chunk", "seq": 60, "state": "listen", "lat": 42.291366999944294, "q": 0.33136699994429364, "eos": false, "deleg": [], "t": 3082.197180714}
+{"ev": "chunk", "seq": 61, "state": "listen", "lat": 43.1498630002873, "q": 0.369863000287296, "eos": false, "deleg": [], "t": 3082.596280692}
+{"ev": "chunk", "seq": 62, "state": "response", "lat": 66.03699500025046, "q": 0.3269950002504629, "eos": false, "deleg": [], "t": 3083.016302757}
+{"ev": "text", "text": "中国的首都是北京，", "t": 3083.016399907}
+{"ev": "first_audio", "ttfa": 0.4915872409997064, "t": 3083.03983439}
+{"ev": "chunk", "seq": 63, "state": "response", "lat": 65.44554800024329, "q": 0.3555480002432887, "eos": false, "deleg": [], "t": 3083.41616224}
+{"ev": "text", "text": "著名的景点有故宫、", "t": 3083.416331611}
+{"ev": "chunk", "seq": 64, "state": "response", "lat": 65.46848099994634, "q": 0.3484809999463323, "eos": false, "deleg": [], "t": 3083.815620846}
+{"ev": "text", "text": "长城和颐和园", "t": 3083.815789382}
+{"ev": "chunk", "seq": 65, "state": "response", "lat": 50.38742899965248, "q": 0.3674289996524749, "eos": true, "deleg": [], "t": 3084.200695975}
+{"ev": "text", "text": "。", "t": 3084.200868379}
+{"ev": "chunk", "seq": 66, "state": "silence", "lat": 42.23729500036236, "q": 0.4672950003623555, "eos": false, "deleg": [], "t": 3084.593446527}
+{"ev": "chunk", "seq": 67, "state": "silence", "lat": 42.247472999894526, "q": 0.35747299989452586, "eos": false, "deleg": [], "t": 3084.9927336}
+{"ev": "chunk", "seq": 68, "state": "silence", "lat": 52.84356899974809, "q": 0.19356899974809494, "eos": false, "deleg": [], "t": 3085.403045935}
+{"ev": "chunk", "seq": 69, "state": "silence", "lat": 50.44835900012491, "q": 0.3383590001249104, "eos": false, "deleg": [], "t": 3085.800795505}
+{"ev": "chunk", "seq": 70, "state": "silence", "lat": 50.889417999839495, "q": 0.3394179998394975, "eos": false, "deleg": [], "t": 3086.201541267}
+{"ev": "chunk", "seq": 71, "state": "silence", "lat": 48.85358599987172, "q": 0.34358599987172056, "eos": false, "deleg": [], "t": 3086.598829121}
+{"ev": "chunk", "seq": 72, "state": "silence", "lat": 42.7253700001046, "q": 0.3453700001045945, "eos": false, "deleg": [], "t": 3086.992503995}
+{"ev": "chunk", "seq": 73, "state": "silence", "lat": 42.68016100016743, "q": 0.3401610001674271, "eos": false, "deleg": [], "t": 3087.392826814}
+{"ev": "chunk", "seq": 74, "state": "silence", "lat": 42.47825700004149, "q": 0.3482570000414853, "eos": false, "deleg": [], "t": 3087.793515442}
+{"ev": "speech_finished", "t": 3087.861959922}
+{"ev": "result", "kind": "barge_manual", "q": "en_q1", "ok_first_audio": true, "ttfa": 0.49882559600018794, "interrupt_ok": true, "interrupt_latency": 0.0009064760001820105, "interrupt_reason": "manual", "stale_audio_after_cancel": 0, "resumed": true, "resume_latency": 0.4915872409997064, "t": 3087.862024969}
+{"ev": "chunk", "seq": 75, "state": "silence", "lat": 43.023515000369954, "q": 0.35351500036995276, "eos": false, "deleg": [], "t": 3088.193364897}
+{"ev": "chunk", "seq": 76, "state": "silence", "lat": 42.29324400000201, "q": 0.2832440000020142, "eos": false, "deleg": [], "t": 3088.592687895}
+{"ev": "chunk", "seq": 77, "state": "silence", "lat": 42.20605700021624, "q": 0.30605700021624216, "eos": false, "deleg": [], "t": 3088.992888081}
+{"ev": "scenario", "kind": "barge_voice", "q": "zh_q2", "q2": "en_q3", "t": 3089.362894743}
+{"ev": "chunk", "seq": 78, "state": "silence", "lat": 42.66869399991687, "q": 0.27869399991686805, "eos": false, "deleg": [], "t": 3089.393559052}
+{"ev": "chunk", "seq": 79, "state": "listen", "lat": 42.036738999622905, "q": 0.29673899962290307, "eos": false, "deleg": [], "t": 3089.797771476}
+{"ev": "cancel", "reason": "model_listen", "epoch": 5, "t": 3089.798035507}
+{"ev": "chunk", "seq": 80, "state": "listen", "lat": 42.04698299987213, "q": 0.3469829998721252, "eos": false, "deleg": [], "t": 3090.197596635}
+{"ev": "chunk", "seq": 81, "state": "listen", "lat": 42.52683200035739, "q": 0.3368320003573899, "eos": false, "deleg": [], "t": 3090.5967797}
+{"ev": "chunk", "seq": 82, "state": "listen", "lat": 43.01709700013161, "q": 0.21709700013161637, "eos": false, "deleg": [], "t": 3090.999369704}
+{"ev": "chunk", "seq": 83, "state": "listen", "lat": 42.997110000398536, "q": 0.3271100003985339, "eos": false, "deleg": [], "t": 3091.397744959}
+{"ev": "chunk", "seq": 84, "state": "listen", "lat": 42.2789779999452, "q": 0.3389779999452003, "eos": false, "deleg": [], "t": 3091.796938235}
+{"ev": "chunk", "seq": 85, "state": "listen", "lat": 43.18398200018084, "q": 0.36398200018084026, "eos": false, "deleg": [], "t": 3092.198575607}
+{"ev": "chunk", "seq": 86, "state": "listen", "lat": 43.10681500008243, "q": 0.3368150000824244, "eos": false, "deleg": [], "t": 3092.59805807}
+{"ev": "chunk", "seq": 87, "state": "listen", "lat": 42.66506700017621, "q": 0.3250670001762046, "eos": false, "deleg": [], "t": 3092.997948578}
+{"ev": "chunk", "seq": 88, "state": "listen", "lat": 43.870355999974706, "q": 0.32035599997470854, "eos": false, "deleg": [], "t": 3093.39908271}
+{"ev": "chunk", "seq": 89, "state": "listen", "lat": 42.619729999975824, "q": 0.3297299999758252, "eos": false, "deleg": [], "t": 3093.796381416}
+{"ev": "chunk", "seq": 90, "state": "response", "lat": 67.2994400003647, "q": 0.30944000036470243, "eos": false, "deleg": [], "t": 3094.21850089}
+{"ev": "text", "text": "中国的首都是北京，", "t": 3094.218621839}
+{"ev": "first_audio", "ttfa": 0.49319557299986627, "t": 3094.242310191}
+{"ev": "chunk", "seq": 91, "state": "response", "lat": 66.09638399978984, "q": 0.36638399978983216, "eos": false, "deleg": [], "t": 3094.616851896}
+{"ev": "text", "text": "著名的景点有故宫、", "t": 3094.617140132}
+{"ev": "chunk", "seq": 92, "state": "response", "lat": 66.18117000015816, "q": 0.351170000158163, "eos": false, "deleg": [], "t": 3095.017173513}
+{"ev": "text", "text": "长城和颐和园", "t": 3095.017434157}
+{"ev": "chunk", "seq": 93, "state": "response", "lat": 51.25198100022171, "q": 0.35198100022171275, "eos": true, "deleg": [], "t": 3095.402032003}
+{"ev": "text", "text": "。", "t": 3095.402302861}
+{"ev": "first_audio", "ttfa": null, "t": 3095.45315834}
+{"ev": "chunk", "seq": 94, "state": "listen", "lat": 43.185479000063495, "q": 0.35547900006349664, "eos": false, "deleg": [], "t": 3095.798023206}
+{"ev": "cancel", "reason": "model_listen", "epoch": 6, "t": 3095.798141706}
+{"ev": "chunk", "seq": 95, "state": "listen", "lat": 42.746138999803954, "q": 0.3961389998039522, "eos": false, "deleg": [], "t": 3096.196271697}
+{"ev": "chunk", "seq": 96, "state": "listen", "lat": 42.25506600013628, "q": 0.34506600013628486, "eos": false, "deleg": [], "t": 3096.59769956}
+{"ev": "chunk", "seq": 97, "state": "listen", "lat": 42.24891599969138, "q": 0.3389159996913804, "eos": false, "deleg": [], "t": 3096.996768637}
+{"ev": "chunk", "seq": 98, "state": "listen", "lat": 42.68149399996546, "q": 0.3314939999654598, "eos": false, "deleg": [], "t": 3097.397740687}
+{"ev": "chunk", "seq": 99, "state": "listen", "lat": 42.39807800001421, "q": 0.20807800001421128, "eos": false, "deleg": [], "t": 3097.795855556}
+{"ev": "chunk", "seq": 100, "state": "listen", "lat": 42.32078600037901, "q": 0.34078600037901197, "eos": false, "deleg": [], "t": 3098.197540464}
+{"ev": "chunk", "seq": 101, "state": "listen", "lat": 43.10979000004867, "q": 0.31979000004866975, "eos": false, "deleg": [], "t": 3098.597841904}
+{"ev": "chunk", "seq": 102, "state": "listen", "lat": 42.115312000212725, "q": 0.36531200021272525, "eos": false, "deleg": [], "t": 3098.996911807}
+{"ev": "chunk", "seq": 103, "state": "listen", "lat": 42.189841000064916, "q": 0.18984100006491644, "eos": false, "deleg": [], "t": 3099.396526769}
+{"ev": "chunk", "seq": 104, "state": "listen", "lat": 43.03794700038925, "q": 0.3379470003892493, "eos": false, "deleg": [], "t": 3099.797764909}
+{"ev": "chunk", "seq": 105, "state": "listen", "lat": 42.968465000115536, "q": 0.3484650001155387, "eos": false, "deleg": [], "t": 3100.199097316}
+{"ev": "chunk", "seq": 106, "state": "listen", "lat": 42.39575799958853, "q": 0.18575799958853167, "eos": false, "deleg": [], "t": 3100.596423699}
+{"ev": "chunk", "seq": 107, "state": "listen", "lat": 43.267049000083645, "q": 0.3470490000836435, "eos": false, "deleg": [], "t": 3100.998155242}
+{"ev": "chunk", "seq": 108, "state": "listen", "lat": 42.8744980002314, "q": 0.3444980002313969, "eos": false, "deleg": [], "t": 3101.398153044}
+{"ev": "chunk", "seq": 109, "state": "listen", "lat": 42.915347999882506, "q": 0.345347999882506, "eos": false, "deleg": [], "t": 3101.797267263}
+{"ev": "chunk", "seq": 110, "state": "listen", "lat": 43.297650000195425, "q": 0.3976500001954264, "eos": false, "deleg": [], "t": 3102.19793494}
+{"ev": "chunk", "seq": 111, "state": "listen", "lat": 42.490194000273185, "q": 0.34019400027318625, "eos": false, "deleg": [], "t": 3102.594409138}
+{"ev": "chunk", "seq": 112, "state": "response", "lat": 67.16141000034855, "q": 0.35141000034855097, "eos": false, "deleg": [], "t": 3103.017456037}
+{"ev": "text", "text": "大气层中的氮气和", "t": 3103.017638122}
+{"ev": "first_audio", "ttfa": 0.49325545800002146, "t": 3103.042211965}
+{"ev": "chunk", "seq": 113, "state": "response", "lat": 66.97868100025661, "q": 0.3786810002566199, "eos": false, "deleg": [], "t": 3103.417668953}
+{"ev": "text", "text": "氧气会散射蓝光，使", "t": 3103.417783089}
+{"ev": "chunk", "seq": 114, "state": "response", "lat": 80.11010600004171, "q": 0.35010600004170556, "eos": true, "deleg": [], "t": 3103.829952077}
+{"ev": "text", "text": "天空看起来是蓝色的。", "t": 3103.830072957}
+{"ev": "chunk", "seq": 115, "state": "silence", "lat": 48.047765000242364, "q": 0.34776500024236157, "eos": false, "deleg": [], "t": 3104.198722789}
+{"ev": "chunk", "seq": 116, "state": "silence", "lat": 43.321665999712856, "q": 0.34166599971285905, "eos": false, "deleg": [], "t": 3104.593465736}
+{"ev": "chunk", "seq": 117, "state": "silence", "lat": 43.264207999660286, "q": 0.34420799966028426, "eos": false, "deleg": [], "t": 3104.993290667}
+{"ev": "chunk", "seq": 118, "state": "silence", "lat": 43.27643999985448, "q": 0.3764399998544832, "eos": false, "deleg": [], "t": 3105.393638449}
+{"ev": "chunk", "seq": 119, "state": "silence", "lat": 43.828100999872255, "q": 0.3481009998722584, "eos": false, "deleg": [], "t": 3105.794082368}
+{"ev": "chunk", "seq": 120, "state": "silence", "lat": 53.60828699987585, "q": 0.37828699987585424, "eos": false, "deleg": [], "t": 3106.204063225}
+{"ev": "chunk", "seq": 121, "state": "silence", "lat": 50.933336999928144, "q": 0.3733369999281422, "eos": false, "deleg": [], "t": 3106.60161603}
+{"ev": "chunk", "seq": 122, "state": "silence", "lat": 47.262716000129004, "q": 0.3727160001290031, "eos": false, "deleg": [], "t": 3106.998776243}
+{"ev": "chunk", "seq": 123, "state": "silence", "lat": 46.72993899998881, "q": 0.34993899998880806, "eos": false, "deleg": [], "t": 3107.397527746}
+{"ev": "chunk", "seq": 124, "state": "silence", "lat": 52.411331999758694, "q": 0.371331999758695, "eos": false, "deleg": [], "t": 3107.802790043}
+{"ev": "chunk", "seq": 125, "state": "silence", "lat": 43.16935999999812, "q": 0.3393599999981234, "eos": false, "deleg": [], "t": 3108.193950418}
+{"ev": "speech_finished", "t": 3108.360574839}
+{"ev": "result", "kind": "barge_voice", "q": "zh_q2", "ok_first_audio": true, "ttfa": 0.49319557299986627, "interrupt_ok": true, "interrupt_latency": 0.04948842799967679, "interrupt_reason": "model_listen", "stale_audio_after_cancel": 0, "resumed": true, "resume_latency": 0.49325545800002146, "t": 3108.360674731}
+{"ev": "chunk", "seq": 126, "state": "silence", "lat": 43.93229400009484, "q": 0.3522940000948438, "eos": false, "deleg": [], "t": 3108.594221026}
+{"ev": "chunk", "seq": 127, "state": "silence", "lat": 43.277809999917956, "q": 0.287809999917954, "eos": false, "deleg": [], "t": 3108.993597497}
+{"ev": "chunk", "seq": 128, "state": "silence", "lat": 43.334808999822414, "q": 0.2848089998224168, "eos": false, "deleg": [], "t": 3109.394011921}
+{"ev": "chunk", "seq": 129, "state": "silence", "lat": 42.8545770002043, "q": 0.2945770002042991, "eos": false, "deleg": [], "t": 3109.793337599}
+{"ev": "summary", "scenarios": 3, "chunks": 130, "p50": 43.102965499940986, "p95": 66.11148479980261, "p99": 71.47869098985883, "max": 80.11010600004171, "miss400": 0.0, "elapsed": 52.227413351999985, "t": 3109.862402246}
