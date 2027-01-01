@@ -1,0 +1,127 @@
+{
+ "before": {
+  "vol": 30,
+  "c": {
+   "started": 139,
+   "completed": 139,
+   "failed": 0,
+   "stopped": 0,
+   "bytes": 1304786
+  },
+  "mono": 122041908,
+  "stream": "stopped"
+ },
+ "long": {
+  "ch": {
+   "total_bytes": 154880,
+   "total_s": 19.36,
+   "segs": [
+    {
+     "ms": 8000.0,
+     "outcome": "completed",
+     "wait_ms": 8268,
+     "overhead": 268
+    },
+    {
+     "ms": 8000.0,
+     "outcome": "completed",
+     "wait_ms": 8194,
+     "overhead": 194
+    },
+    {
+     "ms": 3360.0,
+     "outcome": "completed",
+     "wait_ms": 3562,
+     "overhead": 202
+    }
+   ]
+  },
+  "en": {
+   "total_bytes": 128640,
+   "total_s": 16.08,
+   "segs": [
+    {
+     "ms": 8000.0,
+     "outcome": "completed",
+     "wait_ms": 8510,
+     "overhead": 510
+    },
+    {
+     "ms": 8000.0,
+     "outcome": "completed",
+     "wait_ms": 8323,
+     "overhead": 323
+    },
+    {
+     "ms": 80.0,
+     "outcome": "completed",
+     "wait_ms": 280,
+     "overhead": 200
+    }
+   ]
+  }
+ },
+ "stop": [
+  {
+   "req_ms": 39.9,
+   "until_idle_ms": 48.4,
+   "stopped": 1,
+   "playing": false,
+   "service": "IDLE"
+  },
+  {
+   "req_ms": 53.1,
+   "until_idle_ms": 82.1,
+   "stopped": 2,
+   "playing": false,
+   "service": "IDLE"
+  },
+  {
+   "req_ms": 33.4,
+   "until_idle_ms": 49.5,
+   "stopped": 3,
+   "playing": false,
+   "service": "IDLE"
+  }
+ ],
+ "recovery": {
+  "http_fail": "HTTP 401 (auth rejected)",
+  "http_unreachable": "ConnectionError on /audio/upload retryable=True",
+  "oversize": "AudioFormatError: clip 11250 ms exceeds 10000 ms",
+  "mcp_fail": "play_audio failed: {\"error\": {\"code\": \"clip_not_found\", \"message\": \"unknown or expired clip_id\", \"details\": {\"accepted\": false}}}",
+  "mcp_transport": "ConnectionError on /mcp retryable=True",
+  "recovered_playback": "completed"
+ },
+ "after": {
+  "vol": 30,
+  "counters": {
+   "started": 149,
+   "completed": 146,
+   "failed": 0,
+   "stopped": 3,
+   "bytes": 1643986
+  },
+  "clips": 4,
+  "service": "IDLE",
+  "mono": 122090005,
+  "stream": "stopped",
+  "last_error": null,
+  "helper_restarts": 0,
+  "last_helper": {
+   "rc": 0,
+   "complete": true,
+   "input_bytes": 14720,
+   "sent_bytes": 14720,
+   "chunks": 23,
+   "send_fail": 0,
+   "gain_percent": 30,
+   "duration_ms": 1840,
+   "played_ms_est": 1840,
+   "first_send_ms": 6,
+   "first_send_unix_ms": 1798773893136,
+   "wall_ms": 1997,
+   "cpu_ms": 12,
+   "maxrss_kb": 1760
+  }
+ }
+}

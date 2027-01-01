@@ -1,0 +1,156 @@
+{
+ "zh_00": {
+  "text": "你好，我是LLaDA-Live。",
+  "lang": "chinese",
+  "frames": 24,
+  "audio_s": 1.92,
+  "wall_s": 0.43
+ },
+ "zh_01": {
+  "text": "今天天气很好。",
+  "lang": "chinese",
+  "frames": 18,
+  "audio_s": 1.44,
+  "wall_s": 0.32
+ },
+ "zh_02": {
+  "text": "我可以帮您查询航班。",
+  "lang": "chinese",
+  "frames": 26,
+  "audio_s": 2.08,
+  "wall_s": 0.46
+ },
+ "zh_03": {
+  "text": "请问您想去哪里？",
+  "lang": "chinese",
+  "frames": 23,
+  "audio_s": 1.84,
+  "wall_s": 0.41
+ },
+ "zh_04": {
+  "text": "好的，马上为您处理。",
+  "lang": "chinese",
+  "frames": 24,
+  "audio_s": 1.92,
+  "wall_s": 0.43
+ },
+ "zh_05": {
+  "text": "现在是下午三点整。",
+  "lang": "chinese",
+  "frames": 28,
+  "audio_s": 2.24,
+  "wall_s": 0.5
+ },
+ "zh_06": {
+  "text": "很高兴见到您。",
+  "lang": "chinese",
+  "frames": 18,
+  "audio_s": 1.44,
+  "wall_s": 0.32
+ },
+ "zh_07": {
+  "text": "请稍等一下。",
+  "lang": "chinese",
+  "frames": 16,
+  "audio_s": 1.28,
+  "wall_s": 0.29
+ },
+ "zh_08": {
+  "text": "订票已经完成了。",
+  "lang": "chinese",
+  "frames": 21,
+  "audio_s": 1.68,
+  "wall_s": 0.38
+ },
+ "zh_09": {
+  "text": "祝您旅途愉快！",
+  "lang": "chinese",
+  "frames": 20,
+  "audio_s": 1.6,
+  "wall_s": 0.36
+ },
+ "en_00": {
+  "text": "Hello, I am LLaDA Live.",
+  "lang": "english",
+  "frames": 23,
+  "audio_s": 1.84,
+  "wall_s": 0.53
+ },
+ "en_01": {
+  "text": "The weather is nice today.",
+  "lang": "english",
+  "frames": 19,
+  "audio_s": 1.52,
+  "wall_s": 0.34
+ },
+ "en_02": {
+  "text": "I can help you check flights.",
+  "lang": "english",
+  "frames": 23,
+  "audio_s": 1.84,
+  "wall_s": 0.41
+ },
+ "en_03": {
+  "text": "Where would you like to go?",
+  "lang": "english",
+  "frames": 19,
+  "audio_s": 1.52,
+  "wall_s": 0.34
+ },
+ "en_04": {
+  "text": "Okay, I will handle it now.",
+  "lang": "english",
+  "frames": 25,
+  "audio_s": 2.0,
+  "wall_s": 0.45
+ },
+ "en_05": {
+  "text": "It is three o'clock in the afternoon.",
+  "lang": "english",
+  "frames": 30,
+  "audio_s": 2.4,
+  "wall_s": 0.53
+ },
+ "en_06": {
+  "text": "Nice to meet you.",
+  "lang": "english",
+  "frames": 16,
+  "audio_s": 1.28,
+  "wall_s": 0.29
+ },
+ "en_07": {
+  "text": "Please wait a moment.",
+  "lang": "english",
+  "frames": 18,
+  "audio_s": 1.44,
+  "wall_s": 0.32
+ },
+ "en_08": {
+  "text": "Your booking is complete.",
+  "lang": "english",
+  "frames": 21,
+  "audio_s": 1.68,
+  "wall_s": 0.37
+ },
+ "en_09": {
+  "text": "Have a pleasant trip!",
+  "lang": "english",
+  "frames": 18,
+  "audio_s": 1.44,
+  "wall_s": 0.32
+ },
+ "long_ch": {
+  "text": "我是LLaDA-Live，您好！我是您的出行助手。今天可以帮您查询航班、订票和行程安排。如果您需要改签或者退票，也可以随时告诉我。我会一步一步为您确认信息，确保每一个细节都准确无误，让您的旅程轻松愉快。",
+  "lang": "chinese",
+  "frames": 242,
+  "audio_s": 19.36,
+  "wall_s": 4.34
+ },
+ "long_en": {
+  "text": "Hello, I am LLaDA Live, your travel assistant. Today I can help you look up flights, book tickets and plan your itinerary. If you need to change or cancel a booking, just tell me. I will confirm every detail step by step, so your trip is smooth and easy.",
+  "lang": "english",
+  "frames": 201,
+  "audio_s": 16.08,
+  "wall_s": 3.62
+ }
+}

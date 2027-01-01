@@ -1,0 +1,26 @@
+# Camera speaker bridge configuration (no credentials here).
+camera:
+  name: MJSXJ02CM
+  base_url: http://192.168.1.137:8766      # Camera MCP server (LAN only)
+  token_file: ~/.mcp/mjsxj02cm            # bearer token, outside the repository; never logged
+  connect_timeout_s: 3
+  read_timeout_s: 10
+  retries: 2                               # transient failures only (connect/timeout/5xx)
+
+limits:                                    # camera limits (get_audio_capabilities)
+  max_clip_bytes: 131072
+  max_clip_ms: 10000
+  max_clips: 4
+  clip_ttl_s: 60
+  concurrent_playback: 1
+  stop_tail_ms: 380
+
+playback:
+  poll_interval_s: 0.05
+  completion_margin_s: 3.0
+  volume_policy: unchanged                 # the bridge never calls set_volume
+
+segmenter:
+  aggregation_ms: 800                      # 400 / 800 / 1600 / 3200 evaluated in A6.3B
+  max_prefetch_clips: 2                    # uploaded-but-not-playing, must stay < max_clips
+  buffer_max_ms: 6400                      # bounded input buffer (backpressure beyond this)

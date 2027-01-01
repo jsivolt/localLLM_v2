@@ -1,0 +1,161 @@
+{
+ "start": {
+  "mono": 123193988,
+  "vol": 30,
+  "c": {
+   "started": 611,
+   "completed": 597,
+   "failed": 0,
+   "stopped": 14,
+   "bytes": 4458706
+  },
+  "clips": 4,
+  "stream": "stopped",
+  "pauses": {
+   "count": 1,
+   "resumes": 0,
+   "resume_failures": 0,
+   "paused_ms_total": 0,
+   "resume_latency_ms": {
+    "last": 0,
+    "max": 0,
+    "avg": 0,
+    "definition": "playback helper exit to vendor receiver attached",
+    "recent": []
+   }
+  },
+  "helper_restarts": 0,
+  "last_error": null
+ },
+ "errors": [],
+ "cancel": [
+  {
+   "was_playing": true,
+   "cancel_req_ms": 99.3,
+   "until_idle_ms": 9.2,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 1,
+   "old_dropped": 1
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 55.3,
+   "until_idle_ms": 5.5,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 26.8,
+   "until_idle_ms": 9.9,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 98.8,
+   "until_idle_ms": 8.9,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 90.2,
+   "until_idle_ms": 7.4,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 53.8,
+   "until_idle_ms": 15.9,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 34.7,
+   "until_idle_ms": 16.7,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 44.6,
+   "until_idle_ms": 9.8,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 89.6,
+   "until_idle_ms": 6.4,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  },
+  {
+   "was_playing": true,
+   "cancel_req_ms": 61.3,
+   "until_idle_ms": 80.1,
+   "leaked_plays_after_cancel": 0,
+   "new_session_plays": 2,
+   "new_session_clips": 2,
+   "stale_dropped": 0,
+   "old_dropped": 0
+  }
+ ],
+ "end": {
+  "mono": 123270356,
+  "vol": 30,
+  "c": {
+   "started": 650,
+   "completed": 626,
+   "failed": 0,
+   "stopped": 24,
+   "bytes": 4644306
+  },
+  "clips": 4,
+  "stream": "stopped",
+  "pauses": {
+   "count": 1,
+   "resumes": 0,
+   "resume_failures": 0,
+   "paused_ms_total": 0,
+   "resume_latency_ms": {
+    "last": 0,
+    "max": 0,
+    "avg": 0,
+    "definition": "playback helper exit to vendor receiver attached",
+    "recent": []
+   }
+  },
+  "helper_restarts": 0,
+  "last_error": null
+ }
+}
