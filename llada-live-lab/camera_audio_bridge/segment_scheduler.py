@@ -79,12 +79,13 @@ _END = object()
 class SegmentScheduler:
     def __init__(self, uploader: CameraSpeakerProvider, player: CameraSpeakerProvider, *, aggregation_ms: int = 800,
                  max_prefetch: int = 2, max_clips: int = 4, buffer_max_ms: int = 6400, clip_ttl_s: float = 60.0,
-                 ttl_margin_s: float = 5.0, play_timeout_margin_s: float = 3.0):
+                 ttl_margin_s: float = 5.0, play_timeout_margin_s: float = 3.0, on_event=None):
         if not 0 < aggregation_ms <= 10000:
             raise ValueError("aggregation_ms must be in 1..10000")
         if max_prefetch >= max_clips:
             raise ValueError("max_prefetch must be below the camera clip cache size")
         self.up, self.pl = uploader, player
+        self._on_event = on_event or (lambda kind, info: None)   # 'play_started' / 'clip_done' / 'drained'
         self.aggregation_ms, self.max_prefetch = aggregation_ms, max_prefetch
         self.clip_ttl_s, self.ttl_margin_s, self.play_timeout_margin_s = clip_ttl_s, ttl_margin_s, play_timeout_margin_s
         self._frames: queue.Queue = queue.Queue(maxsize=max(1, buffer_max_ms // FRAME_MS))
@@ -227,6 +228,7 @@ class SegmentScheduler:
         while True:
             item = self._ready.get()
             if item is _END:
+                self._on_event("drained", {"t": time.perf_counter()})
                 return
             m = item.m
             if item.session != self._session:
@@ -250,6 +252,7 @@ class SegmentScheduler:
                         self.m.play_failures += 1; self.m.dropped_clips += 1; m.outcome = "play_failed"; self._release(); continue
                 self._playing = True
                 m.t_play_ok = time.perf_counter()
+            self._on_event("play_started", {"seq": m.seq, "t": m.t_play_ok})
             if self._prev_expected_end is not None:
                 m.gap_ms = (m.t_play_ok - self._prev_expected_end) * 1000
             self._prev_expected_end = m.t_play_ok + m.dur_ms / 1000
@@ -268,4 +271,5 @@ class SegmentScheduler:
                 self.m.play_failures += 1; self.m.dropped_clips += 1
             elif r.outcome == "failed":
                 self.m.play_failures += 1
+            self._on_event("clip_done", {"seq": m.seq, "outcome": r.outcome, "t": m.t_done})
             self._release()

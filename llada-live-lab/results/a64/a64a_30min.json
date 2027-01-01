@@ -1,0 +1,175 @@
+{
+ "mode": "no-speaker",
+ "synthetic_injection": false,
+ "duration_s": 1800.9,
+ "exception": null,
+ "mic": {
+  "records": 45000,
+  "data_frames": 44999,
+  "blocks": 4499,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 0,
+  "epoch_changes": 0,
+  "paused_markers": 0,
+  "resumed_markers": 0,
+  "unknown_control": 0,
+  "partial_discarded_ms": 0.0,
+  "http_drops": 0,
+  "read_timeouts": 0,
+  "reconnects": 0,
+  "reconnect_failures": 0,
+  "bytes": 15479688,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 1799960.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "cd4f1f55",
+  "epoch": 259,
+  "last_seq": 3323435,
+  "paused": false,
+  "wall_s": 1800.52,
+  "paused_wall_s": 0.0,
+  "listening_coverage": 0.99969,
+  "contiguity": 1.0,
+  "queue_depth": 1,
+  "hello": {
+   "epoch": 259,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "llada": {
+  "frames_sent": 4500,
+  "real": 4498,
+  "synthetic_silence": 2,
+  "injected": 0,
+  "chunks": 4500,
+  "ws_errors": [],
+  "states": {
+   "listen": 1164,
+   "response": 15,
+   "silence": 3321
+  },
+  "speeches": 3,
+  "audio_packets": 166,
+  "cancels": 2,
+  "latency_ms_p50": 52.000985499987145,
+  "latency_ms_p95": 61.23059080345894,
+  "latency_ms_max": 113.40723500210792,
+  "texts": [
+   "\u6211\u5e2e\u60a8\u6838\u5bf9\u8fd9\u7b14\u8ba2\u5355",
+   "\u3002\u8ba2\u5355\u53f7\u662f",
+   "#R847",
+   "29163",
+   "4\u3002",
+   "\u6211\u67e5\u4e00\u4e0b\u8fd9\u7b14\u8ba2\u5355",
+   "\u7684\u9000\u6b3e\u8fdb\u5ea6\u3002",
+   "\u8ba2\u5355\u5df2\u67e5\u5230\uff0c",
+   "\u8ba2\u5355\u53f7#R8",
+   "47291",
+   "634\u3002"
+  ]
+ },
+ "session": {
+  "mic_blocks_sent": 4498,
+  "mic_blocks_discarded_playback": 0,
+  "mic_blocks_dropped_stale": 0,
+  "synthetic_silence_frames": 2,
+  "injected_frames": 0,
+  "replies": 3,
+  "clips_played": 0,
+  "clip_failures": 0,
+  "stale_audio_submissions": 0,
+  "cancels": 2,
+  "reply_log": [
+   {
+    "speech_id": "2cc5ea",
+    "samples": 144000,
+    "clips": 0,
+    "inject_to_speech_started_s": null,
+    "inject_to_first_play_s": null,
+    "failures": null
+   },
+   {
+    "speech_id": "bb4873",
+    "samples": 57600,
+    "clips": 0,
+    "inject_to_speech_started_s": null,
+    "inject_to_first_play_s": null,
+    "failures": null
+   },
+   {
+    "speech_id": "ac3745",
+    "samples": 117120,
+    "clips": 0,
+    "inject_to_speech_started_s": null,
+    "inject_to_first_play_s": null,
+    "failures": null
+   }
+  ],
+  "errors": []
+ },
+ "tick_late_ms_p95": 2.0586700658896007,
+ "tick_late_ms_max": 3.052340936847031,
+ "mic_events": [
+  [
+   44256.581,
+   "eof",
+   0,
+   {}
+  ]
+ ],
+ "resume_log": [],
+ "states": [
+  [
+   42456.56,
+   "IDLE",
+   "LISTENING",
+   "mic started"
+  ],
+  [
+   42770.24,
+   "LISTENING",
+   "RESPONDING",
+   "speech 8b772e0e52bb467681967011412cc5ea started"
+  ],
+  [
+   42772.88,
+   "RESPONDING",
+   "LISTENING",
+   "reply empty"
+  ],
+  [
+   42927.45,
+   "LISTENING",
+   "RESPONDING",
+   "speech 818bd092733c4db68cfd34521dbb4873 started"
+  ],
+  [
+   42928.35,
+   "RESPONDING",
+   "LISTENING",
+   "reply empty"
+  ],
+  [
+   43148.24,
+   "LISTENING",
+   "RESPONDING",
+   "speech 71d69d8b760141adafcafb110dac3745 started"
+  ],
+  [
+   43150.35,
+   "RESPONDING",
+   "LISTENING",
+   "reply empty"
+  ],
+  [
+   44256.56,
+   "LISTENING",
+   "STOPPED",
+   "shutdown"
+  ]
+ ],
+ "final_state": "STOPPED"
+}

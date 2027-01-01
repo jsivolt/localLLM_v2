@@ -139,3 +139,33 @@ def pcm24k_to_clip(pcm24k: np.ndarray, *, gain: float = 1.0) -> Clip:
     dur = validate_clip(alaw)
     dec = alaw_decode(alaw).astype(np.float64) / 32768.0
     return Clip(alaw, dur, float(np.abs(dec).max()), float(np.sqrt((dec**2).mean())))
+
+
+class StatefulResampler8to16:
+    """Camera uplink: 8 kHz -> 16 kHz (x2 zero-stuff + linear-phase FIR, carried state).
+
+    Output length is exactly 2 x input. The FIR group delay (constant 2.5 ms) is not compensated.
+    Chunking-invariant: any split of the input gives identical output.
+    """
+
+    def __init__(self, numtaps: int = 81, cutoff_hz: float = 3600.0):
+        self.taps = firwin(numtaps, cutoff_hz, fs=16000, window=("kaiser", 7.0)) * 2.0
+        self.reset()
+
+    def reset(self) -> None:
+        self._zi = np.zeros(len(self.taps) - 1)
+
+    def process(self, pcm8k: np.ndarray) -> np.ndarray:
+        x = np.asarray(pcm8k, dtype=np.float64).reshape(-1)
+        if not len(x):
+            return np.zeros(0, dtype=np.float32)
+        up = np.zeros(len(x) * 2)
+        up[::2] = x
+        y, self._zi = lfilter(self.taps, 1.0, up, zi=self._zi)
+        return y.astype(np.float32)
+
+
+def alaw_to_float16k(resampler: StatefulResampler8to16, alaw: bytes) -> np.ndarray:
+    """G.711 A-law bytes -> float32 PCM at 16 kHz in [-1, 1]."""
+    pcm = alaw_decode(alaw).astype(np.float64) / 32768.0
+    return resampler.process(pcm)

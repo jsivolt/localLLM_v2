@@ -1,0 +1,804 @@
+{
+ "mode": "speaker",
+ "synthetic_injection": true,
+ "duration_s": 302.3,
+ "exception": null,
+ "mic": {
+  "records": 6245,
+  "data_frames": 6229,
+  "blocks": 620,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 1260,
+  "epoch_changes": 7,
+  "paused_markers": 8,
+  "resumed_markers": 7,
+  "unknown_control": 0,
+  "partial_discarded_ms": 1160.0,
+  "http_drops": 0,
+  "read_timeouts": 0,
+  "reconnects": 0,
+  "reconnect_failures": 0,
+  "bytes": 2143288,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 249160.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "853f1b6b",
+  "epoch": 416,
+  "last_seq": null,
+  "paused": true,
+  "wall_s": 302.05,
+  "paused_wall_s": 53.28,
+  "listening_coverage": 1.0,
+  "contiguity": 1.0,
+  "queue_depth": 2,
+  "hello": {
+   "epoch": 409,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "llada": {
+  "frames_sent": 750,
+  "real": 524,
+  "synthetic_silence": 142,
+  "injected": 84,
+  "chunks": 750,
+  "ws_errors": [],
+  "states": {
+   "listen": 178,
+   "response": 26,
+   "silence": 546
+  },
+  "speeches": 8,
+  "audio_packets": 500,
+  "cancels": 8,
+  "latency_ms_p50": 43.63549299938488,
+  "latency_ms_p95": 59.668778648809486,
+  "latency_ms_max": 81.49537000076147,
+  "texts": [
+   "\u6211\u662f\u8682\u8681\u96c6\u56e2\u6253\u9020\u7684",
+   "\u8bed\u97f3\u52a9\u624bLLaDA",
+   "-Live\uff0c\u4eca\u5929\u53ef\u4ee5\u5e2e\u60a8",
+   "\u5904\u7406\u51fa\u884c\u76f8\u5173\u7684\u95ee\u9898\u3002",
+   "\u6708\u7403\u662f\u592a\u9633\u7cfb\u4e2d\u6700\u5927\u7684",
+   "\u536b\u661f\uff0c\u4e5f\u662f\u8ddd\u79bb\u5730\u7403\u6700\u8fd1\u7684",
+   "\u661f\u7403\u3002",
+   "\u4e2d\u56fd\u7684\u9996\u90fd\u662f\u5317\u4eac\uff0c",
+   "\u8457\u540d\u7684\u666f\u70b9\u6709\u6545\u5bab\u548c",
+   "\u957f\u57ce\u3002",
+   "The capital of France is",
+   " Paris, famous for the",
+   " Eiffel Tower.",
+   "\u6211\u662f\u8682\u8681\u96c6\u56e2\u6253\u9020\u7684\u8bed\u97f3",
+   "\u52a9\u624bLLaDA-L",
+   "ive\uff0c\u4eca\u5929\u53ef\u4ee5\u5e2e\u60a8\u5904\u7406",
+   "\u51fa\u884c\u76f8\u5173\u7684\u95ee\u9898\u3002",
+   "\u6708\u7403\u662f\u592a\u9633\u7cfb\u4e2d\u6700\u5927\u7684",
+   "\u536b\u661f\uff0c\u4e5f\u662f\u8ddd\u79bb\u5730\u7403\u6700\u8fd1\u7684",
+   "\u661f\u7403\u3002"
+  ]
+ },
+ "session": {
+  "mic_blocks_sent": 524,
+  "mic_blocks_discarded_playback": 2,
+  "mic_blocks_dropped_stale": 0,
+  "synthetic_silence_frames": 142,
+  "injected_frames": 84,
+  "replies": 8,
+  "clips_played": 27,
+  "clip_failures": 0,
+  "stale_audio_submissions": 0,
+  "cancels": 8,
+  "reply_log": [
+   {
+    "speech_id": "96d6bf",
+    "samples": 157440,
+    "clips": 5,
+    "inject_to_speech_started_s": 0.4653693590007606,
+    "inject_to_first_play_s": 1.7960077899988391,
+    "failures": 0
+   },
+   {
+    "speech_id": "a26a3e",
+    "samples": 120960,
+    "clips": 4,
+    "inject_to_speech_started_s": 0.8705275700049242,
+    "inject_to_first_play_s": 1.8349077579987352,
+    "failures": 0
+   },
+   {
+    "speech_id": "bdbf68",
+    "samples": 109440,
+    "clips": 3,
+    "inject_to_speech_started_s": 0.47183873399626464,
+    "inject_to_first_play_s": 1.5538838020002004,
+    "failures": 0
+   },
+   {
+    "speech_id": "6a678c",
+    "samples": 92160,
+    "clips": 3,
+    "inject_to_speech_started_s": 0.47470540199719835,
+    "inject_to_first_play_s": 1.5551643459984916,
+    "failures": 0
+   },
+   {
+    "speech_id": "b216ce",
+    "samples": 157440,
+    "clips": 5,
+    "inject_to_speech_started_s": 0.47474152000359027,
+    "inject_to_first_play_s": 1.7868373560049804,
+    "failures": 0
+   },
+   {
+    "speech_id": "af12d8",
+    "samples": 120960,
+    "clips": 4,
+    "inject_to_speech_started_s": 0.873602881001716,
+    "inject_to_first_play_s": 1.8281138140009716,
+    "failures": 0
+   },
+   {
+    "speech_id": "594e3e",
+    "samples": 109440,
+    "clips": 3,
+    "inject_to_speech_started_s": 0.4850828510025167,
+    "inject_to_first_play_s": 2.639721254003234,
+    "failures": 0
+   }
+  ],
+  "errors": []
+ },
+ "tick_late_ms_p95": 1.8477482866728672,
+ "tick_late_ms_max": 2.83138776285341,
+ "mic_events": [
+  [
+   46800.772,
+   "paused",
+   409,
+   {}
+  ],
+  [
+   46809.799,
+   "resumed",
+   410,
+   {
+    "gap_frames": 223,
+    "paused_ms": 8946
+   }
+  ],
+  [
+   46809.799,
+   "epoch",
+   410,
+   {
+    "from": 409
+   }
+  ],
+  [
+   46838.413,
+   "paused",
+   410,
+   {}
+  ],
+  [
+   46846.031,
+   "resumed",
+   411,
+   {
+    "gap_frames": 189,
+    "paused_ms": 7570
+   }
+  ],
+  [
+   46846.031,
+   "epoch",
+   411,
+   {
+    "from": 410
+   }
+  ],
+  [
+   46879.326,
+   "paused",
+   411,
+   {}
+  ],
+  [
+   46885.979,
+   "resumed",
+   412,
+   {
+    "gap_frames": 165,
+    "paused_ms": 6652
+   }
+  ],
+  [
+   46885.979,
+   "epoch",
+   412,
+   {
+    "from": 411
+   }
+  ],
+  [
+   46918.527,
+   "paused",
+   412,
+   {}
+  ],
+  [
+   46924.006,
+   "resumed",
+   413,
+   {
+    "gap_frames": 136,
+    "paused_ms": 5455
+   }
+  ],
+  [
+   46924.007,
+   "epoch",
+   413,
+   {
+    "from": 412
+   }
+  ],
+  [
+   46960.757,
+   "paused",
+   413,
+   {}
+  ],
+  [
+   46969.544,
+   "resumed",
+   414,
+   {
+    "gap_frames": 219,
+    "paused_ms": 8723
+   }
+  ],
+  [
+   46969.544,
+   "epoch",
+   414,
+   {
+    "from": 413
+   }
+  ],
+  [
+   46998.406,
+   "paused",
+   414,
+   {}
+  ],
+  [
+   47005.538,
+   "resumed",
+   415,
+   {
+    "gap_frames": 176,
+    "paused_ms": 7086
+   }
+  ],
+  [
+   47005.539,
+   "epoch",
+   415,
+   {
+    "from": 414
+   }
+  ],
+  [
+   47040.406,
+   "paused",
+   415,
+   {}
+  ],
+  [
+   47046.516,
+   "resumed",
+   416,
+   {
+    "gap_frames": 152,
+    "paused_ms": 6084
+   }
+  ],
+  [
+   47046.516,
+   "epoch",
+   416,
+   {
+    "from": 415
+   }
+  ],
+  [
+   47078.546,
+   "paused",
+   416,
+   {}
+  ]
+ ],
+ "resume_log": [
+  {
+   "epoch": 410,
+   "gap_frames": 223,
+   "paused_ms": 8946,
+   "first_frame_after_marker_ms": 0.049
+  },
+  {
+   "epoch": 411,
+   "gap_frames": 189,
+   "paused_ms": 7570,
+   "first_frame_after_marker_ms": 0.078
+  },
+  {
+   "epoch": 412,
+   "gap_frames": 165,
+   "paused_ms": 6652,
+   "first_frame_after_marker_ms": 0.094
+  },
+  {
+   "epoch": 413,
+   "gap_frames": 136,
+   "paused_ms": 5455,
+   "first_frame_after_marker_ms": 0.056
+  },
+  {
+   "epoch": 414,
+   "gap_frames": 219,
+   "paused_ms": 8723,
+   "first_frame_after_marker_ms": 0.06
+  },
+  {
+   "epoch": 415,
+   "gap_frames": 176,
+   "paused_ms": 7086,
+   "first_frame_after_marker_ms": 0.057
+  },
+  {
+   "epoch": 416,
+   "gap_frames": 152,
+   "paused_ms": 6084,
+   "first_frame_after_marker_ms": 0.062
+  }
+ ],
+ "states": [
+  [
+   46778.97,
+   "IDLE",
+   "LISTENING",
+   "mic started"
+  ],
+  [
+   46799.44,
+   "LISTENING",
+   "RESPONDING",
+   "speech 5419649ea2754fd3807845220896d6bf started"
+  ],
+  [
+   46800.77,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46802.57,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46802.61,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46804.45,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46804.53,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46806.39,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46806.41,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46808.19,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46808.21,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46808.57,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46810.18,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   46837.45,
+   "LISTENING",
+   "RESPONDING",
+   "speech b27fd9364ff54e93b978be61ffa26a3e started"
+  ],
+  [
+   46838.41,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46840.84,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46840.92,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46842.72,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46842.75,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46844.59,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46844.61,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46845.06,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46846.18,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   46878.25,
+   "LISTENING",
+   "RESPONDING",
+   "speech 80ba07d99cf145dd959df183b3bdbf68 started"
+  ],
+  [
+   46879.33,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46881.76,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46881.8,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46883.58,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46883.61,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46885.18,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46886.18,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   46917.45,
+   "LISTENING",
+   "RESPONDING",
+   "speech e34c694c5965416490a946f5d06a678c started"
+  ],
+  [
+   46918.53,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46920.37,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46920.39,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46922.18,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46922.21,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46923.14,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46924.18,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   46959.45,
+   "LISTENING",
+   "RESPONDING",
+   "speech fc33d3fb989c42a8b8b205387eb216ce started"
+  ],
+  [
+   46960.76,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46962.55,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46962.57,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46964.35,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46964.38,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46966.16,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46966.19,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46968.03,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46968.09,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   46968.49,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   46969.78,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   46997.45,
+   "LISTENING",
+   "RESPONDING",
+   "speech 87e5b6e124a341e18712bcc0f3af12d8 started"
+  ],
+  [
+   46998.41,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47000.23,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47000.26,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47002.06,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47002.15,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47003.93,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47003.95,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47004.44,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47005.78,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   47038.26,
+   "LISTENING",
+   "RESPONDING",
+   "speech fe276fdf4c3f4f5f94d675169d594e3e started"
+  ],
+  [
+   47040.42,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47042.25,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47042.33,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47044.2,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47044.23,
+   "RESUMING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47045.84,
+   "PLAYING",
+   "RESUMING",
+   "clip finished, mic resuming"
+  ],
+  [
+   47046.98,
+   "RESUMING",
+   "LISTENING",
+   "reply drained, mic resumed, hold-off elapsed"
+  ],
+  [
+   47077.47,
+   "LISTENING",
+   "RESPONDING",
+   "speech b3a45ac993644bc0974b9aad454feea4 started"
+  ],
+  [
+   47078.55,
+   "RESPONDING",
+   "PLAYING",
+   "clip playing"
+  ],
+  [
+   47078.98,
+   "PLAYING",
+   "STOPPED",
+   "shutdown"
+  ]
+ ],
+ "final_state": "STOPPED"
+}

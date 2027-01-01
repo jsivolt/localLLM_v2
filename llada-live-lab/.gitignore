@@ -9,3 +9,4 @@ results/**/*.wav
 results/offline_rec/
 __pycache__/
 audio/g2pW/
+.run/

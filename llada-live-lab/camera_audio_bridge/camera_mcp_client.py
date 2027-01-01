@@ -72,6 +72,10 @@ class CameraMCPClient:
         return {"Authorization": "Bearer " + self._token, "Content-Type": content_type,
                 "Accept": "application/json, text/event-stream"}
 
+    def auth_headers(self) -> dict:
+        """Authorization header for a separate persistent connection (e.g. the audio stream GET)."""
+        return {"Authorization": self._headers("application/json")["Authorization"]}
+
     def _timeout(self):
         return (self.connect_timeout_s, self.read_timeout_s)
 

@@ -1,0 +1,445 @@
+{
+ "cycles": 10,
+ "ok": 10,
+ "first_frame_after_confirmed_done_ms": {
+  "n": 0,
+  "min": null,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "first_frame_after_nominal_end_ms": {
+  "n": 0,
+  "min": null,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "within_1s_of_confirmed_done": 0,
+ "camera_end": {
+  "stream_id_hash": "b2de5683",
+  "state": "streaming",
+  "epoch": 407,
+  "active": true,
+  "connected": true,
+  "connects": 1,
+  "drops": 0,
+  "slow_drops": 0,
+  "pauses": 10,
+  "resumes": 10,
+  "resume_failures": 0,
+  "cam_resume_latency_last": 669,
+  "restarts": 0,
+  "unexpected_exits": 0,
+  "attach_count": 11,
+  "lost": 0,
+  "planned_gap": 368,
+  "ring_dropped": 0,
+  "seq_regress": 0,
+  "coverage": 100.0,
+  "received": 307,
+  "last_error": "",
+  "end_reason": null,
+  "playback_rc": 19,
+  "volume": 30,
+  "playback_state": "idle",
+  "service": "CAPTURING"
+ },
+ "provider": {
+  "records": 331,
+  "data_frames": 310,
+  "blocks": 27,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 368,
+  "epoch_changes": 10,
+  "paused_markers": 10,
+  "resumed_markers": 10,
+  "unknown_control": 0,
+  "partial_discarded_ms": 1280.0,
+  "http_drops": 0,
+  "read_timeouts": 0,
+  "reconnects": 0,
+  "reconnect_failures": 0,
+  "bytes": 107312,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 12400.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "b2de5683",
+  "epoch": 407,
+  "last_seq": 3386387,
+  "paused": false,
+  "wall_s": 27.12,
+  "paused_wall_s": 14.98,
+  "listening_coverage": 1.0,
+  "contiguity": 1.0,
+  "queue_depth": 0,
+  "hello": {
+   "epoch": 397,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "http_503": 0,
+ "volume_before": 30,
+ "volume_after": 30,
+ "test": "stop",
+ "exception": null,
+ "duration_s": 27.3,
+ "rows": [
+  {
+   "i": 0,
+   "stop_to_idle_ms": 36.4,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 873.8,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 1,
+   "stop_to_idle_ms": 39.4,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 690.8,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "stop_to_idle_ms": 113.7,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 1046.4,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "stop_to_idle_ms": 26.7,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 760.3,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "stop_to_idle_ms": 66.4,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 1096.4,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "stop_to_idle_ms": 87.1,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 646.8,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "stop_to_idle_ms": 35.8,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 751.9,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "stop_to_idle_ms": 65.4,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 1088.7,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "stop_to_idle_ms": 36.7,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 830.2,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "stop_to_idle_ms": 29.6,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "state_after": "streaming",
+   "first_frame_after_idle_ms": 693.8,
+   "unexplained_gap_delta": 0,
+   "playback_rc": 19,
+   "ok": true
+  }
+ ],
+ "events": [
+  [
+   46748.04,
+   "paused",
+   397,
+   {}
+  ],
+  [
+   46749.56,
+   "resumed",
+   398,
+   {
+    "gap_frames": 36,
+    "paused_ms": 1484
+   }
+  ],
+  [
+   46749.56,
+   "epoch",
+   398,
+   {
+    "from": 397
+   }
+  ],
+  [
+   46750.76,
+   "paused",
+   398,
+   {}
+  ],
+  [
+   46752.1,
+   "resumed",
+   399,
+   {
+    "gap_frames": 32,
+    "paused_ms": 1318
+   }
+  ],
+  [
+   46752.1,
+   "epoch",
+   399,
+   {
+    "from": 398
+   }
+  ],
+  [
+   46753.25,
+   "paused",
+   399,
+   {}
+  ],
+  [
+   46755.01,
+   "resumed",
+   400,
+   {
+    "gap_frames": 44,
+    "paused_ms": 1756
+   }
+  ],
+  [
+   46755.01,
+   "epoch",
+   400,
+   {
+    "from": 399
+   }
+  ],
+  [
+   46756.17,
+   "paused",
+   400,
+   {}
+  ],
+  [
+   46757.56,
+   "resumed",
+   401,
+   {
+    "gap_frames": 33,
+    "paused_ms": 1336
+   }
+  ],
+  [
+   46757.56,
+   "epoch",
+   401,
+   {
+    "from": 400
+   }
+  ],
+  [
+   46758.74,
+   "paused",
+   401,
+   {}
+  ],
+  [
+   46760.51,
+   "resumed",
+   402,
+   {
+    "gap_frames": 44,
+    "paused_ms": 1760
+   }
+  ],
+  [
+   46760.51,
+   "epoch",
+   402,
+   {
+    "from": 401
+   }
+  ],
+  [
+   46761.66,
+   "paused",
+   402,
+   {}
+  ],
+  [
+   46763.0,
+   "resumed",
+   403,
+   {
+    "gap_frames": 32,
+    "paused_ms": 1336
+   }
+  ],
+  [
+   46763.0,
+   "epoch",
+   403,
+   {
+    "from": 402
+   }
+  ],
+  [
+   46764.16,
+   "paused",
+   403,
+   {}
+  ],
+  [
+   46765.55,
+   "resumed",
+   404,
+   {
+    "gap_frames": 34,
+    "paused_ms": 1341
+   }
+  ],
+  [
+   46765.55,
+   "epoch",
+   404,
+   {
+    "from": 403
+   }
+  ],
+  [
+   46766.85,
+   "paused",
+   404,
+   {}
+  ],
+  [
+   46768.52,
+   "resumed",
+   405,
+   {
+    "gap_frames": 46,
+    "paused_ms": 1852
+   }
+  ],
+  [
+   46768.52,
+   "epoch",
+   405,
+   {
+    "from": 404
+   }
+  ],
+  [
+   46769.64,
+   "paused",
+   405,
+   {}
+  ],
+  [
+   46771.12,
+   "resumed",
+   406,
+   {
+    "gap_frames": 35,
+    "paused_ms": 1433
+   }
+  ],
+  [
+   46771.12,
+   "epoch",
+   406,
+   {
+    "from": 405
+   }
+  ],
+  [
+   46772.23,
+   "paused",
+   406,
+   {}
+  ],
+  [
+   46773.57,
+   "resumed",
+   407,
+   {
+    "gap_frames": 32,
+    "paused_ms": 1267
+   }
+  ],
+  [
+   46773.57,
+   "epoch",
+   407,
+   {
+    "from": 406
+   }
+  ]
+ ],
+ "after_stop": null
+}

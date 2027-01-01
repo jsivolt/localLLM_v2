@@ -1,0 +1,240 @@
+{
+ "cycles": 5,
+ "ok": 5,
+ "first_frame_after_confirmed_done_ms": {
+  "n": 0,
+  "min": null,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "first_frame_after_nominal_end_ms": {
+  "n": 0,
+  "min": null,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "within_1s_of_confirmed_done": 0,
+ "camera_end": {
+  "stream_id_hash": "76091cd9",
+  "state": "streaming",
+  "epoch": 366,
+  "active": true,
+  "connected": true,
+  "connects": 6,
+  "drops": 5,
+  "slow_drops": 0,
+  "pauses": 0,
+  "resumes": 0,
+  "resume_failures": 0,
+  "cam_resume_latency_last": 0,
+  "restarts": 0,
+  "unexpected_exits": 0,
+  "attach_count": 1,
+  "lost": 0,
+  "planned_gap": 0,
+  "ring_dropped": 0,
+  "seq_regress": 0,
+  "coverage": 100.0,
+  "received": 400,
+  "last_error": "",
+  "end_reason": null,
+  "playback_rc": 0,
+  "volume": 30,
+  "playback_state": "idle",
+  "service": "CAPTURING"
+ },
+ "provider": {
+  "records": 323,
+  "data_frames": 317,
+  "blocks": 30,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 0,
+  "epoch_changes": 5,
+  "paused_markers": 0,
+  "resumed_markers": 0,
+  "unknown_control": 0,
+  "partial_discarded_ms": 320.0,
+  "http_drops": 5,
+  "read_timeouts": 0,
+  "reconnects": 5,
+  "reconnect_failures": 0,
+  "bytes": 109240,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 12680.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "76091cd9",
+  "epoch": 366,
+  "last_seq": 3340840,
+  "paused": false,
+  "wall_s": 16.06,
+  "paused_wall_s": 0.0,
+  "listening_coverage": 0.78932,
+  "contiguity": 1.0,
+  "queue_depth": 0,
+  "hello": {
+   "epoch": 366,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "http_503": 0,
+ "volume_before": 30,
+ "volume_after": 30,
+ "test": "disconnect",
+ "exception": null,
+ "duration_s": 16.3,
+ "rows": [
+  {
+   "i": 0,
+   "recovered_block_ms": 666.6,
+   "same_stream": true,
+   "connects_delta": 1,
+   "drops_delta": 1,
+   "state_after": "streaming",
+   "camera_lost_delta": 0,
+   "ring_dropped_delta": 0,
+   "seq_gap_reported": 0,
+   "epoch": 362,
+   "ok": true
+  },
+  {
+   "i": 1,
+   "recovered_block_ms": 861.8,
+   "same_stream": true,
+   "connects_delta": 1,
+   "drops_delta": 1,
+   "state_after": "streaming",
+   "camera_lost_delta": 0,
+   "ring_dropped_delta": 0,
+   "seq_gap_reported": 0,
+   "epoch": 363,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "recovered_block_ms": 1084.7,
+   "same_stream": true,
+   "connects_delta": 1,
+   "drops_delta": 1,
+   "state_after": "streaming",
+   "camera_lost_delta": 0,
+   "ring_dropped_delta": 0,
+   "seq_gap_reported": 0,
+   "epoch": 364,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "recovered_block_ms": 1235.6,
+   "same_stream": true,
+   "connects_delta": 1,
+   "drops_delta": 1,
+   "state_after": "streaming",
+   "camera_lost_delta": 0,
+   "ring_dropped_delta": 0,
+   "seq_gap_reported": 0,
+   "epoch": 365,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "recovered_block_ms": 1463.5,
+   "same_stream": true,
+   "connects_delta": 1,
+   "drops_delta": 1,
+   "state_after": "streaming",
+   "camera_lost_delta": 0,
+   "ring_dropped_delta": 0,
+   "seq_gap_reported": 0,
+   "epoch": 366,
+   "ok": true
+  }
+ ],
+ "events": [
+  [
+   44937.21,
+   "drop",
+   0,
+   {
+    "reason": "AttributeError"
+   }
+  ],
+  [
+   44937.47,
+   "epoch",
+   362,
+   {
+    "from": 361
+   }
+  ],
+  [
+   44939.98,
+   "drop",
+   0,
+   {
+    "reason": "AttributeError"
+   }
+  ],
+  [
+   44940.44,
+   "epoch",
+   363,
+   {
+    "from": 362
+   }
+  ],
+  [
+   44942.91,
+   "drop",
+   0,
+   {
+    "reason": "AttributeError"
+   }
+  ],
+  [
+   44943.55,
+   "epoch",
+   364,
+   {
+    "from": 363
+   }
+  ],
+  [
+   44946.02,
+   "drop",
+   0,
+   {
+    "reason": "AttributeError"
+   }
+  ],
+  [
+   44946.86,
+   "epoch",
+   365,
+   {
+    "from": 364
+   }
+  ],
+  [
+   44949.29,
+   "drop",
+   0,
+   {
+    "reason": "AttributeError"
+   }
+  ],
+  [
+   44950.39,
+   "epoch",
+   366,
+   {
+    "from": 365
+   }
+  ]
+ ],
+ "after_stop": null
+}

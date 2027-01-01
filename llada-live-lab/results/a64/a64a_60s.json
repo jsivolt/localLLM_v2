@@ -1,0 +1,131 @@
+{
+ "mode": "no-speaker",
+ "synthetic_injection": false,
+ "duration_s": 61.1,
+ "exception": null,
+ "mic": {
+  "records": 1501,
+  "data_frames": 1500,
+  "blocks": 150,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 0,
+  "epoch_changes": 0,
+  "paused_markers": 0,
+  "resumed_markers": 0,
+  "unknown_control": 0,
+  "partial_discarded_ms": 0.0,
+  "http_drops": 0,
+  "read_timeouts": 0,
+  "reconnects": 0,
+  "reconnect_failures": 0,
+  "bytes": 516032,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 60000.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "b5eed4e7",
+  "epoch": 255,
+  "last_seq": 3270607,
+  "paused": false,
+  "wall_s": 60.35,
+  "paused_wall_s": 0.0,
+  "listening_coverage": 0.99421,
+  "contiguity": 1.0,
+  "queue_depth": 1,
+  "hello": {
+   "epoch": 255,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "llada": {
+  "frames_sent": 150,
+  "real": 148,
+  "synthetic_silence": 2,
+  "injected": 0,
+  "chunks": 150,
+  "ws_errors": [],
+  "states": {
+   "listen": 103,
+   "response": 7,
+   "silence": 40
+  },
+  "speeches": 1,
+  "audio_packets": 111,
+  "cancels": 1,
+  "latency_ms_p50": 42.15779250174528,
+  "latency_ms_p95": 61.49573125180672,
+  "latency_ms_max": 66.8912809988833,
+  "texts": [
+   "\u6211\u5e2e\u60a8\u6838\u5bf9\u4e00\u4e0b",
+   "\u3002\u8ba2\u5355\u53f7\u662f",
+   "#R8K3",
+   "Q2\uff0c\u59d3\u540d\u662f",
+   "\u9648\u96e8\u6850\uff0c\u90ae\u7bb1",
+   "\u662f\u9648\u96e8\u6850@",
+   "mail.example\u3002"
+  ]
+ },
+ "session": {
+  "mic_blocks_sent": 148,
+  "mic_blocks_discarded_playback": 0,
+  "mic_blocks_dropped_stale": 0,
+  "synthetic_silence_frames": 2,
+  "injected_frames": 0,
+  "replies": 1,
+  "clips_played": 0,
+  "clip_failures": 0,
+  "stale_audio_submissions": 0,
+  "cancels": 1,
+  "reply_log": [
+   {
+    "speech_id": "ee5e35",
+    "samples": 213120,
+    "clips": 0,
+    "inject_to_speech_started_s": null,
+    "inject_to_first_play_s": null,
+    "failures": null
+   }
+  ],
+  "errors": []
+ },
+ "tick_late_ms_p95": 2.0558774591336255,
+ "tick_late_ms_max": 2.320071871508844,
+ "mic_events": [
+  [
+   42143.463,
+   "eof",
+   0,
+   {}
+  ]
+ ],
+ "resume_log": [],
+ "states": [
+  [
+   42083.41,
+   "IDLE",
+   "LISTENING",
+   "mic started"
+  ],
+  [
+   42124.68,
+   "LISTENING",
+   "RESPONDING",
+   "speech c8eea9acf4144949b497c38bf0ee5e35 started"
+  ],
+  [
+   42128.64,
+   "RESPONDING",
+   "LISTENING",
+   "reply empty"
+  ],
+  [
+   42143.41,
+   "LISTENING",
+   "STOPPED",
+   "shutdown"
+  ]
+ ],
+ "final_state": "STOPPED"
+}

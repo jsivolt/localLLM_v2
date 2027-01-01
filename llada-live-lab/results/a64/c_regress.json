@@ -1,0 +1,1953 @@
+{
+ "experiments": [
+  {
+   "name": "H0_control_reader_timeout_10s",
+   "reader": {
+    "timeout": 10.0
+   },
+   "before": {
+    "stream_id_hash": "150caae0",
+    "state": "streaming",
+    "epoch": 264,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 50,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     264,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     264,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.2,
+     "paused_for_playback",
+     264,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.7,
+     "paused_for_playback",
+     264,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.3,
+     "paused_for_playback",
+     264,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.8,
+     "streaming",
+     264,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     264,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.9,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.4,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.9,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     5.5,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.0,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.5,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.1,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.6,
+     "streaming",
+     265,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "150caae0",
+    "state": "streaming",
+    "epoch": 265,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 884,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 60,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 240,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 258,
+   "reader_log": [
+    [
+     0.01,
+     "connected",
+     {}
+    ],
+    [
+     0.01,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 264
+     }
+    ],
+    [
+     2.6,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 264
+     }
+    ],
+    [
+     5.01,
+     "control",
+     {
+      "kind": 3,
+      "epoch": 265
+     }
+    ]
+   ],
+   "reader_http": [
+    200
+   ]
+  },
+  {
+   "name": "H1_reader_timeout_1.5s_no_reconnect",
+   "reader": {
+    "timeout": 1.5
+   },
+   "before": {
+    "stream_id_hash": "c7dd8d14",
+    "state": "streaming",
+    "epoch": 267,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 50,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     267,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     267,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.1,
+     "paused_for_playback",
+     267,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.6,
+     "paused_for_playback",
+     267,
+     false,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.2,
+     "paused_for_playback",
+     267,
+     false,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.7,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.8,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.3,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.8,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     5.4,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     5.9,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     6.4,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.0,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.5,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     8.0,
+     "streaming",
+     267,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "c7dd8d14",
+    "state": "streaming",
+    "epoch": 267,
+    "active": true,
+    "connected": false,
+    "connects": 1,
+    "drops": 1,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 938,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 60,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 265,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 65,
+   "reader_log": [
+    [
+     0.01,
+     "connected",
+     {}
+    ],
+    [
+     0.01,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 267
+     }
+    ],
+    [
+     2.6,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 267
+     }
+    ],
+    [
+     4.1,
+     "exception",
+     {
+      "t": "ConnectionError"
+     }
+    ]
+   ],
+   "reader_http": [
+    200
+   ]
+  },
+  {
+   "name": "H1b_reader_timeout_1.5s_with_reconnect_0.3s",
+   "reader": {
+    "timeout": 1.5,
+    "reconnect_after_s": 0.3
+   },
+   "before": {
+    "stream_id_hash": "12854d4b",
+    "state": "streaming",
+    "epoch": 269,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 50,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     269,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     269,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.2,
+     "paused_for_playback",
+     269,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.7,
+     "paused_for_playback",
+     269,
+     false,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.2,
+     "paused_for_playback",
+     270,
+     true,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.8,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.8,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.3,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.9,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     5.4,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     5.9,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     6.5,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.0,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.5,
+     "streaming",
+     270,
+     true,
+     1,
+     1,
+     1,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "12854d4b",
+    "state": "streaming",
+    "epoch": 270,
+    "active": true,
+    "connected": true,
+    "connects": 2,
+    "drops": 1,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 860,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 58,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 242,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 257,
+   "reader_log": [
+    [
+     0.01,
+     "connected",
+     {}
+    ],
+    [
+     0.01,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 269
+     }
+    ],
+    [
+     2.59,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 269
+     }
+    ],
+    [
+     4.09,
+     "exception",
+     {
+      "t": "ConnectionError"
+     }
+    ],
+    [
+     4.41,
+     "reconnected",
+     {}
+    ],
+    [
+     4.41,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 270
+     }
+    ],
+    [
+     4.41,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 270
+     }
+    ]
+   ],
+   "reader_http": [
+    200,
+    200
+   ]
+  },
+  {
+   "name": "H2_client_closes_on_PAUSED_no_reconnect",
+   "reader": {
+    "close_on_paused": true
+   },
+   "before": {
+    "stream_id_hash": "cd685cad",
+    "state": "streaming",
+    "epoch": 272,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 51,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     272,
+     false,
+     1,
+     0,
+     1,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     272,
+     false,
+     1,
+     0,
+     1,
+     "playing"
+    ],
+    [
+     1.1,
+     "paused_for_playback",
+     272,
+     false,
+     1,
+     0,
+     1,
+     "playing"
+    ],
+    [
+     1.6,
+     "paused_for_playback",
+     272,
+     false,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.2,
+     "paused_for_playback",
+     272,
+     false,
+     1,
+     0,
+     1,
+     "idle"
+    ],
+    [
+     2.7,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     3.8,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.3,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     4.8,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     5.4,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     6.0,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     6.5,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.1,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ],
+    [
+     7.6,
+     "streaming",
+     272,
+     false,
+     1,
+     1,
+     1,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "cd685cad",
+    "state": "streaming",
+    "epoch": 272,
+    "active": true,
+    "connected": false,
+    "connects": 1,
+    "drops": 1,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 901,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 59,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 242,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 64,
+   "reader_log": [
+    [
+     0.02,
+     "connected",
+     {}
+    ],
+    [
+     0.03,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 272
+     }
+    ],
+    [
+     2.61,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 272
+     }
+    ],
+    [
+     2.61,
+     "client_closes_on_PAUSED",
+     {}
+    ]
+   ],
+   "reader_http": [
+    200
+   ]
+  },
+  {
+   "name": "H2b_client_closes_on_PAUSED_reconnects_1s",
+   "reader": {
+    "close_on_paused": true,
+    "reconnect_after_s": 1.0
+   },
+   "before": {
+    "stream_id_hash": "2fbc126f",
+    "state": "streaming",
+    "epoch": 274,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 50,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     274,
+     false,
+     1,
+     0,
+     1,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     274,
+     false,
+     1,
+     0,
+     1,
+     "playing"
+    ],
+    [
+     1.2,
+     "paused_for_playback",
+     275,
+     false,
+     1,
+     0,
+     2,
+     "playing"
+    ],
+    [
+     1.7,
+     "paused_for_playback",
+     275,
+     false,
+     1,
+     0,
+     2,
+     "idle"
+    ],
+    [
+     2.3,
+     "paused_for_playback",
+     276,
+     false,
+     1,
+     0,
+     3,
+     "idle"
+    ],
+    [
+     2.8,
+     "streaming",
+     276,
+     false,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     3.4,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     3.9,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     4.4,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     4.9,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     5.5,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     6.0,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     6.6,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     7.1,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ],
+    [
+     7.6,
+     "streaming",
+     277,
+     true,
+     1,
+     1,
+     3,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "2fbc126f",
+    "state": "streaming",
+    "epoch": 277,
+    "active": true,
+    "connected": true,
+    "connects": 4,
+    "drops": 3,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 960,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 61,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 239,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 241,
+   "reader_log": [
+    [
+     0.02,
+     "connected",
+     {}
+    ],
+    [
+     0.02,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 274
+     }
+    ],
+    [
+     2.59,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 274
+     }
+    ],
+    [
+     2.59,
+     "client_closes_on_PAUSED",
+     {}
+    ],
+    [
+     3.6,
+     "reconnected",
+     {}
+    ],
+    [
+     3.6,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 275
+     }
+    ],
+    [
+     3.6,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 275
+     }
+    ],
+    [
+     3.6,
+     "client_closes_on_PAUSED",
+     {}
+    ],
+    [
+     4.62,
+     "reconnected",
+     {}
+    ],
+    [
+     4.62,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 276
+     }
+    ],
+    [
+     4.62,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 276
+     }
+    ],
+    [
+     4.62,
+     "client_closes_on_PAUSED",
+     {}
+    ],
+    [
+     5.63,
+     "reconnected",
+     {}
+    ],
+    [
+     5.63,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 277
+     }
+    ]
+   ],
+   "reader_http": [
+    200,
+    200,
+    200,
+    200
+   ]
+  },
+  {
+   "name": "H4_second_GET_while_connected",
+   "reader": {},
+   "before": {
+    "stream_id_hash": "f41b475f",
+    "state": "streaming",
+    "epoch": 279,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 49,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "pre": {
+    "status": 409,
+    "body": "{\"error\":{\"code\":\"stream_busy\",\"message\":\"the stream already has a connected client\"}}",
+    "status_after": {
+     "stream_id_hash": "f41b475f",
+     "state": "streaming",
+     "epoch": 279,
+     "active": true,
+     "connected": true,
+     "connects": 1,
+     "drops": 0,
+     "slow_drops": 0,
+     "pauses": 0,
+     "resumes": 0,
+     "resume_failures": 0,
+     "cam_resume_latency_last": 0,
+     "restarts": 0,
+     "unexpected_exits": 0,
+     "attach_count": 1,
+     "lost": 0,
+     "planned_gap": 0,
+     "ring_dropped": 0,
+     "seq_regress": 0,
+     "coverage": 100.0,
+     "received": 49,
+     "last_error": "",
+     "end_reason": null,
+     "playback_rc": 0,
+     "volume": 30,
+     "playback_state": "idle",
+     "service": "CAPTURING"
+    }
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     279,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     279,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.2,
+     "paused_for_playback",
+     279,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.7,
+     "paused_for_playback",
+     279,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.2,
+     "paused_for_playback",
+     279,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.8,
+     "streaming",
+     279,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     279,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.8,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.4,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.9,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     5.5,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.0,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.5,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.1,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.6,
+     "streaming",
+     280,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "f41b475f",
+    "state": "streaming",
+    "epoch": 280,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 824,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 57,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 243,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 263,
+   "reader_log": [
+    [
+     0.02,
+     "connected",
+     {}
+    ],
+    [
+     0.02,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 279
+     }
+    ],
+    [
+     2.68,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 279
+     }
+    ],
+    [
+     5.01,
+     "control",
+     {
+      "kind": 3,
+      "epoch": 280
+     }
+    ]
+   ],
+   "reader_http": [
+    200
+   ]
+  },
+  {
+   "name": "H5_second_start_while_active",
+   "reader": {},
+   "before": {
+    "stream_id_hash": "ea0cf670",
+    "state": "streaming",
+    "epoch": 282,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 0,
+    "resumes": 0,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 0,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 1,
+    "lost": 0,
+    "planned_gap": 0,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 50,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "pre": {
+    "result": "rejected: start_audio_stream failed: {\"error\": {\"code\": \"stream_busy\", \"message\": \"an audio stream is already active; stop it first (single stream owner)\"}}",
+    "status_after": {
+     "stream_id_hash": "ea0cf670",
+     "state": "streaming",
+     "epoch": 282,
+     "active": true,
+     "connected": true,
+     "connects": 1,
+     "drops": 0,
+     "slow_drops": 0,
+     "pauses": 0,
+     "resumes": 0,
+     "resume_failures": 0,
+     "cam_resume_latency_last": 0,
+     "restarts": 0,
+     "unexpected_exits": 0,
+     "attach_count": 1,
+     "lost": 0,
+     "planned_gap": 0,
+     "ring_dropped": 0,
+     "seq_regress": 0,
+     "coverage": 100.0,
+     "received": 75,
+     "last_error": "",
+     "end_reason": null,
+     "playback_rc": 0,
+     "volume": 30,
+     "playback_state": "idle",
+     "service": "CAPTURING"
+    }
+   },
+   "play_reply": "ok",
+   "timeline": [
+    [
+     0.1,
+     "paused_for_playback",
+     282,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     0.6,
+     "paused_for_playback",
+     282,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.2,
+     "paused_for_playback",
+     282,
+     true,
+     1,
+     0,
+     0,
+     "playing"
+    ],
+    [
+     1.7,
+     "paused_for_playback",
+     282,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.3,
+     "paused_for_playback",
+     282,
+     true,
+     1,
+     0,
+     0,
+     "idle"
+    ],
+    [
+     2.8,
+     "streaming",
+     282,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.3,
+     "streaming",
+     282,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     3.8,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.3,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     4.9,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     5.5,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.0,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     6.6,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.1,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ],
+    [
+     7.6,
+     "streaming",
+     283,
+     true,
+     1,
+     1,
+     0,
+     "idle"
+    ]
+   ],
+   "after": {
+    "stream_id_hash": "ea0cf670",
+    "state": "streaming",
+    "epoch": 283,
+    "active": true,
+    "connected": true,
+    "connects": 1,
+    "drops": 0,
+    "slow_drops": 0,
+    "pauses": 1,
+    "resumes": 1,
+    "resume_failures": 0,
+    "cam_resume_latency_last": 1037,
+    "restarts": 0,
+    "unexpected_exits": 0,
+    "attach_count": 2,
+    "lost": 0,
+    "planned_gap": 64,
+    "ring_dropped": 0,
+    "seq_regress": 0,
+    "coverage": 100.0,
+    "received": 261,
+    "last_error": "",
+    "end_reason": null,
+    "playback_rc": 0,
+    "volume": 30,
+    "playback_state": "idle",
+    "service": "CAPTURING"
+   },
+   "reader_frames": 275,
+   "reader_log": [
+    [
+     0.01,
+     "connected",
+     {}
+    ],
+    [
+     0.01,
+     "control",
+     {
+      "kind": 1,
+      "epoch": 282
+     }
+    ],
+    [
+     3.45,
+     "control",
+     {
+      "kind": 2,
+      "epoch": 282
+     }
+    ],
+    [
+     6.01,
+     "control",
+     {
+      "kind": 3,
+      "epoch": 283
+     }
+    ]
+   ],
+   "reader_http": [
+    200
+   ]
+  }
+ ],
+ "final": {
+  "stream_id_hash": "ea0cf670",
+  "state": "stopped",
+  "epoch": 283,
+  "active": false,
+  "connected": false,
+  "connects": 1,
+  "drops": 1,
+  "slow_drops": 0,
+  "pauses": 1,
+  "resumes": 1,
+  "resume_failures": 0,
+  "cam_resume_latency_last": 1037,
+  "restarts": 0,
+  "unexpected_exits": 0,
+  "attach_count": 2,
+  "lost": 0,
+  "planned_gap": 64,
+  "ring_dropped": 0,
+  "seq_regress": 0,
+  "coverage": 100.0,
+  "received": 261,
+  "last_error": "",
+  "end_reason": "stopped",
+  "playback_rc": 0,
+  "volume": 30,
+  "playback_state": "idle",
+  "service": "IDLE"
+ },
+ "http_503": 0
+}

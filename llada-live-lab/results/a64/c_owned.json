@@ -1,0 +1,141 @@
+{
+ "cycles": 1,
+ "ok": 1,
+ "first_frame_after_confirmed_done_ms": {
+  "n": 1,
+  "min": 858.6,
+  "p50": 858.6,
+  "p95": 858.6,
+  "max": 858.6
+ },
+ "first_frame_after_nominal_end_ms": {
+  "n": 1,
+  "min": 1192.2,
+  "p50": 1192.2,
+  "p95": 1192.2,
+  "max": 1192.2
+ },
+ "within_1s_of_confirmed_done": 1,
+ "camera_end": {
+  "stream_id_hash": "09663e79",
+  "state": "streaming",
+  "epoch": 262,
+  "active": true,
+  "connected": true,
+  "connects": 1,
+  "drops": 0,
+  "slow_drops": 0,
+  "pauses": 1,
+  "resumes": 1,
+  "resume_failures": 0,
+  "cam_resume_latency_last": 872,
+  "restarts": 0,
+  "unexpected_exits": 0,
+  "attach_count": 2,
+  "lost": 0,
+  "planned_gap": 75,
+  "ring_dropped": 0,
+  "seq_regress": 0,
+  "coverage": 100.0,
+  "received": 25,
+  "last_error": "",
+  "end_reason": null,
+  "playback_rc": 0,
+  "volume": 30,
+  "playback_state": "idle",
+  "service": "CAPTURING"
+ },
+ "provider": {
+  "records": 49,
+  "data_frames": 46,
+  "blocks": 4,
+  "blocks_dropped_overflow": 0,
+  "unexplained_gap_frames": 0,
+  "planned_gap_frames": 75,
+  "epoch_changes": 1,
+  "paused_markers": 1,
+  "resumed_markers": 1,
+  "unknown_control": 0,
+  "partial_discarded_ms": 120.0,
+  "http_drops": 0,
+  "read_timeouts": 0,
+  "reconnects": 0,
+  "reconnect_failures": 0,
+  "bytes": 15920,
+  "resync_bytes": 0,
+  "bad_headers": 0,
+  "real_audio_ms": 1840.0,
+  "duplicate_or_regress": 0,
+  "stream_id_hash": "09663e79",
+  "epoch": 262,
+  "last_seq": 3327701,
+  "paused": false,
+  "wall_s": 4.84,
+  "paused_wall_s": 3.09,
+  "listening_coverage": 1.0,
+  "contiguity": 1.0,
+  "queue_depth": 0,
+  "hello": {
+   "epoch": 261,
+   "rate": 8000,
+   "frame_bytes": 320
+  }
+ },
+ "http_503": 0,
+ "volume_before": 30,
+ "volume_after": 30,
+ "test": "owned",
+ "exception": null,
+ "duration_s": 5.4,
+ "rows": [
+  {
+   "name": "zh_00",
+   "outcome": "completed",
+   "dur_ms": 1920.0,
+   "epoch_before": 261,
+   "epoch_after": 262,
+   "pauses_delta": 1,
+   "resumes_delta": 1,
+   "drops_delta": 0,
+   "resume_failures": 0,
+   "restarts": 0,
+   "unexpected_exits": 0,
+   "playback_rc": 0,
+   "cam_resume_latency_ms": 872,
+   "state_after": "streaming",
+   "seq": 3327701,
+   "first_frame_after_confirmed_done_ms": 858.6,
+   "first_frame_after_nominal_end_ms": 1192.2,
+   "epoch_reset_seen": true,
+   "new_frames_after_resume": true,
+   "unexplained_gap_delta": 0,
+   "ok": true
+  }
+ ],
+ "events": [
+  [
+   44422.86,
+   "paused",
+   261,
+   {}
+  ],
+  [
+   44425.95,
+   "resumed",
+   262,
+   {
+    "gap_frames": 75,
+    "paused_ms": 3041
+   }
+  ],
+  [
+   44425.95,
+   "epoch",
+   262,
+   {
+    "from": 261
+   }
+  ]
+ ],
+ "after_stop": null
+}
